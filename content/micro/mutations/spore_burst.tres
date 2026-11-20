@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_m8keb"]
+script = ExtResource("1")
+stat = &"spore_burst"
+op = 0
+value = 20.0
+
+[sub_resource type="Resource" id="Resource_wjuli"]
+script = ExtResource("1")
+stat = &"rupture_loss_mult"
+op = 2
+value = 0.5
+
+[resource]
+script = ExtResource("2")
+kind = 1
+effects = [SubResource("Resource_m8keb"), SubResource("Resource_wjuli")]
+offer_when = null
+color = Color(0.5, 0.8, 1, 1)
+id = &"spore_burst"
+title = "Spore Burst"
+description = "If you rupture, the burst blasts everything near you (20 × your Size damage) and you lose half as much Biomass."
+icon = null
+sort_order = 8
+stage_descriptions = {
+&"creature": "If you're Downed, a burst of spores blasts everything near you (20 × your Mass in damage), and you drop half as much Biomass."
+}

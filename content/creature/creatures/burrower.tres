@@ -1,0 +1,84 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+size = 3000.0
+size_min = 800.0
+size_max = 10000.0
+min_tier = 3
+speed = 3.6
+sense_radii = 6.0
+hp_mult = 1.2
+dna = 3.0
+biomass_per_size = 14400.0
+biomass_exponent = 1.0
+zones = [&"highland_scrub"]
+herd = true
+nesting = true
+displays = {
+&"charm": 2.0,
+&"dance": 1.0,
+&"pose": 0.5,
+&"sing": 1.0
+}
+nest_members = Vector2i(4, 6)
+trophy = [{
+"op": 1,
+"stat": &"food_spawn_rate",
+"value": 0.1
+}]
+trophy_text = "Burrower's Nose: 10% more food turns up around you."
+body_color = Color(0.62, 0.5, 0.38, 1)
+inner_color = Color(0.88, 0.8, 0.66, 1)
+rim_color = Color(0.95, 0.75, 0.5, 1)
+body_plan = null
+land_body = {
+"body": {
+"blend": 0.25,
+"shapes": [{
+"c": [0.0, 0.05, -0.1],
+"k": 0,
+"m": false,
+"mat": "hide",
+"r": [0.0, 0.0, 0.0],
+"s": [0.55, 0.45, 0.8]
+}, {
+"c": [0.0, 0.12, 0.68],
+"k": 0,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.32, 0.38]
+}]
+},
+"legs": [{
+"mirror": true,
+"p": [0.34152126, -0.2, 0.35],
+"part": "sprawling_legs",
+"thick": [1.2, 1.1, 1.0]
+}, {
+"mirror": true,
+"p": [0.3917048, -0.2, -0.45],
+"part": "sprawling_legs",
+"thick": [1.2, 1.1, 1.0]
+}],
+"organs": [],
+"parts": [{
+"mirror": false,
+"n": [0.0, 0.9809394, 0.19431368],
+"p": [0.0, 0.43750763, 0.75],
+"part": "eyes"
+}, {
+"mirror": false,
+"n": [0.0, -0.14745837, 0.9890683],
+"p": [0.0, 0.08, 1.0577358],
+"part": "tusked_snout"
+}]
+}
+id = &"burrower"
+title = "Burrower"
+description = "Stout little grazers with a beak and two tusks, living in herds. They bolt together."
+icon = null
+sort_order = 20

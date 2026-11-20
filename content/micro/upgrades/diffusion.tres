@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://dgy384axjrp6c" path="res://core/defs/effects/generator_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_831ai"]
+script = ExtResource("1")
+base_rate = 0.1
+size_exponent = 0.0
+mult_stat = &"diffusion_mult"
+per_level_bonus = 0.0
+
+[sub_resource type="Resource" id="Resource_tifa0"]
+script = ExtResource("2")
+stat = &"biomass_earned"
+amount = 8.0
+
+[resource]
+script = ExtResource("3")
+category = &"process"
+effects = [SubResource("Resource_831ai")]
+reveal_when = SubResource("Resource_tifa0")
+unlock_when = null
+offline_eff_stat = &"process_offline_eff"
+id = &"diffusion"
+title = "Diffusion"
+description = "Nutrients seep in through your membrane on their own."
+icon = null

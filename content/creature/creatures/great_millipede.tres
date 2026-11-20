@@ -1,0 +1,183 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+size = 60000.0
+size_min = 20000.0
+size_max = 200000.0
+min_tier = 3
+speed = 1.4
+sense_radii = 6.0
+flees = false
+diet = [&"plant", &"plankton"]
+bite_per_size = 0.5
+bite_cooldown = 1.0
+hp_mult = 2.5
+dna = 6.0
+biomass_per_size = 14400.0
+biomass_exponent = 1.0
+thorns = true
+zones = [&"fern_thicket"]
+body_color = Color(0.24, 0.18, 0.14, 1)
+inner_color = Color(0.5, 0.38, 0.28, 1)
+rim_color = Color(0.95, 0.5, 0.2, 1)
+body_plan = null
+land_body = {
+"body": {
+"blend": 0.25,
+"shapes": [{
+"c": [0.0, 0.0, 2.5],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, 2.0],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, 1.5],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, 1.0],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, 0.5],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, 0.0],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, -0.5],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, -1.0],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, -1.5],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, -2.0],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}, {
+"c": [0.0, 0.0, -2.5],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.3, 0.3]
+}]
+},
+"legs": [{
+"mirror": true,
+"p": [0.3308568, -0.12, 2.5],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.33093977, -0.12, 2.0],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.33094597, -0.12, 1.5],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.33094668, -0.12, 1.0],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.33094645, -0.12, 0.5],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.33094645, -0.12, 0.0],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.33094645, -0.12, -0.5],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.33094645, -0.12, -1.0],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.33094645, -0.12, -1.5],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.33094597, -0.12, -2.0],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}, {
+"mirror": true,
+"p": [0.330863, -0.12, -2.5],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.45, 0.4, 0.35]
+}],
+"organs": [],
+"parts": []
+}
+id = &"great_millipede"
+title = "Great Millipede"
+description = "Enormous and gentle, on legs beyond counting. Its plates are toxic to bite."
+icon = null
+sort_order = 23

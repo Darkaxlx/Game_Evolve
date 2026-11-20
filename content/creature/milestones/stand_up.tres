@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MilestoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://ct7mt17qxag36" path="res://core/defs/effects/grant_part_effect.gd" id="2"]
+[ext_resource type="Script" uid="uid://dpjkyfhghs0ow" path="res://core/defs/milestone_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_iovks"]
+script = ExtResource("1")
+amount = 40.0
+
+[sub_resource type="Resource" id="Resource_mwm8m"]
+script = ExtResource("2")
+part = &"sprawling_legs"
+
+[resource]
+script = ExtResource("3")
+condition = SubResource("Resource_iovks")
+rewards = [SubResource("Resource_mwm8m")]
+hidden_until = null
+id = &"stand_up"
+title = "Standing Up"
+description = "Reach 40 g: legs that hold you off the ground."
+icon = null
+sort_order = 10

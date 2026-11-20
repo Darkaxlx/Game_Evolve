@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="FeatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://d3x6xhsoc2q4m" path="res://core/defs/conditions/upgrade_level_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://cb8tp5p7camse" path="res://core/defs/conditions/all_of.gd" id="3"]
+[ext_resource type="Script" uid="uid://bdhsijdd2fd3q" path="res://core/defs/feature_def.gd" id="4"]
+
+[sub_resource type="Resource" id="Resource_saqgj"]
+script = ExtResource("1")
+stat = &"biomass_earned"
+amount = 10.0
+
+[sub_resource type="Resource" id="Resource_ugj6w"]
+script = ExtResource("2")
+upgrade = &"photoreceptors"
+
+[sub_resource type="Resource" id="Resource_tnpje"]
+script = ExtResource("3")
+conditions = [SubResource("Resource_saqgj"), SubResource("Resource_ugj6w")]
+
+[resource]
+script = ExtResource("4")
+reveal_when = SubResource("Resource_tnpje")
+toast = "Adaptations unlocked! Spend Biomass to improve your cell."
+id = &"panel_adaptations"
+title = "Adaptations"
+icon = null

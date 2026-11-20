@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="StatDef" format=3]
+
+[ext_resource type="Script" uid="uid://ba7ie6nvwwqve" path="res://core/defs/stat_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+base_value = 0.04
+display = 1
+unit = "/s"
+id = &"hp_regen_pct"
+title = "HP regeneration"
+icon = null
+sort_order = 7

@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_en1bl"]
+script = ExtResource("1")
+stat = &"contact_damage"
+op = 0
+value = 1.5
+
+[sub_resource type="Resource" id="Resource_28uv3"]
+script = ExtResource("1")
+stat = &"contact_damage"
+op = 0
+value = 0.375
+
+[sub_resource type="Resource" id="Resource_rth3l"]
+script = ExtResource("2")
+key = &"tier"
+amount = 2.0
+
+[resource]
+script = ExtResource("3")
+socket_tags = [&"front", &"side", &"rear"]
+reveal_when = SubResource("Resource_rth3l")
+unlock_cost = 25.0
+effects = [SubResource("Resource_en1bl")]
+per_level_effects = [SubResource("Resource_28uv3")]
+color = Color(0.95, 0.95, 0.8, 1)
+weapon = 2
+strike_cooldown = 0.7
+knockback = 8.0
+id = &"spike"
+title = "Spike"
+description = "Rams whatever its tip hits, harder the faster you're moving (Dash into them)."
+icon = null
+sort_order = 4

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="PlantDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/foods/sulfur_knob.tres" id="1"]
+[ext_resource type="Script" uid="uid://b7gq685u6r8bo" path="res://core/defs/plant_def.gd" id="2"]
+[ext_resource type="Resource" path="res://content/micro/foods/sulfur_spore.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+form = 3
+leaf = ExtResource("1")
+leaves = 7
+regrow_seconds = 18.0
+leaf_scale = 0.09
+stalk_color = Color(0.6, 0.4, 0.15, 1)
+seed_pod = ExtResource("3")
+seed_regrow_seconds = 240.0
+id = &"sulfur_tuft"
+title = "Sulfur Tuft"
+description = "Bacterial tufts that feed on the vents' heat."
+icon = null
+sort_order = 3

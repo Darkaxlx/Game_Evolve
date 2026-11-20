@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://bj2qjtb2ggocb" path="res://core/defs/conditions/flag_set.gd" id="3"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="4"]
+
+[sub_resource type="Resource" id="Resource_aq21m"]
+script = ExtResource("1")
+stat = &"food_spawn_rate"
+
+[sub_resource type="Resource" id="Resource_2juv0"]
+script = ExtResource("2")
+amount = 30.0
+
+[sub_resource type="Resource" id="Resource_3bxl6"]
+script = ExtResource("3")
+flag = &"found:nose"
+
+[resource]
+script = ExtResource("4")
+socket_tags = [&"front"]
+reveal_when = SubResource("Resource_3bxl6")
+unlock_cost = 40.0
+effects = [SubResource("Resource_aq21m")]
+skills = {
+&"smell": 2
+}
+find_when = SubResource("Resource_2juv0")
+visual = 21
+color = Color(0.8, 0.55, 0.5, 1)
+id = &"nose"
+title = "Nose"
+description = "Smell food from far away: more of it turns up around you."
+icon = null
+sort_order = 41

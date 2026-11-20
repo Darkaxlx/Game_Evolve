@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_41s1p"]
+script = ExtResource("1")
+stat = &"meat_mult"
+value = 0.6
+
+[sub_resource type="Resource" id="Resource_gka7b"]
+script = ExtResource("1")
+stat = &"bite_damage"
+op = 0
+value = 2.0
+
+[sub_resource type="Resource" id="Resource_f8t5b"]
+script = ExtResource("1")
+stat = &"meat_mult"
+value = 0.15
+
+[sub_resource type="Resource" id="Resource_m0cg7"]
+script = ExtResource("1")
+stat = &"bite_damage"
+op = 0
+value = 0.4
+
+[sub_resource type="Resource" id="Resource_rth3l"]
+script = ExtResource("2")
+key = &"tier"
+amount = 2.0
+
+[resource]
+script = ExtResource("3")
+socket_tags = [&"front"]
+reveal_when = SubResource("Resource_rth3l")
+unlock_cost = 20.0
+effects = [SubResource("Resource_41s1p"), SubResource("Resource_gka7b")]
+per_level_effects = [SubResource("Resource_f8t5b"), SubResource("Resource_m0cg7")]
+visual = 3
+color = Color(1, 0.6, 0.5, 1)
+diet_tag = &"meat"
+weapon = 1
+knockback = 5.0
+id = &"jaw"
+title = "Jaw"
+description = "Crushing mandibles. You become a carnivore: you digest meat and swallow cells, but not plants. Bites whatever your mouth touches. As your only kind of mouth, meat is worth more and your bites hit harder."
+icon = null
+sort_order = 3

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ZoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://cdu5tyx0xrl77" path="res://core/defs/zone_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+range_min = 0.8
+range_max = 1.0
+min_tier = 4
+plant_mult = 0.5
+meat_mult = 2.0
+predator_mult = 2.0
+floor_tint = Color(1.7, 0.85, 0.5, 1)
+id = &"thermal_vents"
+title = "Thermal Vents"
+icon = null
+sort_order = 2

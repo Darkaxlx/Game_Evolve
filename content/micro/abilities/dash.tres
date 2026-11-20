@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AbilityDef" format=3]
+
+[ext_resource type="Script" uid="uid://bjerk1sm41aqb" path="res://phases/micro/abilities/dash_ability.gd" id="1"]
+[ext_resource type="Script" uid="uid://du0pbd43rl4a5" path="res://core/defs/ability_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+key_hint = "Space"
+behavior = ExtResource("1")
+color = Color(0.55, 1, 0.85, 1)
+id = &"dash"
+title = "Dash"
+description = "A burst of speed; bites can't land while it lasts."
+icon = null

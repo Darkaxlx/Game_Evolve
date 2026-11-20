@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_e0"]
+script = ExtResource("1")
+stat = &"thrust"
+value = 0.45
+
+[sub_resource type="Resource" id="Resource_e1"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.24
+
+[sub_resource type="Resource" id="Resource_l0"]
+script = ExtResource("1")
+stat = &"move_speed"
+
+[sub_resource type="Resource" id="Resource_tier"]
+script = ExtResource("2")
+key = &"tier"
+amount = 6.0
+
+[resource]
+script = ExtResource("3")
+socket_tags = [&"rear"]
+reveal_when = SubResource("Resource_tier")
+unlock_cost = 250.0
+level_cost_base = 24.0
+max_level = 6
+effects = [SubResource("Resource_e0"), SubResource("Resource_e1")]
+per_level_effects = [SubResource("Resource_l0")]
+ability = &"dash"
+ancestor = &"flagellum"
+find_when = null
+visual = 28
+color = Color(0.55, 1, 0.85, 1)
+id = &"tail_fin"
+title = "Tail Fin"
+description = "Your Flagellum's descendant: a fan of fin on a muscular tail. Much more push. Unlocks Dash. Starts at your Flagellum's level."
+icon = null
+sort_order = 22

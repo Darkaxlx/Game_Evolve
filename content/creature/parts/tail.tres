@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="LegPartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcb53f4ko06mp" path="res://core/defs/leg_part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_by2au"]
+script = ExtResource("1")
+stat = &"thrust"
+value = 0.3
+
+[sub_resource type="Resource" id="Resource_6hacf"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.15
+
+[sub_resource type="Resource" id="Resource_ypaj6"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.08
+
+[resource]
+script = ExtResource("2")
+style = 3
+leg_length = 1.3
+thickness = 0.1
+socket_tags = [&"rear"]
+reveal_when = null
+unlock_cost = 20.0
+effects = [SubResource("Resource_by2au"), SubResource("Resource_6hacf")]
+per_level_effects = [SubResource("Resource_ypaj6")]
+ability = &"land_dash"
+ancestor = &"flagellum"
+skills = {
+&"sprint": 1
+}
+find_when = null
+visual = 25
+color = Color(0.55, 1, 0.85, 1)
+id = &"tail"
+title = "Tail"
+description = "The flagellum, grown: balance for quick turns and a longer stride."
+icon = null
+sort_order = 10

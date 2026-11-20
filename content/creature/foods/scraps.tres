@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 0.0
+tags = [&"special"]
+color = Color(1, 0.85, 0.45, 1)
+shape = 7
+radius = 0.4
+glow = 0.9
+id = &"scraps"
+title = "Scraps"
+description = "Biomass you lost when you went down. Pick it back up."
+icon = null
+sort_order = 10

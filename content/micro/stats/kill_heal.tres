@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StatDef" format=3]
+
+[ext_resource type="Script" uid="uid://ba7ie6nvwwqve" path="res://core/defs/stat_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display = 1
+unit = " of max HP"
+id = &"kill_heal"
+title = "Healing per cell eaten or killed"
+icon = null
+sort_order = 41
+stage_titles = {
+&"creature": "Healing per kill"
+}

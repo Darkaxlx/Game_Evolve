@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d3x6xhsoc2q4m" path="res://core/defs/conditions/upgrade_level_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_wf0zm"]
+script = ExtResource("1")
+stat = &"zoom_range"
+op = 0
+value = 0.2
+
+[sub_resource type="Resource" id="Resource_wf0rv"]
+script = ExtResource("2")
+upgrade = &"crystalline_lens"
+
+[resource]
+script = ExtResource("3")
+category = &"sense"
+base_cost = 400000.0
+cost_growth = 8.0
+max_level = 4
+effects = [SubResource("Resource_wf0zm")]
+reveal_when = SubResource("Resource_wf0rv")
+unlock_when = null
+id = &"wide_field"
+title = "Wide Field"
+description = "Eyespots spread around your membrane: zoom further out and take in more of the water around you."
+icon = null
+sort_order = 25

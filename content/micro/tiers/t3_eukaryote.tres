@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="TierDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/foods/speck.tres" id="1"]
+[ext_resource type="Script" uid="uid://d1hwrhlj3ky78" path="res://core/defs/spawn_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://content/micro/foods/detritus.tres" id="3"]
+[ext_resource type="Resource" path="res://content/micro/foods/algae_clump.tres" id="4"]
+[ext_resource type="Resource" path="res://content/micro/foods/diatom.tres" id="5"]
+[ext_resource type="Resource" path="res://content/micro/foods/kelp_spore.tres" id="6"]
+[ext_resource type="Resource" path="res://content/micro/plants/algae_filament.tres" id="7"]
+[ext_resource type="Script" uid="uid://j4qe2w4bf8q" path="res://core/defs/plant_spawn.gd" id="8"]
+[ext_resource type="Resource" path="res://content/micro/plants/kelp_frond.tres" id="9"]
+[ext_resource type="Script" uid="uid://bljdr5x53gj2p" path="res://core/defs/tier_def.gd" id="10"]
+
+[sub_resource type="Resource" id="Resource_44qnq"]
+script = ExtResource("2")
+food = ExtResource("1")
+density = 20.0
+
+[sub_resource type="Resource" id="Resource_vs7hn"]
+script = ExtResource("2")
+food = ExtResource("3")
+density = 1.5
+max_count = 40
+
+[sub_resource type="Resource" id="Resource_t3ity"]
+script = ExtResource("2")
+food = ExtResource("4")
+density = 2.5
+max_count = 70
+
+[sub_resource type="Resource" id="Resource_2cwgf"]
+script = ExtResource("2")
+food = ExtResource("5")
+density = 3.0
+max_count = 150
+
+[sub_resource type="Resource" id="Resource_vefee"]
+script = ExtResource("2")
+food = ExtResource("6")
+density = 1.2
+max_count = 60
+
+[sub_resource type="Resource" id="Resource_a2aso"]
+script = ExtResource("8")
+plant = ExtResource("7")
+count = 3
+
+[sub_resource type="Resource" id="Resource_6ih5r"]
+script = ExtResource("8")
+plant = ExtResource("9")
+
+[resource]
+script = ExtResource("10")
+index = 3
+size_gate = 25.0
+biome_scale = 2000.0
+food_spawns = [SubResource("Resource_44qnq"), SubResource("Resource_vs7hn"), SubResource("Resource_t3ity"), SubResource("Resource_2cwgf"), SubResource("Resource_vefee")]
+plant_spawns = [SubResource("Resource_a2aso"), SubResource("Resource_6ih5r")]
+external_sockets = 5
+internal_slots = 2
+water_color = Color(0.02, 0.055, 0.05, 1)
+predator_bite_mult = 1.5
+predator_hp_mult = 1.25
+id = &"t3_eukaryote"
+title = "Eukaryote"
+description = "Complex life. Richer food, larger cells — and patient hunters."
+icon = null
+sort_order = 3

@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_2h1gv"]
+script = ExtResource("1")
+stat = &"max_hp_mult"
+value = 0.5
+
+[sub_resource type="Resource" id="Resource_ndixt"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = -0.08
+
+[sub_resource type="Resource" id="Resource_ssbu1"]
+script = ExtResource("1")
+stat = &"max_hp_mult"
+value = 0.15
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"side", &"rear", &"top"]
+reveal_when = null
+unlock_cost = 100.0
+effects = [SubResource("Resource_2h1gv"), SubResource("Resource_ndixt")]
+per_level_effects = [SubResource("Resource_ssbu1")]
+ancestor = &"armor_plate"
+skills = {
+&"pose": 1
+}
+find_when = null
+visual = 6
+color = Color(0.6, 0.75, 0.8, 1)
+id = &"scutes"
+title = "Scutes"
+description = "Bony plates in the skin: more health, a little slower."
+icon = null
+sort_order = 17

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_g7ti1"]
+script = ExtResource("1")
+stat = &"food_spawn_rate"
+
+[sub_resource type="Resource" id="Resource_18o5a"]
+script = ExtResource("2")
+stat = &"food_eaten"
+amount = 50.0
+
+[resource]
+script = ExtResource("3")
+base_cost = 300.0
+cost_growth = 1.32
+max_level = 20
+effects = [SubResource("Resource_g7ti1")]
+reveal_when = SubResource("Resource_18o5a")
+unlock_when = null
+id = &"chemotaxis"
+title = "Chemotaxis"
+description = "Follow chemical trails: food is more plentiful around you."
+icon = null
+sort_order = 40

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkinMaterialDef" format=3]
+
+[ext_resource type="Script" uid="uid://cq1dx3c4njob0" path="res://core/defs/skin_material_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+slot = 2
+pattern = 2
+tint = Color(0.9, 0.85, 0.8, 1)
+pattern_scale = 3.5
+pattern_strength = 0.9
+roughness = 0.8
+specular = 0.2
+swatch = Color(0.55, 0.5, 0.45, 1)
+id = &"plates"
+title = "Plates"
+description = "Heavy armor plates with deep seams."
+icon = null
+sort_order = 2

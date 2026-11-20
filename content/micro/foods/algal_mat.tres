@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 10.0
+color = Color(0.2, 0.36, 0.14, 1)
+shape = 10
+scales_with_player = true
+size_ratio = 1.5
+value_exponent = 1.0
+still = true
+glow = 0.12
+player_only = true
+id = &"algal_mat"
+title = "Algal Mat"
+description = "A carpet of algae on the seafloor, far too big to swallow: settle on it and graze."
+icon = null
+sort_order = 27

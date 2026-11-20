@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://bj2qjtb2ggocb" path="res://core/defs/conditions/flag_set.gd" id="3"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="4"]
+
+[sub_resource type="Resource" id="Resource_e0"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.06
+
+[sub_resource type="Resource" id="Resource_size"]
+script = ExtResource("2")
+amount = 600.0
+
+[sub_resource type="Resource" id="Resource_l0"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.02
+
+[sub_resource type="Resource" id="Resource_found"]
+script = ExtResource("3")
+flag = &"found:webbed_feet"
+
+[resource]
+script = ExtResource("4")
+socket_tags = [&"bottom", &"side"]
+reveal_when = SubResource("Resource_found")
+unlock_cost = 80.0
+effects = [SubResource("Resource_e0")]
+per_level_effects = [SubResource("Resource_l0")]
+skills = {
+&"sprint": 1
+}
+find_when = SubResource("Resource_size")
+visual = 4
+color = Color(0.55, 0.75, 0.7, 1)
+id = &"webbed_feet"
+title = "Webbed Feet"
+description = "Skin between the toes: quicker over sand, mud and shallows."
+icon = null
+sort_order = 61

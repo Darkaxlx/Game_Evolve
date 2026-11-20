@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="AbilityDef" format=3]
+
+[ext_resource type="Script" uid="uid://c4s2qo5go1jfx" path="res://phases/creature/abilities/attack_ability.gd" id="1"]
+[ext_resource type="Script" uid="uid://du0pbd43rl4a5" path="res://core/defs/ability_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+input_action = &"attack"
+key_hint = "F"
+cooldown = 1.0
+behavior = ExtResource("1")
+color = Color(1, 0.6, 0.5, 1)
+id = &"attack"
+title = "Attack"
+description = "Strike what's in front of you with the best you have: a weapon, else a mouth, else your hands, else a shove."
+icon = null
+sort_order = 1

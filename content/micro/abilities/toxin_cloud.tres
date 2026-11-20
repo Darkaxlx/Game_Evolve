@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AbilityDef" format=3]
+
+[ext_resource type="Script" uid="uid://8g5sv0vwd6b8" path="res://phases/micro/abilities/toxin_cloud_ability.gd" id="1"]
+[ext_resource type="Script" uid="uid://du0pbd43rl4a5" path="res://core/defs/ability_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+input_action = &"ability_2"
+key_hint = "Q"
+cooldown = 12.0
+cooldown_stats = [&"ability_cooldown_mult", &"toxin_cooldown_mult"]
+behavior = ExtResource("1")
+color = Color(0.65, 1, 0.35, 1)
+id = &"toxin_cloud"
+title = "Toxin Cloud"
+description = "Leaves a poison cloud behind you for 4 s: creatures inside take damage and swim slower."
+icon = null
+sort_order = 1

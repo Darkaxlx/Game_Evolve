@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="StatDef" format=3]
+
+[ext_resource type="Script" uid="uid://ba7ie6nvwwqve" path="res://core/defs/stat_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display = 1
+id = &"gut_echo_share"
+title = "Second digestion"
+icon = null
+sort_order = 29

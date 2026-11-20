@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/bodies/wiwaxia.tres" id="1"]
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+size = 600.0
+size_min = 250.0
+size_max = 2400.0
+min_tier = 5
+spawn_weight = 0.8
+speed = 1.2
+sense_radii = 6.0
+flees = false
+bite_per_size = 0.0
+hp_mult = 2.5
+dna = 4.0
+biomass_per_size = 12.0
+biomass_exponent = 1.4
+body_color = Color(0.3, 0.2, 0.08, 1)
+inner_color = Color(0.95, 0.8, 0.45, 1)
+rim_color = Color(1, 0.85, 0.5, 1)
+body_plan = ExtResource("1")
+id = &"wiwaxia"
+title = "Wiwaxia"
+description = "An early mollusk under overlapping scales and tall blades. Slow and harmless, but it takes a long time to get through."
+icon = null
+sort_order = 14

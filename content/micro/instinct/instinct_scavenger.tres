@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d3x6xhsoc2q4m" path="res://core/defs/conditions/upgrade_level_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_vkhr5"]
+script = ExtResource("1")
+stat = &"instinct_scavenger"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_fmfwr"]
+script = ExtResource("2")
+upgrade = &"instinct_core"
+
+[resource]
+script = ExtResource("3")
+category = &"instinct"
+cost_resource = &"dna"
+base_cost = 120.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_vkhr5")]
+reveal_when = SubResource("Resource_fmfwr")
+unlock_when = null
+id = &"instinct_scavenger"
+title = "Scavenger"
+description = "Instinct chases Mutagens and collects Rupture orbs."
+icon = null
+sort_order = 50
+stage_descriptions = {
+&"creature": "Instinct goes after skeletons it senses (new parts) before food."
+}

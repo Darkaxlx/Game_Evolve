@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_5q6kx"]
+script = ExtResource("1")
+stat = &"pierce_damage"
+op = 0
+value = 1.2
+
+[sub_resource type="Resource" id="Resource_i4o35"]
+script = ExtResource("1")
+stat = &"pierce_drain"
+op = 0
+value = 0.3
+
+[sub_resource type="Resource" id="Resource_251g4"]
+script = ExtResource("1")
+stat = &"pierce_damage"
+op = 0
+value = 0.25
+
+[sub_resource type="Resource" id="Resource_pp4iy"]
+script = ExtResource("1")
+stat = &"pierce_drain"
+op = 0
+value = 0.04
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"front"]
+reveal_when = null
+unlock_cost = 120.0
+effects = [SubResource("Resource_5q6kx"), SubResource("Resource_i4o35")]
+per_level_effects = [SubResource("Resource_251g4"), SubResource("Resource_pp4iy")]
+ancestor = &"proboscis"
+skills = {
+&"bite": 2,
+&"smell": 1
+}
+find_when = null
+visual = 12
+color = Color(0.95, 0.55, 0.75, 1)
+diet_tag = &"any"
+weapon = 3
+strike_cooldown = 0.6
+knockback = 2.0
+id = &"tusked_snout"
+title = "Tusked Snout"
+description = "A snout with tusks that roots up anything: an omnivore's mouth, everything at full value."
+icon = null
+sort_order = 14

@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_cvm7g"]
+script = ExtResource("1")
+stat = &"frenzy_window"
+op = 0
+value = 0.25
+
+[sub_resource type="Resource" id="Resource_qjl7d"]
+script = ExtResource("2")
+stat = &"best_frenzy"
+amount = 2.0
+
+[resource]
+script = ExtResource("3")
+base_cost = 15000.0
+cost_growth = 1.85
+max_level = 5
+effects = [SubResource("Resource_cvm7g")]
+reveal_when = SubResource("Resource_qjl7d")
+unlock_when = null
+carry = 2
+id = &"frenzy_glands"
+title = "Frenzy Glands"
+description = "Your Frenzy combo lasts longer between bites."
+icon = null
+sort_order = 90
+stage_descriptions = {
+&"creature": "Your Frenzy lasts longer between bites, so you tear into a body faster for longer."
+}

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ResourceDef" format=3]
+
+[ext_resource type="Script" uid="uid://bghr2ym22ggux" path="res://core/defs/resource_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+scope = 0
+color = Color(0.78, 0.55, 1, 1)
+reveal_feature = &"hud_dna"
+id = &"dna"
+title = "DNA"
+description = "Genetic material. Spend it on evolution."
+icon = null
+sort_order = 1

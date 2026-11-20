@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EventDef" format=3]
+
+[ext_resource type="Script" uid="uid://ns755m8p643a" path="res://core/defs/event_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+min_tier = 4
+interval_min = 40.0
+interval_max = 90.0
+duration = 4.0
+radius_radii = 2.5
+damage_fraction = 0.25
+treasure = null
+zone = &"tar_pits"
+toast = "The tar is bubbling up! Get clear."
+id = &"tar_seep"
+title = "Tar Seep"
+description = "Tar bubbling up through the ground. Don't be standing in it when it bursts."
+icon = null

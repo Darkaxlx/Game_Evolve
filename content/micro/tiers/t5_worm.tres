@@ -1,0 +1,82 @@
+[gd_resource type="Resource" script_class="TierDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/foods/speck.tres" id="1"]
+[ext_resource type="Script" uid="uid://d1hwrhlj3ky78" path="res://core/defs/spawn_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://content/micro/foods/kelp_spore.tres" id="3"]
+[ext_resource type="Resource" path="res://content/micro/foods/krill_egg.tres" id="4"]
+[ext_resource type="Resource" path="res://content/micro/foods/vent_bloom.tres" id="5"]
+[ext_resource type="Resource" path="res://content/micro/foods/buried_detritus.tres" id="6"]
+[ext_resource type="Resource" path="res://content/micro/foods/algal_mat.tres" id="7"]
+[ext_resource type="Resource" path="res://content/micro/plants/kelp_frond.tres" id="8"]
+[ext_resource type="Script" uid="uid://j4qe2w4bf8q" path="res://core/defs/plant_spawn.gd" id="9"]
+[ext_resource type="Resource" path="res://content/micro/plants/sea_lettuce.tres" id="10"]
+[ext_resource type="Resource" path="res://content/micro/plants/sulfur_tuft.tres" id="11"]
+[ext_resource type="Script" uid="uid://bljdr5x53gj2p" path="res://core/defs/tier_def.gd" id="12"]
+
+[sub_resource type="Resource" id="Resource_23drg"]
+script = ExtResource("2")
+food = ExtResource("1")
+density = 20.0
+
+[sub_resource type="Resource" id="Resource_j5v60"]
+script = ExtResource("2")
+food = ExtResource("3")
+density = 0.6
+max_count = 70
+
+[sub_resource type="Resource" id="Resource_rf1st"]
+script = ExtResource("2")
+food = ExtResource("4")
+density = 0.8
+max_count = 100
+
+[sub_resource type="Resource" id="Resource_7v5nj"]
+script = ExtResource("2")
+food = ExtResource("5")
+density = 0.7
+max_count = 60
+zone = &"thermal_vents"
+
+[sub_resource type="Resource" id="Resource_buried"]
+script = ExtResource("2")
+food = ExtResource("6")
+density = 0.5
+max_count = 40
+
+[sub_resource type="Resource" id="Resource_algal"]
+script = ExtResource("2")
+food = ExtResource("7")
+density = 0.12
+max_count = 12
+
+[sub_resource type="Resource" id="Resource_kex4r"]
+script = ExtResource("9")
+plant = ExtResource("8")
+
+[sub_resource type="Resource" id="Resource_1ll75"]
+script = ExtResource("9")
+plant = ExtResource("10")
+
+[sub_resource type="Resource" id="Resource_fuqpc"]
+script = ExtResource("9")
+plant = ExtResource("11")
+count = 5
+zone = &"thermal_vents"
+
+[resource]
+script = ExtResource("12")
+index = 5
+size_gate = 500.0
+biome_scale = 9000.0
+food_spawns = [SubResource("Resource_23drg"), SubResource("Resource_j5v60"), SubResource("Resource_rf1st"), SubResource("Resource_7v5nj"), SubResource("Resource_buried"), SubResource("Resource_algal")]
+plant_spawns = [SubResource("Resource_kex4r"), SubResource("Resource_1ll75"), SubResource("Resource_fuqpc")]
+external_sockets = 8
+internal_slots = 4
+water_color = Color(0.025, 0.07, 0.08, 1)
+predator_bite_mult = 3.5
+predator_hp_mult = 2.0
+id = &"t5_worm"
+title = "Worm"
+description = "Your cells become one body, with a head and a tail. The seafloor opens up: dig into it, and watch for what hunts above."
+icon = null
+sort_order = 5

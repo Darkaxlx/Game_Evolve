@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 15.0
+tags = [&"plankton"]
+color = Color(1, 0.82, 0.3, 1)
+shape = 6
+radius = 0.25
+scales_with_player = true
+size_ratio = 0.28
+value_exponent = 1.0
+glow = 2.0
+id = &"sun_algae"
+title = "Sunlit Algae"
+description = "Algae gorged on sunlight, bright gold."
+icon = null
+sort_order = 24

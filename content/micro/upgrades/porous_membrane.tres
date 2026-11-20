@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_2l7hv"]
+script = ExtResource("1")
+stat = &"click_power"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_mhloy"]
+script = ExtResource("2")
+stat = &"biomass_earned"
+amount = 15.0
+
+[resource]
+script = ExtResource("3")
+category = &"cell"
+base_cost = 30.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_2l7hv")]
+reveal_when = SubResource("Resource_mhloy")
+unlock_when = null
+carry = 2
+id = &"porous_membrane"
+title = "Porous Membrane"
+description = "Absorb draws in one more."
+icon = null
+sort_order = 10

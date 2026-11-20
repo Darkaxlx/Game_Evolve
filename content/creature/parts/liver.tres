@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_4o35s"]
+script = ExtResource("1")
+stat = &"biomass_gain_mult"
+op = 2
+value = 1.25
+
+[sub_resource type="Resource" id="Resource_ejq6m"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.05
+
+[sub_resource type="Resource" id="Resource_aeqwj"]
+script = ExtResource("1")
+stat = &"biomass_gain_mult"
+op = 2
+value = 1.06
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"internal"]
+reveal_when = null
+unlock_cost = 120.0
+effects = [SubResource("Resource_4o35s"), SubResource("Resource_ejq6m")]
+per_level_effects = [SubResource("Resource_aeqwj")]
+ancestor = &"mitochondria"
+find_when = null
+visual = 7
+color = Color(1, 0.6, 0.3, 1)
+id = &"liver"
+title = "Liver"
+description = "Processes food: more Biomass from every meal."
+icon = null
+sort_order = 22

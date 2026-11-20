@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_fvcom"]
+script = ExtResource("1")
+stat = &"max_hp_mult"
+value = 0.25
+
+[resource]
+script = ExtResource("2")
+kind = 1
+effects = [SubResource("Resource_fvcom")]
+offer_when = null
+color = Color(1, 0.45, 0.5, 1)
+id = &"big_heart"
+title = "Big Heart"
+description = "A heart that keeps going: 25% more health."
+icon = null
+sort_order = 1

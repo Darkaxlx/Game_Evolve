@@ -1,0 +1,1818 @@
+{
+	"generated_at": "2026-11-04T13:37:45",
+	"note_t6_t7": "Tiers 6-7 from the Instinct calibration of 2026-11-11T12:15:35 (no 0.9.2 measure)",
+	"seconds": 180.0,
+	"tiers": {
+		"1": {
+			"carnivore": {
+				"biomass_per_s": {
+					"event:bloom": 15.1536212539314,
+					"forage_auto": 20.0182312389417,
+					"reward": 0.277726346972795
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "generalist",
+				"diet_mult": 1.0,
+				"engulf_ratios": [
+					[
+						"archaea",
+						0.256701995279942
+					],
+					[
+						"bacterium",
+						0.748086530735185
+					],
+					[
+						"bacterium",
+						0.728587548891203
+					],
+					[
+						"bacterium",
+						0.712952093129914
+					]
+				],
+				"engulfs_per_s": 0.0222181077578236,
+				"growth_level": 8,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"algae_clump": 0.627661544158516,
+					"bloom_nectar": 0.244399185336059,
+					"detritus": 0.338826143306809,
+					"speck": 2.55508239214971
+				},
+				"kill_ratios": [],
+				"kills_per_s": 0.0,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 2.14358881,
+				"stats": {
+					"biomass_gain_mult": 2.2,
+					"food_spawn_rate": 1.4,
+					"max_hp_mult": 1.24,
+					"meat_mult": 1.0,
+					"move_speed": 5.28,
+					"pickup_radius": 1.68,
+					"plant_mult": 1.0,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 8.0
+				}
+			},
+			"herbivore": {
+				"biomass_per_s": {
+					"forage_auto": 22.3206597695324,
+					"reward": 0.277726346972795
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "generalist",
+				"diet_mult": 1.0,
+				"engulf_ratios": [
+					[
+						"archaea",
+						0.17350181072572
+					],
+					[
+						"bacterium",
+						0.743505909970753
+					]
+				],
+				"engulfs_per_s": 0.0111090538789118,
+				"growth_level": 8,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"algae_clump": 0.62210701721906,
+					"detritus": 0.416589520459192,
+					"speck": 2.18848361414562
+				},
+				"kill_ratios": [],
+				"kills_per_s": 0.0,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 2.14358881,
+				"stats": {
+					"biomass_gain_mult": 2.2,
+					"food_spawn_rate": 1.4,
+					"max_hp_mult": 1.24,
+					"meat_mult": 1.0,
+					"move_speed": 5.28,
+					"pickup_radius": 1.68,
+					"plant_mult": 1.0,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 8.0
+				}
+			}
+		},
+		"2": {
+			"carnivore": {
+				"biomass_per_s": {
+					"event:bloom": 139.807243884651,
+					"forage_auto": 315.115306892795,
+					"reward": 0.277726346972795
+				},
+				"damage_fraction_per_s": 0.0160679697509134,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [
+					[
+						"archaea",
+						0.0554955532125545
+					],
+					[
+						"archaea",
+						0.0367326087477912
+					],
+					[
+						"flagellate",
+						0.399599223546693
+					],
+					[
+						"archaea",
+						0.0760123920779691
+					],
+					[
+						"bacterium",
+						0.248775113920717
+					],
+					[
+						"flagellate",
+						0.30575820304438
+					],
+					[
+						"archaea",
+						0.0687614258392273
+					],
+					[
+						"flagellate",
+						0.267892658614275
+					],
+					[
+						"bacterium",
+						0.184227077486238
+					],
+					[
+						"rotifer",
+						0.580342046935844
+					],
+					[
+						"rotifer",
+						0.571505558425845
+					],
+					[
+						"bacterium",
+						0.144446988366228
+					],
+					[
+						"heliozoan",
+						0.740724191659694
+					],
+					[
+						"bacterium",
+						0.265792732869678
+					],
+					[
+						"bacterium",
+						0.146069105639423
+					],
+					[
+						"archaea",
+						0.0706928556756651
+					],
+					[
+						"flagellate",
+						0.556616787146255
+					],
+					[
+						"bacterium",
+						0.231482814245864
+					],
+					[
+						"bacterium",
+						0.14872631974625
+					],
+					[
+						"bacterium",
+						0.149396091284735
+					],
+					[
+						"bacterium",
+						0.159265442405211
+					],
+					[
+						"archaea",
+						0.0342538067399276
+					],
+					[
+						"rotifer",
+						0.581488272608741
+					],
+					[
+						"rotifer",
+						0.729521123562898
+					],
+					[
+						"flagellate",
+						0.45736122090486
+					],
+					[
+						"flagellate",
+						0.284687176890602
+					],
+					[
+						"bacterium",
+						0.196094355144647
+					],
+					[
+						"archaea",
+						0.0618000779458074
+					],
+					[
+						"bacterium",
+						0.259346074423837
+					],
+					[
+						"heliozoan",
+						0.738655815512508
+					],
+					[
+						"bacterium",
+						0.157442023818347
+					],
+					[
+						"heliozoan",
+						0.739658224948674
+					],
+					[
+						"bacterium",
+						0.2686391590087
+					],
+					[
+						"bacterium",
+						0.140119949066432
+					],
+					[
+						"rotifer",
+						0.623339759568571
+					],
+					[
+						"rotifer",
+						0.741928463042862
+					],
+					[
+						"heliozoan",
+						0.741887594020408
+					],
+					[
+						"flagellate",
+						0.55453694734803
+					],
+					[
+						"flagellate",
+						0.367488223681394
+					],
+					[
+						"bacterium",
+						0.142874372305889
+					],
+					[
+						"heliozoan",
+						0.742843882248106
+					],
+					[
+						"bacterium",
+						0.211886198635077
+					],
+					[
+						"bacterium",
+						0.147623368967423
+					],
+					[
+						"flagellate",
+						0.519279092543023
+					],
+					[
+						"rotifer",
+						0.595631452466504
+					],
+					[
+						"bacterium",
+						0.145664835748711
+					],
+					[
+						"bacterium",
+						0.149557116214921
+					],
+					[
+						"rotifer",
+						0.73016816815114
+					],
+					[
+						"bacterium",
+						0.254023441630546
+					],
+					[
+						"flagellate",
+						0.49749360791868
+					],
+					[
+						"rotifer",
+						0.679676986056699
+					],
+					[
+						"rotifer",
+						0.553886458219138
+					],
+					[
+						"heliozoan",
+						0.749417155511672
+					]
+				],
+				"engulfs_per_s": 0.294389927791162,
+				"growth_level": 25,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"bloom_nectar": 0.233290131457147,
+					"carrion": 0.194408442880956,
+					"detritus": 0.255508239214971,
+					"speck": 3.20496204406605
+				},
+				"kill_ratios": [
+					[
+						"rotifer",
+						0.870762811464322
+					],
+					[
+						"rotifer",
+						1.01970943636199
+					],
+					[
+						"heliozoan",
+						0.928135741542475
+					],
+					[
+						"heliozoan",
+						1.17296710949717
+					],
+					[
+						"heliozoan",
+						0.990226316080114
+					],
+					[
+						"heliozoan",
+						1.19825421433716
+					],
+					[
+						"rotifer",
+						1.14139066191526
+					],
+					[
+						"heliozoan",
+						0.995888566608873
+					]
+				],
+				"kills_per_s": 0.0444362155156471,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 10.8347059433884,
+				"stats": {
+					"biomass_gain_mult": 3.4,
+					"food_spawn_rate": 1.8,
+					"max_hp_mult": 1.48,
+					"meat_mult": 1.9,
+					"move_speed": 7.52,
+					"pickup_radius": 2.16,
+					"plant_mult": 1.0,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 8.0
+				}
+			},
+			"herbivore": {
+				"biomass_per_s": {
+					"event:bloom": 41.7954269929832,
+					"event:kelp_raft": 224.650783380523,
+					"forage_auto": 376.645365957407,
+					"reward": 0.277726346972795
+				},
+				"damage_fraction_per_s": 0.00276749531113323,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [],
+				"engulfs_per_s": 0.0,
+				"growth_level": 25,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"algae_bead": 0.138863173486397,
+					"algae_clump": 0.488798370672119,
+					"bloom_nectar": 0.0777633771523825,
+					"diatom": 0.994260322162605,
+					"raft_kelp": 0.74430660988709,
+					"speck": 2.61618218848373,
+					"spore_capsule": 0.0166635808183677
+				},
+				"kill_ratios": [],
+				"kills_per_s": 0.0,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 10.8347059433884,
+				"stats": {
+					"biomass_gain_mult": 3.4,
+					"food_spawn_rate": 1.8,
+					"max_hp_mult": 1.48,
+					"meat_mult": 1.0,
+					"move_speed": 7.52,
+					"pickup_radius": 2.16,
+					"plant_mult": 1.6,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 8.0
+				}
+			}
+		},
+		"3": {
+			"carnivore": {
+				"biomass_per_s": {
+					"event:sunbeam": 2.40503031813583,
+					"forage_auto": 2975.42732170318,
+					"gen:chloroplast": 1.20836234378749
+				},
+				"damage_fraction_per_s": 0.0164630914297077,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [
+					[
+						"didinium",
+						0.364954003388612
+					],
+					[
+						"heliozoan",
+						0.21228090148523
+					],
+					[
+						"rotifer",
+						0.121943282065171
+					],
+					[
+						"rotifer",
+						0.279555213518857
+					],
+					[
+						"archaea",
+						0.019924705015245
+					],
+					[
+						"rotifer",
+						0.165162588278736
+					],
+					[
+						"didinium",
+						0.374151633430946
+					],
+					[
+						"archaea",
+						0.015714106901393
+					],
+					[
+						"ciliate",
+						0.24408847234837
+					],
+					[
+						"rotifer",
+						0.137792165092309
+					],
+					[
+						"ciliate",
+						0.185924025039173
+					],
+					[
+						"heliozoan",
+						0.449395070777065
+					],
+					[
+						"ciliate",
+						0.327511140799104
+					],
+					[
+						"rotifer",
+						0.146538912884595
+					],
+					[
+						"ciliate",
+						0.249010896630038
+					],
+					[
+						"bacterium",
+						0.0369326682463522
+					],
+					[
+						"heliozoan",
+						0.265595894194516
+					],
+					[
+						"heliozoan",
+						0.299027218153946
+					],
+					[
+						"rotifer",
+						0.146801639363627
+					],
+					[
+						"amoeba",
+						0.598187340220621
+					],
+					[
+						"amoeba",
+						0.666119976653059
+					],
+					[
+						"didinium",
+						0.692854959904932
+					],
+					[
+						"heliozoan",
+						0.228159244563087
+					],
+					[
+						"ciliate",
+						0.26589888559404
+					],
+					[
+						"didinium",
+						0.60799058819977
+					],
+					[
+						"amoeba",
+						0.585873446893725
+					],
+					[
+						"ciliate",
+						0.353958568059079
+					],
+					[
+						"flagellate",
+						0.0859620960823531
+					],
+					[
+						"flagellate",
+						0.125964141618331
+					],
+					[
+						"heliozoan",
+						0.21891768317786
+					],
+					[
+						"heliozoan",
+						0.283244492482059
+					],
+					[
+						"ciliate",
+						0.309047609916295
+					],
+					[
+						"amoeba",
+						0.744086137020394
+					],
+					[
+						"didinium",
+						0.593117343307014
+					],
+					[
+						"flagellate",
+						0.108421881619706
+					],
+					[
+						"flagellate",
+						0.126833910834115
+					]
+				],
+				"engulfs_per_s": 0.199962969820412,
+				"growth_level": 41,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carrion": 0.111090538789118,
+					"detritus": 0.261062766154427,
+					"speck": 2.91612664321434,
+					"sun_algae": 0.0388816885761912
+				},
+				"kill_ratios": [
+					[
+						"didinium",
+						0.983610152598746
+					],
+					[
+						"didinium",
+						0.850063079947732
+					],
+					[
+						"didinium",
+						0.890981711345183
+					],
+					[
+						"didinium",
+						0.953553167909141
+					]
+				],
+				"kills_per_s": 0.0222181077578236,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 49.7851811249937,
+				"stats": {
+					"biomass_gain_mult": 6.095,
+					"food_spawn_rate": 2.2,
+					"max_hp_mult": 1.72,
+					"meat_mult": 2.05,
+					"move_speed": 9.512,
+					"pickup_radius": 2.88,
+					"plant_mult": 1.0,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 8.0
+				}
+			},
+			"herbivore": {
+				"biomass_per_s": {
+					"event:bloom": 425.906982265995,
+					"forage_auto": 7271.7378836396,
+					"gen:chloroplast": 1.09507837405741
+				},
+				"damage_fraction_per_s": 9.60407764968333e-05,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [],
+				"engulfs_per_s": 0.0,
+				"growth_level": 41,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"algae_bead": 0.333271616367354,
+					"algae_clump": 0.755415663766001,
+					"bloom_nectar": 0.0722088502129266,
+					"diatom": 1.73301240511024,
+					"kelp_blade": 0.561007220885045,
+					"kelp_seed": 0.0388816885761912,
+					"kelp_spore": 0.927605998889134,
+					"speck": 3.24384373264224,
+					"spore_capsule": 0.0277726346972795
+				},
+				"kill_ratios": [],
+				"kills_per_s": 0.0,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 49.7851811249937,
+				"stats": {
+					"biomass_gain_mult": 6.095,
+					"food_spawn_rate": 2.2,
+					"max_hp_mult": 1.72,
+					"meat_mult": 1.0,
+					"move_speed": 9.512,
+					"pickup_radius": 2.88,
+					"plant_mult": 1.75,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 8.0
+				}
+			}
+		},
+		"4": {
+			"carnivore": {
+				"biomass_per_s": {
+					"event:bloom": 3128.29673564013,
+					"forage_auto": 94118.0793447568,
+					"gen:chloroplast": 9.60388437330406
+				},
+				"damage_fraction_per_s": 0.00135889006413502,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [
+					[
+						"tardigrade",
+						0.531267380287033
+					],
+					[
+						"tardigrade",
+						0.661184129838529
+					],
+					[
+						"ciliate",
+						0.0954891431840062
+					],
+					[
+						"tardigrade",
+						0.625676883095186
+					],
+					[
+						"amoeba",
+						0.134331555990752
+					],
+					[
+						"tardigrade",
+						0.554226178720994
+					],
+					[
+						"copepod_larva",
+						0.383007949740651
+					],
+					[
+						"heliozoan",
+						0.110647618648774
+					],
+					[
+						"hydra_polyp",
+						0.722691808214762
+					],
+					[
+						"didinium",
+						0.0821445536429252
+					],
+					[
+						"tardigrade",
+						0.745846721763162
+					],
+					[
+						"copepod_larva",
+						0.49759703443608
+					],
+					[
+						"tardigrade",
+						0.526383960453066
+					],
+					[
+						"rotifer",
+						0.0410941399213069
+					],
+					[
+						"tardigrade",
+						0.672965486364353
+					],
+					[
+						"tardigrade",
+						0.666632630758144
+					],
+					[
+						"copepod_larva",
+						0.470021143309616
+					],
+					[
+						"amoeba",
+						0.247558605802221
+					],
+					[
+						"amoeba",
+						0.145573116463233
+					],
+					[
+						"hydra_polyp",
+						0.463435142649939
+					],
+					[
+						"tardigrade",
+						0.641908956973183
+					],
+					[
+						"tardigrade",
+						0.614786119127554
+					],
+					[
+						"didinium",
+						0.215467173051654
+					],
+					[
+						"tardigrade",
+						0.747640285958468
+					],
+					[
+						"tardigrade",
+						0.561202204879104
+					],
+					[
+						"tardigrade",
+						0.683700934445819
+					],
+					[
+						"ciliate",
+						0.0694196794800511
+					],
+					[
+						"tardigrade",
+						0.5859991908394
+					],
+					[
+						"amoeba",
+						0.256452595677013
+					],
+					[
+						"amoeba",
+						0.253840008736549
+					],
+					[
+						"tardigrade",
+						0.661128423481829
+					],
+					[
+						"copepod_larva",
+						0.442830000149205
+					],
+					[
+						"tardigrade",
+						0.612806238270176
+					],
+					[
+						"copepod_larva",
+						0.468560564574779
+					],
+					[
+						"heliozoan",
+						0.12733565556687
+					],
+					[
+						"ciliate",
+						0.0824977746616013
+					],
+					[
+						"copepod_larva",
+						0.464437720062394
+					]
+				],
+				"engulfs_per_s": 0.205517496759868,
+				"growth_level": 57,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"bloom_nectar": 0.0777633771523825,
+					"carrion": 0.0222181077578236,
+					"krill_egg": 1.08868728013335,
+					"speck": 3.66043325310143
+				},
+				"kill_ratios": [],
+				"kills_per_s": 0.0,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 228.761562390248,
+				"stats": {
+					"biomass_gain_mult": 7.72475,
+					"food_spawn_rate": 2.6,
+					"max_hp_mult": 1.96,
+					"meat_mult": 2.2,
+					"move_speed": 11.304,
+					"pickup_radius": 3.42,
+					"plant_mult": 1.0,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 12.4
+				}
+			},
+			"herbivore": {
+				"biomass_per_s": {
+					"event:kelp_raft": 14086.6995182965,
+					"forage_auto": 107997.354530476,
+					"gen:chloroplast": 9.88635156075418
+				},
+				"damage_fraction_per_s": 0.0132230947549865,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [],
+				"engulfs_per_s": 0.0,
+				"growth_level": 57,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"kelp_blade": 0.655434178855795,
+					"kelp_seed": 0.0444362155156471,
+					"kelp_spore": 0.960933160525869,
+					"lettuce_leaf": 0.411034993519736,
+					"lettuce_seed": 0.0222181077578236,
+					"raft_kelp": 0.322162562488442,
+					"speck": 3.09942603221639,
+					"sulfur_knob": 0.1888539159415,
+					"sulfur_spore": 0.0333271616367354,
+					"vent_bloom": 0.233290131457147
+				},
+				"kill_ratios": [
+					[
+						"heliozoan",
+						0.100590933893551
+					],
+					[
+						"ciliate",
+						0.057647601515946
+					],
+					[
+						"rotifer",
+						0.0314925178664833
+					],
+					[
+						"ciliate",
+						0.0500972241791233
+					],
+					[
+						"rotifer",
+						0.0343915996470282
+					]
+				],
+				"kills_per_s": 0.0277726346972795,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 228.761562390248,
+				"stats": {
+					"biomass_gain_mult": 7.72475,
+					"food_spawn_rate": 2.6,
+					"max_hp_mult": 1.96,
+					"meat_mult": 1.0,
+					"move_speed": 11.304,
+					"pickup_radius": 3.42,
+					"plant_mult": 1.9,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 12.4
+				}
+			}
+		},
+		"5": {
+			"carnivore": {
+				"biomass_per_s": {
+					"event:sunbeam": 534.524231351189,
+					"forage_auto": 389550.200543077,
+					"gen:chloroplast": 55.3890964134288
+				},
+				"damage_fraction_per_s": 0.00473299517849311,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [
+					[
+						"copepod_larva",
+						0.0508386626146023
+					],
+					[
+						"nematode",
+						0.43183258428718
+					],
+					[
+						"heliozoan",
+						0.0166276148898502
+					],
+					[
+						"didinium",
+						0.0239012334443359
+					],
+					[
+						"ciliate",
+						0.0152256076757247
+					],
+					[
+						"nematode",
+						0.457357519812737
+					],
+					[
+						"tardigrade",
+						0.550157388455354
+					],
+					[
+						"rotifer",
+						0.0169325079148138
+					],
+					[
+						"didinium",
+						0.0559649681546835
+					],
+					[
+						"amoeba",
+						0.0832670027610963
+					],
+					[
+						"amoeba",
+						0.03930181303955
+					],
+					[
+						"didinium",
+						0.0272915858422769
+					],
+					[
+						"ciliate",
+						0.0286782347778916
+					],
+					[
+						"didinium",
+						0.0287403708554466
+					],
+					[
+						"didinium",
+						0.0611962004160391
+					],
+					[
+						"copepod_larva",
+						0.112835457211933
+					],
+					[
+						"copepod_larva",
+						0.151805990360148
+					],
+					[
+						"hydra_polyp",
+						0.281135141451635
+					],
+					[
+						"heliozoan",
+						0.0376315059447167
+					],
+					[
+						"copepod_larva",
+						0.150043848735119
+					],
+					[
+						"copepod_larva",
+						0.102475449110119
+					],
+					[
+						"tardigrade",
+						0.47832479595218
+					],
+					[
+						"ciliate",
+						0.0302367367161183
+					],
+					[
+						"nematode",
+						0.624990377285446
+					],
+					[
+						"copepod_larva",
+						0.151795283609314
+					],
+					[
+						"amoeba",
+						0.0699788402430832
+					],
+					[
+						"tardigrade",
+						0.301486724637491
+					],
+					[
+						"nematode",
+						0.404549008340543
+					],
+					[
+						"nematode",
+						0.718854224204252
+					],
+					[
+						"tardigrade",
+						0.410548731966392
+					],
+					[
+						"copepod_larva",
+						0.0767180608176446
+					],
+					[
+						"amoeba",
+						0.0887895594878414
+					],
+					[
+						"didinium",
+						0.0601496649923504
+					],
+					[
+						"tardigrade",
+						0.307472580323113
+					],
+					[
+						"heliozoan",
+						0.0324383275872357
+					],
+					[
+						"nematode",
+						0.40543237467507
+					],
+					[
+						"nematode",
+						0.446931821010053
+					],
+					[
+						"hydra_polyp",
+						0.120168523506625
+					],
+					[
+						"ciliate",
+						0.0301758826591688
+					],
+					[
+						"hydra_polyp",
+						0.145898605207785
+					],
+					[
+						"tardigrade",
+						0.505324902630485
+					],
+					[
+						"amoeba",
+						0.0557914831835058
+					],
+					[
+						"tardigrade",
+						0.433775453649518
+					],
+					[
+						"hydra_polyp",
+						0.251525798087759
+					],
+					[
+						"amoeba",
+						0.0882040686418735
+					],
+					[
+						"tardigrade",
+						0.49901919554638
+					],
+					[
+						"copepod_larva",
+						0.151751940173311
+					],
+					[
+						"nematode",
+						0.606550264038874
+					],
+					[
+						"didinium",
+						0.0314847223613687
+					],
+					[
+						"tardigrade",
+						0.16608570093289
+					],
+					[
+						"nematode",
+						0.729571857431533
+					],
+					[
+						"tardigrade",
+						0.47845029933719
+					]
+				],
+				"engulfs_per_s": 0.288835400851706,
+				"growth_level": 70,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carrion": 0.199962969820412,
+					"gene_fragment": 0.0111090538789118,
+					"krill_egg": 2.05517496759868,
+					"speck": 5.66006295130555,
+					"sun_algae": 0.0277726346972795
+				},
+				"kill_ratios": [
+					[
+						"planarian",
+						0.828712859113504
+					],
+					[
+						"daphnia",
+						1.14047362651206
+					],
+					[
+						"daphnia",
+						0.992499262511084
+					],
+					[
+						"daphnia",
+						1.09037930953801
+					]
+				],
+				"kills_per_s": 0.0222181077578236,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 789.746956799444,
+				"stats": {
+					"biomass_gain_mult": 8.188235,
+					"food_spawn_rate": 3.0,
+					"max_hp_mult": 2.2,
+					"meat_mult": 2.35,
+					"move_speed": 13.096,
+					"pickup_radius": 3.96,
+					"plant_mult": 1.0,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 13.2
+				}
+			},
+			"herbivore": {
+				"biomass_per_s": {
+					"event:kelp_raft": 117286.489988677,
+					"forage_auto": 1110030.49654653,
+					"gen:chloroplast": 52.4738808127221
+				},
+				"damage_fraction_per_s": 0.00282648535672034,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [],
+				"engulfs_per_s": 0.0,
+				"growth_level": 70,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"kelp_blade": 0.649879651916339,
+					"kelp_seed": 0.0444362155156471,
+					"kelp_spore": 1.23310498055921,
+					"lettuce_leaf": 1.28865024995377,
+					"lettuce_seed": 0.0666543232734707,
+					"raft_kelp": 0.205517496759868,
+					"speck": 5.86002592112597,
+					"sulfur_knob": 0.511016478429942,
+					"sulfur_spore": 0.0666543232734707,
+					"vent_bloom": 0.944269579707502
+				},
+				"kill_ratios": [
+					[
+						"copepod_larva",
+						0.0981157887042875
+					],
+					[
+						"heliozoan",
+						0.0348006583904722
+					],
+					[
+						"heliozoan",
+						0.0343272579082121
+					],
+					[
+						"hydra_polyp",
+						0.279234538677314
+					],
+					[
+						"copepod_larva",
+						0.104391745749222
+					],
+					[
+						"hydra_polyp",
+						0.139533995535983
+					],
+					[
+						"ciliate",
+						0.0300053055076959
+					],
+					[
+						"heliozoan",
+						0.0309714085553939
+					]
+				],
+				"kills_per_s": 0.0444362155156471,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 789.746956799444,
+				"stats": {
+					"biomass_gain_mult": 8.188235,
+					"food_spawn_rate": 3.0,
+					"max_hp_mult": 2.2,
+					"meat_mult": 1.0,
+					"move_speed": 13.096,
+					"pickup_radius": 3.96,
+					"plant_mult": 2.05,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 13.2
+				}
+			}
+		},
+		"6": {
+			"carnivore": {
+				"biomass_per_s": {
+					"event:sunbeam": 101960.234871033,
+					"forage_auto": 4111632.43589545,
+					"gen:chloroplast": 703.495311802991
+				},
+				"damage_fraction_per_s": 0.0097075234981628,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [
+					[
+						"opabinia",
+						0.134966124559697
+					],
+					[
+						"eurypterus",
+						0.586444207403414
+					],
+					[
+						"trilobite",
+						0.708248861581167
+					],
+					[
+						"marrella",
+						0.0510696673251396
+					],
+					[
+						"trilobite",
+						0.561017675087148
+					],
+					[
+						"hallucigenia",
+						0.29931291206931
+					],
+					[
+						"arandaspis",
+						0.257300698099753
+					],
+					[
+						"daphnia",
+						0.336926532140492
+					],
+					[
+						"marrella",
+						0.202323909840252
+					],
+					[
+						"fish_fry",
+						0.734863251481605
+					],
+					[
+						"marrella",
+						0.0464908453878528
+					],
+					[
+						"orthocone",
+						0.678921342004206
+					],
+					[
+						"marrella",
+						0.180541605108119
+					],
+					[
+						"wiwaxia",
+						0.266363167662313
+					],
+					[
+						"daphnia",
+						0.133003437206021
+					],
+					[
+						"pikaia",
+						0.632929888056287
+					],
+					[
+						"fish_fry",
+						0.61716742780683
+					],
+					[
+						"pikaia",
+						0.147068446931083
+					],
+					[
+						"daphnia",
+						0.13779597436918
+					],
+					[
+						"pikaia",
+						0.146111230223327
+					],
+					[
+						"marrella",
+						0.0725095963750203
+					],
+					[
+						"planarian",
+						0.12107025229948
+					],
+					[
+						"daphnia",
+						0.144115124901224
+					],
+					[
+						"planarian",
+						0.128947742856941
+					]
+				],
+				"engulfs_per_s": 0.133308646546941,
+				"growth_level": 90,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"buried_detritus": 0.211072023699324,
+					"carrion": 0.12219959266803,
+					"krill_egg": 1.57748565080547,
+					"speck": 4.33808553971505,
+					"sun_algae": 0.166635808183677
+				},
+				"kill_ratios": [
+					[
+						"arandaspis",
+						1.11097111938273
+					],
+					[
+						"arandaspis",
+						0.866719544347345
+					],
+					[
+						"trilobite",
+						1.19742907649853
+					],
+					[
+						"arandaspis",
+						1.17369923954186
+					],
+					[
+						"arandaspis",
+						1.22886951967036
+					],
+					[
+						"pikaia",
+						0.959270177689431
+					]
+				],
+				"kills_per_s": 0.0333271616367354,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 5313.02261184831,
+				"stats": {
+					"biomass_gain_mult": 8.8135184,
+					"food_spawn_rate": 3.0,
+					"max_hp_mult": 2.44,
+					"meat_mult": 2.64,
+					"move_speed": 15.08,
+					"pickup_radius": 4.44,
+					"plant_mult": 1.0,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 13.2
+				}
+			},
+			"herbivore": {
+				"biomass_per_s": {
+					"event:bloom": 11855.2954152649,
+					"event:kelp_raft": 845157.450192203,
+					"event:sunbeam": 114228.581737841,
+					"forage_auto": 9167380.15526691,
+					"gen:chloroplast": 674.781217443685
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [],
+				"engulfs_per_s": 0.0,
+				"growth_level": 90,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"algal_mat": 0.866506202555119,
+					"bloom_nectar": 0.0111090538789118,
+					"buried_detritus": 0.244399185336059,
+					"kelp_blade": 0.533234586187766,
+					"kelp_seed": 0.0333271616367354,
+					"kelp_spore": 1.10535086095172,
+					"lettuce_leaf": 1.2719866691354,
+					"lettuce_seed": 0.0722088502129266,
+					"raft_kelp": 0.116645065728574,
+					"speck": 5.93778929827835,
+					"sulfur_knob": 0.116645065728574,
+					"sulfur_spore": 0.0166635808183677,
+					"sun_algae": 0.166635808183677,
+					"vent_bloom": 0.49990742455103
+				},
+				"kill_ratios": [
+					[
+						"opabinia",
+						0.0809075789255758
+					],
+					[
+						"opabinia",
+						0.0578757775651129
+					],
+					[
+						"planarian",
+						0.121808639324283
+					],
+					[
+						"moon_jelly",
+						0.427528984743353
+					],
+					[
+						"marrella",
+						0.0801089570081771
+					],
+					[
+						"marrella",
+						0.0774204820397239
+					],
+					[
+						"marrella",
+						0.0386632944987447
+					],
+					[
+						"hallucigenia",
+						0.215538049295803
+					],
+					[
+						"pikaia",
+						0.143014183294093
+					],
+					[
+						"daphnia",
+						0.131970927749245
+					]
+				],
+				"kills_per_s": 0.0555452693945589,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 5313.02261184831,
+				"stats": {
+					"biomass_gain_mult": 8.8135184,
+					"food_spawn_rate": 3.0,
+					"max_hp_mult": 2.44,
+					"meat_mult": 1.0,
+					"move_speed": 15.08,
+					"pickup_radius": 4.44,
+					"plant_mult": 2.05,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 13.2
+				}
+			}
+		},
+		"7": {
+			"carnivore": {
+				"biomass_per_s": {
+					"event:sunbeam": 224728.946364873,
+					"forage_auto": 38831720.420743,
+					"gen:chloroplast": 2921.11629715907
+				},
+				"damage_fraction_per_s": 0.000576118204160074,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [
+					[
+						"arandaspis",
+						0.382528198588296
+					],
+					[
+						"pikaia",
+						0.29781482886006
+					],
+					[
+						"arandaspis",
+						0.361904908191593
+					],
+					[
+						"trilobite",
+						0.391563708825469
+					],
+					[
+						"bothriolepis",
+						0.747339443947865
+					],
+					[
+						"bothriolepis",
+						0.6451403753284
+					],
+					[
+						"ammonite",
+						0.632411231763483
+					],
+					[
+						"pikaia",
+						0.084181976222036
+					],
+					[
+						"planarian",
+						0.0459779684883788
+					],
+					[
+						"coelacanth",
+						0.468686763317575
+					],
+					[
+						"coelacanth",
+						0.472076008788027
+					],
+					[
+						"pikaia",
+						0.327003863082372
+					],
+					[
+						"fish_fry",
+						0.369449258647407
+					],
+					[
+						"opabinia",
+						0.16955086711631
+					],
+					[
+						"cladoselache",
+						0.582997405696158
+					],
+					[
+						"bothriolepis",
+						0.453823442861748
+					],
+					[
+						"orthocone",
+						0.551312788457267
+					],
+					[
+						"bothriolepis",
+						0.319401566935451
+					],
+					[
+						"marrella",
+						0.0335308658138094
+					],
+					[
+						"arandaspis",
+						0.0762642429775883
+					],
+					[
+						"arandaspis",
+						0.456293655407264
+					],
+					[
+						"pikaia",
+						0.237431115998863
+					],
+					[
+						"bothriolepis",
+						0.635682571961137
+					],
+					[
+						"wiwaxia",
+						0.0705027219876278
+					],
+					[
+						"opabinia",
+						0.101083109393404
+					],
+					[
+						"planarian",
+						0.0571405394199286
+					],
+					[
+						"marrella",
+						0.0469377566623137
+					],
+					[
+						"eurypterus",
+						0.693969335536581
+					],
+					[
+						"hallucigenia",
+						0.0476537646465268
+					],
+					[
+						"cladoselache",
+						0.34649159434047
+					],
+					[
+						"pikaia",
+						0.113194122596419
+					],
+					[
+						"hallucigenia",
+						0.0397459590160152
+					],
+					[
+						"pikaia",
+						0.22971236894585
+					],
+					[
+						"arandaspis",
+						0.132652032241812
+					],
+					[
+						"bothriolepis",
+						0.68868164647951
+					],
+					[
+						"pikaia",
+						0.061671623536638
+					],
+					[
+						"planarian",
+						0.106521979516181
+					],
+					[
+						"opabinia",
+						0.0928971268279777
+					],
+					[
+						"pikaia",
+						0.139511362346891
+					],
+					[
+						"trilobite",
+						0.210937519571315
+					],
+					[
+						"pikaia",
+						0.0449379521587267
+					],
+					[
+						"ammonite",
+						0.650898465976089
+					],
+					[
+						"daphnia",
+						0.128434095131574
+					]
+				],
+				"engulfs_per_s": 0.238844658396603,
+				"growth_level": 103,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"buried_detritus": 0.105536011849662,
+					"carrion": 0.222181077578236,
+					"krill_egg": 1.96074800962793,
+					"speck": 6.46546935752666,
+					"sun_algae": 0.166635808183677
+				},
+				"kill_ratios": [
+					[
+						"ammonite",
+						1.17164676710027
+					],
+					[
+						"ammonite",
+						1.05333675615612
+					],
+					[
+						"ammonite",
+						1.0453412706229
+					],
+					[
+						"ammonite",
+						1.09344354113873
+					],
+					[
+						"ammonite",
+						0.853468173832624
+					],
+					[
+						"ammonite",
+						1.15961099507265
+					],
+					[
+						"fish_fry",
+						0.812764586843175
+					],
+					[
+						"fish_fry",
+						0.806296004203447
+					],
+					[
+						"ammonite",
+						0.895789868789864
+					],
+					[
+						"ammonite",
+						0.947937580055162
+					],
+					[
+						"coelacanth",
+						0.94490919670694
+					],
+					[
+						"bothriolepis",
+						1.02653361815983
+					]
+				],
+				"kills_per_s": 0.0666543232734707,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 18341.9950243036,
+				"stats": {
+					"biomass_gain_mult": 9.2154863,
+					"food_spawn_rate": 3.0,
+					"max_hp_mult": 2.5,
+					"meat_mult": 2.64,
+					"move_speed": 16.04,
+					"pickup_radius": 4.56,
+					"plant_mult": 1.0,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 13.2
+				}
+			},
+			"herbivore": {
+				"biomass_per_s": {
+					"forage_auto": 53216805.5233229,
+					"gen:chloroplast": 2857.61376895996
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"engulf_ratios": [],
+				"engulfs_per_s": 0.0,
+				"growth_level": 103,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"algal_mat": 0.749861136826545,
+					"buried_detritus": 0.277726346972795,
+					"kelp_blade": 0.677652286613619,
+					"kelp_seed": 0.0666543232734707,
+					"kelp_spore": 1.46639511201636,
+					"lettuce_leaf": 1.4108498426218,
+					"lettuce_seed": 0.0777633771523825,
+					"speck": 5.36567302351439,
+					"sulfur_knob": 0.172190335123133,
+					"sulfur_spore": 0.0277726346972795,
+					"vent_bloom": 0.155526754304765
+				},
+				"kill_ratios": [
+					[
+						"ammonite",
+						0.202295269623107
+					]
+				],
+				"kills_per_s": 0.00555452693945589,
+				"ruptures_per_hour": 0.0,
+				"sim_seconds": 180.033333333326,
+				"size": 18341.9950243036,
+				"stats": {
+					"biomass_gain_mult": 9.2154863,
+					"food_spawn_rate": 3.0,
+					"max_hp_mult": 2.5,
+					"meat_mult": 1.0,
+					"move_speed": 16.04,
+					"pickup_radius": 4.56,
+					"plant_mult": 2.05,
+					"prey_biomass_mult": 1.0,
+					"sense_radius": 13.2
+				}
+			}
+		}
+	}
+}

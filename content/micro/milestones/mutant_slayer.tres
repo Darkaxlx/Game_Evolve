@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MilestoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://cwg4xbi2eboqy" path="res://core/defs/effects/grant_resource_effect.gd" id="2"]
+[ext_resource type="Script" uid="uid://dpjkyfhghs0ow" path="res://core/defs/milestone_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_k7prn"]
+script = ExtResource("1")
+stat = &"mutants_defeated"
+
+[sub_resource type="Resource" id="Resource_phjp1"]
+script = ExtResource("2")
+resource = &"dna"
+amount = 20.0
+
+[resource]
+script = ExtResource("3")
+condition = SubResource("Resource_k7prn")
+rewards = [SubResource("Resource_phjp1")]
+hidden_until = null
+id = &"mutant_slayer"
+title = "Mutant Hunter"
+description = "Defeat a mutant."
+icon = null
+sort_order = 80

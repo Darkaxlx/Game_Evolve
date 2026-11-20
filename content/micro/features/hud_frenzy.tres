@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="FeatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://bdhsijdd2fd3q" path="res://core/defs/feature_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_wowhs"]
+script = ExtResource("1")
+key = &"tier"
+amount = 2.0
+
+[resource]
+script = ExtResource("2")
+reveal_when = SubResource("Resource_wowhs")
+toast = "Frenzy: eat in quick succession to multiply the Biomass you get."
+id = &"hud_frenzy"
+title = "Frenzy"
+icon = null

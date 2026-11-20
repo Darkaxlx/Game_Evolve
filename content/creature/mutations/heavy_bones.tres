@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_1b6vq"]
+script = ExtResource("1")
+stat = &"grow_cost_mult"
+op = 2
+value = 0.9
+
+[resource]
+script = ExtResource("2")
+effects = [SubResource("Resource_1b6vq")]
+offer_when = null
+color = Color(0.9, 0.85, 0.75, 1)
+id = &"heavy_bones"
+title = "Heavy Bones"
+description = "Bones that grow easily: growing costs 10% less."
+icon = null
+sort_order = 11

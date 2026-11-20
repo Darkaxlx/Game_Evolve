@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_5kv3j"]
+script = ExtResource("1")
+stat = &"damage_taken_mult"
+op = 2
+value = 0.75
+
+[sub_resource type="Resource" id="Resource_17b5n"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = -0.08
+
+[resource]
+script = ExtResource("2")
+kind = 1
+effects = [SubResource("Resource_5kv3j"), SubResource("Resource_17b5n")]
+offer_when = null
+excludes = [&"glass_membrane"]
+color = Color(0.5, 0.8, 1, 1)
+id = &"thick_hide"
+title = "Thick Hide"
+description = "Take 25% less damage, but swim 8% slower."
+icon = null
+sort_order = 5
+stage_descriptions = {
+&"creature": "Take 25% less damage, but move 8% slower."
+}

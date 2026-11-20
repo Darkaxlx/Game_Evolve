@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PlantDef" format=3]
+
+[ext_resource type="Resource" path="res://content/creature/foods/cycad_leaf.tres" id="1"]
+[ext_resource type="Script" uid="uid://b7gq685u6r8bo" path="res://core/defs/plant_def.gd" id="2"]
+[ext_resource type="Resource" path="res://content/creature/foods/cycad_cone.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+form = 6
+leaf = ExtResource("1")
+leaves = 6
+regrow_seconds = 35.0
+length_radii = 4.0
+leaf_scale = 0.08
+stalk_color = Color(0.38, 0.52, 0.26, 1)
+seed_pod = ExtResource("3")
+height_m = 2.2
+spacing_m = 8.0
+habitat = [&"fern_thicket", &"highland_scrub"]
+density = 0.35
+browse_worth = 6000000.0
+id = &"cycad"
+title = "Cycad"
+description = "A stout trunk under a crown of stiff leaves, with a cone in the middle."
+icon = null
+sort_order = 2

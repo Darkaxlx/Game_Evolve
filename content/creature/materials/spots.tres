@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="SkinMaterialDef" format=3]
+
+[ext_resource type="Script" uid="uid://cq1dx3c4njob0" path="res://core/defs/skin_material_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+slot = 6
+pattern = 6
+pattern_scale = 3.5
+pattern_strength = 0.9
+swatch = Color(0.7, 0.6, 0.35, 1)
+id = &"spots"
+title = "Spots"
+description = "Bold spots, for warning or hiding."
+icon = null
+sort_order = 6

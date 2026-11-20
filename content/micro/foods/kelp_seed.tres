@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+color = Color(1, 0.95, 0.5, 1)
+shape = 4
+radius = 1.0
+value_exponent = 1.3
+dna = 1.2
+still = true
+id = &"kelp_seed"
+title = "Kelp Seed Pod"
+description = "A glowing seed pod at the tip of a frond."
+icon = null

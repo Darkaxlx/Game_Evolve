@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="PlantDef" format=3]
+
+[ext_resource type="Resource" path="res://content/creature/foods/fallen_fruit.tres" id="1"]
+[ext_resource type="Script" uid="uid://b7gq685u6r8bo" path="res://core/defs/plant_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+form = 7
+leaf = ExtResource("1")
+leaves = 0
+length_radii = 12.0
+stalk_color = Color(0.36, 0.5, 0.24, 1)
+seed_pod = null
+height_m = 22.0
+spacing_m = 30.0
+habitat = [&"fern_thicket", &"tar_pits"]
+density = 0.45
+id = &"scale_tree"
+title = "Scale Tree"
+description = "A towering trunk in diamond scales, its leaves far out of reach. Ram it and fruit comes down."
+icon = null
+sort_order = 3

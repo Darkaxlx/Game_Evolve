@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="PlantDef" format=3]
+
+[ext_resource type="Resource" path="res://content/creature/foods/tar_reed_stalk.tres" id="1"]
+[ext_resource type="Script" uid="uid://b7gq685u6r8bo" path="res://core/defs/plant_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+form = 8
+leaf = ExtResource("1")
+leaves = 5
+regrow_seconds = 35.0
+length_radii = 3.5
+leaf_scale = 0.08
+stalk_color = Color(0.25, 0.28, 0.16, 1)
+seed_pod = null
+height_m = 2.0
+spacing_m = 3.5
+habitat = [&"tar_pits"]
+id = &"tar_reed"
+title = "Tar Reed"
+description = "Dark reeds at the edge of the tar."
+icon = null
+sort_order = 4

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_oslkb"]
+script = ExtResource("1")
+stat = &"instinct_habits"
+op = 0
+
+[sub_resource type="Resource" id="Resource_280or"]
+script = ExtResource("2")
+key = &"brain_level"
+
+[resource]
+script = ExtResource("3")
+category = &"instinct"
+cost_resource = &"dna"
+base_cost = 60.0
+cost_growth = 1.7
+max_level = 5
+effects = [SubResource("Resource_oslkb")]
+reveal_when = SubResource("Resource_280or")
+unlock_when = null
+id = &"habits"
+title = "Habits"
+description = "Instinct watches you. While you steer, it learns: what it earns while you're away moves 10% of the way toward what you earn, per level."
+icon = null
+sort_order = 20

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_dcrfu"]
+script = ExtResource("1")
+stat = &"cell_metabolism_mult"
+op = 2
+value = 1.3
+
+[resource]
+script = ExtResource("2")
+kind = 3
+effects = [SubResource("Resource_dcrfu")]
+offer_when = null
+color = Color(1, 0.8, 0.45, 1)
+id = &"warm_cells"
+title = "Warm Cells"
+description = "Every cell runs a little hotter: Cellular Metabolism ×1.3."
+icon = null
+sort_order = 12

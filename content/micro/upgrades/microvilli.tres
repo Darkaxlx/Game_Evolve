@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_3e1fk"]
+script = ExtResource("1")
+stat = &"click_power"
+op = 2
+value = 3.0
+
+[sub_resource type="Resource" id="Resource_ge2ls"]
+script = ExtResource("1")
+stat = &"click_share"
+op = 0
+value = 0.04
+
+[sub_resource type="Resource" id="Resource_gqxjn"]
+script = ExtResource("2")
+key = &"tier"
+amount = 2.0
+
+[resource]
+script = ExtResource("3")
+category = &"cell"
+base_cost = 15000.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_3e1fk"), SubResource("Resource_ge2ls")]
+reveal_when = SubResource("Resource_gqxjn")
+unlock_when = null
+carry = 2
+id = &"microvilli"
+title = "Microvilli"
+description = "A brush of tiny folds: Absorb draws in three times as much, and another 4% of what you earn per second."
+icon = null
+sort_order = 16

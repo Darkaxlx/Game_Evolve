@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 3200.0
+color = Color(0.45, 0.62, 0.22, 1)
+shape = 6
+radius = 0.5
+scales_with_player = true
+size_ratio = 0.38
+value_exponent = 1.0
+still = true
+glow = 0.15
+id = &"beach_wrack"
+title = "Beach Wrack"
+description = "Kelp the tide left on the sand: the shore's grazing."
+icon = null

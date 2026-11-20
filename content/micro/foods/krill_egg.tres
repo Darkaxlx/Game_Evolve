@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 2200.0
+tags = [&"meat"]
+color = Color(1, 0.55, 0.6, 1)
+shape = 2
+radius = 0.95
+id = &"krill_egg"
+title = "Krill Egg Mass"
+description = "A bubbly cluster of eggs, rich in fat."
+icon = null
+sort_order = 5

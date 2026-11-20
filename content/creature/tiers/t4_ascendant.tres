@@ -1,0 +1,75 @@
+[gd_resource type="Resource" script_class="CreatureTierDef" format=3]
+
+[ext_resource type="Resource" path="res://content/creature/foods/beach_wrack.tres" id="1"]
+[ext_resource type="Script" uid="uid://d1hwrhlj3ky78" path="res://core/defs/spawn_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://content/creature/foods/mushroom.tres" id="3"]
+[ext_resource type="Resource" path="res://content/creature/plants/tree_fern.tres" id="4"]
+[ext_resource type="Script" uid="uid://j4qe2w4bf8q" path="res://core/defs/plant_spawn.gd" id="5"]
+[ext_resource type="Resource" path="res://content/creature/plants/cycad.tres" id="6"]
+[ext_resource type="Resource" path="res://content/creature/plants/scale_tree.tres" id="7"]
+[ext_resource type="Resource" path="res://content/creature/plants/tar_reed.tres" id="8"]
+[ext_resource type="Script" uid="uid://hp1xjb1vb8up" path="res://core/defs/creature_tier_def.gd" id="9"]
+
+[sub_resource type="Resource" id="Resource_3y0j1"]
+script = ExtResource("2")
+food = ExtResource("1")
+density = 0.4
+max_count = 80
+zone = &"shoreline"
+
+[sub_resource type="Resource" id="Resource_4qdo1"]
+script = ExtResource("2")
+food = ExtResource("3")
+density = 0.64
+max_count = 120
+
+[sub_resource type="Resource" id="Resource_20fqn"]
+script = ExtResource("5")
+plant = ExtResource("4")
+zone = &"fern_thicket"
+
+[sub_resource type="Resource" id="Resource_jmad4"]
+script = ExtResource("5")
+plant = ExtResource("6")
+count = 5
+
+[sub_resource type="Resource" id="Resource_or8xy"]
+script = ExtResource("5")
+plant = ExtResource("7")
+count = 5
+zone = &"fern_thicket"
+
+[sub_resource type="Resource" id="Resource_0jg5a"]
+script = ExtResource("5")
+plant = ExtResource("8")
+count = 6
+zone = &"tar_pits"
+
+[resource]
+script = ExtResource("9")
+complexity = 32
+organ_slots = 6
+hill_height_radii = 1.8
+hill_spacing_radii = 44.0
+undergrowth = {
+&"fern_thicket": {
+"fern": 4.0,
+"grass": 1.0
+},
+&"highland_scrub": {
+"grass": 2.5
+},
+&"shoreline": {
+"grass": 0.6
+}
+}
+index = 4
+size_gate = 30000.0
+biome_scale = 12000.0
+food_spawns = [SubResource("Resource_3y0j1"), SubResource("Resource_4qdo1")]
+plant_spawns = [SubResource("Resource_20fqn"), SubResource("Resource_jmad4"), SubResource("Resource_or8xy"), SubResource("Resource_0jg5a")]
+id = &"t4_ascendant"
+title = "Ascendant"
+description = "Big enough to cross the Tar Pits, where the Gorgon hunts. Something is changing behind your eyes."
+icon = null
+sort_order = 4

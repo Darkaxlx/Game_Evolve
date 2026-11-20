@@ -1,0 +1,97 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+role = 1
+size = 150.0
+size_min = 40.0
+size_max = 500.0
+speed = 2.8
+sense_radii = 8.0
+flees = false
+diet = [&"meat"]
+hunts = true
+hp_mult = 1.4
+dna = 3.0
+biomass_per_size = 14400.0
+biomass_exponent = 1.0
+lunge_windup = 0.8
+lunge_time = 0.5
+lunge_speed_mult = 3.5
+lunge_damage_seconds = 2.5
+lunge_knockback = 12.0
+zones = [&"shoreline"]
+body_color = Color(0.32, 0.36, 0.25, 1)
+inner_color = Color(0.62, 0.6, 0.42, 1)
+rim_color = Color(0.9, 0.5, 0.3, 1)
+body_plan = null
+land_body = {
+"body": {
+"blend": 0.25,
+"shapes": [{
+"c": [0.0, 0.0, 0.35],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.55, 0.28, 0.75]
+}, {
+"c": [0.0, 0.0, -0.45],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.42, 0.24, 0.45]
+}, {
+"c": [0.0, 0.0, -0.95],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.3, 0.2, 0.38]
+}]
+},
+"legs": [{
+"mirror": true,
+"p": [0.5040827, -0.1, 0.5],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.6, 0.5, 0.45]
+}, {
+"mirror": true,
+"p": [0.49491048, -0.1, 0.15],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.6, 0.5, 0.45]
+}, {
+"mirror": true,
+"p": [0.4319601, -0.05, -0.2],
+"part": "lobe_fins",
+"style": "jointed"
+}, {
+"mirror": true,
+"p": [0.4, 0.0, 0.8672576],
+"part": "arms",
+"style": "jointed",
+"thick": [0.9, 0.8, 1.1]
+}, {
+"mirror": false,
+"p": [0.0, 0.0, -1.3305343],
+"part": "tail",
+"style": "jointed"
+}],
+"organs": [],
+"parts": [{
+"mirror": false,
+"n": [0.0, 0.97347766, 0.22878228],
+"p": [0.0, 0.23850131, 0.75],
+"part": "eyes"
+}]
+}
+id = &"sea_scorpion"
+title = "Sea Scorpion"
+description = "It waits at the water's edge, then lunges along a line you can see coming."
+icon = null
+sort_order = 4

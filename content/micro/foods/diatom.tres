@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 22.0
+color = Color(0.6, 0.95, 1, 1)
+shape = 3
+radius = 0.24
+id = &"diatom"
+title = "Diatom"
+description = "A tiny alga in a geometric glass shell."
+icon = null
+sort_order = 3

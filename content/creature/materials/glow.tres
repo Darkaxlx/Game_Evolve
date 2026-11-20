@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="SkinMaterialDef" format=3]
+
+[ext_resource type="Script" uid="uid://cq1dx3c4njob0" path="res://core/defs/skin_material_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+slot = 7
+pattern = 7
+tint = Color(0.9, 1, 1, 1)
+pattern_scale = 3.0
+pattern_strength = 0.8
+roughness = 0.5
+specular = 0.4
+glow = 0.55
+swatch = Color(0.4, 1, 0.9, 1)
+id = &"glow"
+title = "Glow"
+description = "Bioluminescent skin: the tide pool's light, kept."
+icon = null
+sort_order = 7

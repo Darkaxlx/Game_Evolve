@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_ie7xh"]
+script = ExtResource("1")
+stat = &"pickup_radius"
+value = 0.05
+
+[sub_resource type="Resource" id="Resource_epuls"]
+script = ExtResource("2")
+amount = 24.0
+
+[resource]
+script = ExtResource("3")
+base_cost = 6000000.0
+cost_growth = 1.3
+max_level = 10
+effects = [SubResource("Resource_ie7xh")]
+reveal_when = SubResource("Resource_epuls")
+unlock_when = null
+id = &"supple_neck"
+title = "Supple Neck"
+description = "Reach food further from your body."
+icon = null
+sort_order = 12

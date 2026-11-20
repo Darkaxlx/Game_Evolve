@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bj2qjtb2ggocb" path="res://core/defs/conditions/flag_set.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_effect0"]
+script = ExtResource("1")
+stat = &"ambush_damage"
+op = 0
+value = 0.5
+
+[sub_resource type="Resource" id="Resource_when"]
+script = ExtResource("2")
+flag = &"diet:carnivore"
+
+[resource]
+script = ExtResource("3")
+category = &"gene_carnivore"
+cost_resource = &"dna"
+base_cost = 120.0
+cost_growth = 1.8
+max_level = 3
+effects = [SubResource("Resource_effect0")]
+reveal_when = SubResource("Resource_when")
+unlock_when = null
+id = &"ambush"
+title = "Ambush"
+description = "Your first strike at something that hasn't noticed you hits +50% harder per level."
+icon = null
+sort_order = 301

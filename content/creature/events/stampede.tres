@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EventDef" format=3]
+
+[ext_resource type="Script" uid="uid://ns755m8p643a" path="res://core/defs/event_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+min_tier = 3
+interval_min = 200.0
+interval_max = 360.0
+duration = 3.0
+count = 6
+damage_fraction = 0.2
+treasure = null
+zone = &"highland_scrub"
+toast = "Stampede! Get out of its path."
+id = &"stampede"
+title = "Stampede"
+description = "A herd charges along a line you can see coming. Get out of the way, or follow it for what it tramples."
+icon = null

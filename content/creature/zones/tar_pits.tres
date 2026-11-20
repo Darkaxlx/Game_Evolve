@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ZoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://cdu5tyx0xrl77" path="res://core/defs/zone_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+range_min = 0.93
+range_max = 1.0
+min_tier = 4
+plant_mult = 0.4
+meat_mult = 3.0
+floor_tint = Color(0.22, 0.2, 0.18, 1)
+id = &"tar_pits"
+title = "Tar Pits"
+description = "Black pools that trap the careless."
+icon = null
+sort_order = 3

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_coxw3"]
+script = ExtResource("1")
+stat = &"bud_cost_mult"
+op = 2
+value = 0.96
+
+[sub_resource type="Resource" id="Resource_6t2i6"]
+script = ExtResource("2")
+stat = &"daughters_budded"
+
+[resource]
+script = ExtResource("3")
+base_cost = 8300000.0
+cost_growth = 1.33
+max_level = 10
+effects = [SubResource("Resource_coxw3")]
+reveal_when = SubResource("Resource_6t2i6")
+unlock_when = null
+id = &"spindle_fibers"
+title = "Spindle Fibers"
+description = "Budding a daughter cell costs 4% less per level."
+icon = null
+sort_order = 155

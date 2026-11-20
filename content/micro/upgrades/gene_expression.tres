@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://damiymm0dy5ox" path="res://core/defs/conditions/part_placed.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_8p5nh"]
+script = ExtResource("1")
+stat = &"nucleus_mult"
+value = 0.2
+
+[sub_resource type="Resource" id="Resource_12mfw"]
+script = ExtResource("2")
+part = &"nucleus"
+
+[resource]
+script = ExtResource("3")
+base_cost = 240000.0
+cost_growth = 1.26
+max_level = 15
+effects = [SubResource("Resource_8p5nh")]
+reveal_when = SubResource("Resource_12mfw")
+unlock_when = null
+id = &"gene_expression"
+title = "Gene Expression"
+description = "The Nucleus makes more DNA."
+icon = null
+sort_order = 110

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="MilestoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://dpjkyfhghs0ow" path="res://core/defs/milestone_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_shpxh"]
+script = ExtResource("1")
+stat = &"emergences"
+
+[resource]
+script = ExtResource("2")
+condition = SubResource("Resource_shpxh")
+hidden_until = null
+id = &"emergence"
+title = "Emergence"
+description = "Crawl out onto land."
+icon = null
+sort_order = 120

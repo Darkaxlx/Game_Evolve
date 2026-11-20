@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LegPartDef" format=3]
+
+[ext_resource type="Script" uid="uid://bcb53f4ko06mp" path="res://core/defs/leg_part_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+style = 0
+leg_length = 0.55
+thigh_share = 0.45
+thickness = 0.12
+sprawl = 0.75
+stride = 0.5
+land_speed = 0.85
+land_turn = 0.8
+socket_tags = [&"side", &"bottom"]
+reveal_when = null
+unlock_cost = 0.0
+find_when = null
+color = Color(0.6, 0.85, 0.8, 1)
+id = &"lobe_fins"
+title = "Lobe Fins"
+description = "The stubby limbs you crawled ashore on. They paddle well in a tide pool; on sand you drag your belly along."
+icon = null

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://dgy384axjrp6c" path="res://core/defs/effects/generator_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_cl5bo"]
+script = ExtResource("1")
+resource = &"dna"
+base_rate = 0.03
+size_exponent = 0.0
+mult_stat = &"nucleus_mult"
+per_level_bonus = 0.2
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"internal"]
+reveal_when = null
+unlock_cost = 160.0
+effects = [SubResource("Resource_cl5bo")]
+ancestor = &"nucleus"
+find_when = null
+visual = 9
+color = Color(0.8, 0.55, 1, 1)
+id = &"germline"
+title = "Germline"
+description = "Germ cells: a slow, steady trickle of DNA."
+icon = null
+sort_order = 24

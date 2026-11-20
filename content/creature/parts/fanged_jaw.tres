@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_bggb2"]
+script = ExtResource("1")
+stat = &"meat_mult"
+value = 0.6
+
+[sub_resource type="Resource" id="Resource_n15ij"]
+script = ExtResource("1")
+stat = &"bite_damage"
+op = 0
+value = 2.0
+
+[sub_resource type="Resource" id="Resource_2rn8k"]
+script = ExtResource("1")
+stat = &"meat_mult"
+value = 0.15
+
+[sub_resource type="Resource" id="Resource_82t3c"]
+script = ExtResource("1")
+stat = &"bite_damage"
+op = 0
+value = 0.4
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"front"]
+reveal_when = null
+unlock_cost = 40.0
+effects = [SubResource("Resource_bggb2"), SubResource("Resource_n15ij")]
+per_level_effects = [SubResource("Resource_2rn8k"), SubResource("Resource_82t3c")]
+ancestor = &"jaw"
+skills = {
+&"bite": 3
+}
+find_when = null
+visual = 3
+color = Color(1, 0.6, 0.5, 1)
+diet_tag = &"meat"
+weapon = 1
+knockback = 5.0
+id = &"fanged_jaw"
+title = "Fanged Jaw"
+description = "Long teeth in a strong jaw. A carnivore's mouth: meat is worth more, but you can't digest plants."
+icon = null
+sort_order = 13

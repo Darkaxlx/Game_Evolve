@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 6000.0
+tags = [&"meat"]
+color = Color(0.96, 0.9, 0.72, 1)
+shape = 2
+scales_with_player = true
+size_ratio = 0.3
+value_exponent = 1.0
+dna = 2.0
+still = true
+glow = 0.4
+id = &"egg_clutch"
+title = "Egg Clutch"
+description = "Eggs from a raided nest: meat, and DNA."
+icon = null
+sort_order = 13

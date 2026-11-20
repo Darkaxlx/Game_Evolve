@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/bodies/moon_jelly.tres" id="1"]
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+role = 2
+size = 1000.0
+size_min = 400.0
+size_max = 4000.0
+min_tier = 5
+spawn_weight = 0.5
+speed = 0.5
+sense_radii = 3.0
+flees = false
+diet = []
+hunts = true
+chase_duration = 0.0
+rest_duration = 0.0
+bite_per_size = 0.6
+bite_cooldown = 1.5
+hp_mult = 0.8
+dna = 2.0
+biomass_per_size = 5.0
+biomass_exponent = 1.4
+sting_reach = 1.6
+body_color = Color(0.22, 0.27, 0.42, 1)
+inner_color = Color(0.8, 0.85, 1, 1)
+rim_color = Color(0.9, 0.8, 1, 1)
+body_plan = ExtResource("1")
+body_variation = 0.2
+id = &"moon_jelly"
+title = "Moon Jelly"
+description = "A cnidarian, cousin to the hydra: a drifting bell trailing stinging threads. It doesn't chase. It doesn't have to."
+icon = null
+sort_order = 16

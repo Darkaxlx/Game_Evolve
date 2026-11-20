@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_eqntw"]
+script = ExtResource("1")
+stat = &"biomass_gain_mult"
+value = 0.2
+
+[resource]
+script = ExtResource("2")
+effects = [SubResource("Resource_eqntw")]
+offer_when = null
+color = Color(0.65, 1, 0.55, 1)
+id = &"iron_gut"
+title = "Iron Gut"
+description = "You get more out of every meal: 20% more Biomass from food."
+icon = null
+sort_order = 10

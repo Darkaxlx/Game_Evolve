@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://6ncfwmxg4q7n" path="res://phases/micro/micro_phase.gd" id="1"]
+
+[node name="MicroPhase" type="Node3D" unique_id=191432559]
+script = ExtResource("1")

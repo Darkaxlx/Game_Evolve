@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d3x6xhsoc2q4m" path="res://core/defs/conditions/upgrade_level_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_fsij3"]
+script = ExtResource("1")
+stat = &"auto_offline_eff"
+op = 0
+value = 0.01
+
+[sub_resource type="Resource" id="Resource_gyu5g"]
+script = ExtResource("2")
+upgrade = &"instinct_core"
+
+[resource]
+script = ExtResource("3")
+base_cost = 69000.0
+cost_growth = 1.56
+max_level = 10
+effects = [SubResource("Resource_fsij3")]
+reveal_when = SubResource("Resource_gyu5g")
+unlock_when = null
+carry = 2
+id = &"dormancy"
+title = "Dormancy"
+description = "Instinct keeps more of its earnings while you're away (+1% offline efficiency per level)."
+icon = null
+sort_order = 130

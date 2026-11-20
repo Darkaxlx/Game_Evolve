@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="StatDef" format=3]
+
+[ext_resource type="Script" uid="uid://ba7ie6nvwwqve" path="res://core/defs/stat_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+base_value = 1.0
+id = &"hatch_time_mult"
+title = "Hatching time"
+description = "How long a clutch egg takes to hatch."
+icon = null

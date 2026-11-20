@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="BodyPlan" format=3]
+
+[ext_resource type="Script" uid="uid://pn5mekd6gwtc" path="res://core/systems/body_decoration.gd" id="1"]
+[ext_resource type="Script" uid="uid://ej751t16h45j" path="res://core/systems/body_plan.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_lxk2s"]
+script = ExtResource("1")
+visual = 1
+at = Vector2(0.62, 0.55)
+mirror = true
+size = 0.8
+
+[sub_resource type="Resource" id="Resource_oxgca"]
+script = ExtResource("1")
+visual = 1
+at = Vector2(0.7, -0.45)
+mirror = true
+size = 0.8
+
+[sub_resource type="Resource" id="Resource_2xf1x"]
+script = ExtResource("1")
+visual = 1
+at = Vector2(0, -1.5)
+direction = Vector2(0, -1)
+size = 0.8
+
+[sub_resource type="Resource" id="Resource_7xx7t"]
+script = ExtResource("1")
+visual = 9
+at = Vector2(-0.1, 0.2)
+on_top = true
+size = 1.1
+color = Color(0.75, 0.85, 1, 1)
+
+[sub_resource type="Resource" id="Resource_kpa5u"]
+script = ExtResource("1")
+visual = 10
+at = Vector2(0.18, -0.55)
+on_top = true
+size = 0.9
+
+[resource]
+script = ExtResource("2")
+strokes = [PackedVector3Array(0, 1, 0.5, 0.08, 0.35, 0.72, 0.02, -0.45, 0.7, -0.05, -1.05, 0.48)]
+stroke_flags = PackedInt32Array(0)
+decorations = [SubResource("Resource_lxk2s"), SubResource("Resource_oxgca"), SubResource("Resource_2xf1x"), SubResource("Resource_7xx7t"), SubResource("Resource_kpa5u")]

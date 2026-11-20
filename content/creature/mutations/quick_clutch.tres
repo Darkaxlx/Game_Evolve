@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_3dlsa"]
+script = ExtResource("1")
+stat = &"hatch_time_mult"
+op = 2
+value = 0.7
+
+[resource]
+script = ExtResource("2")
+kind = 4
+effects = [SubResource("Resource_3dlsa")]
+offer_when = null
+color = Color(0.95, 0.9, 0.7, 1)
+id = &"quick_clutch"
+title = "Quick Clutch"
+description = "Eggs that develop fast: they hatch 30% sooner."
+icon = null
+sort_order = 9

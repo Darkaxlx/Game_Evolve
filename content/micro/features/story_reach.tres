@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="FeatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://bdhsijdd2fd3q" path="res://core/defs/feature_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_when"]
+script = ExtResource("1")
+stat = &"biomass_earned"
+amount = 40.0
+
+[resource]
+script = ExtResource("2")
+reveal_when = SubResource("Resource_when")
+toast = "Something reaches you that isn't warmth, and isn't the water. It stays just past the edge of what you can feel.
+With enough Biomass, you could grow something that feels it."
+id = &"story_reach"
+icon = null

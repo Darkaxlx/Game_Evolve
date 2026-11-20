@@ -1,0 +1,79 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+role = 1
+size = 40.0
+size_min = 15.0
+size_max = 200.0
+speed = 3.4
+sense_radii = 6.0
+diet = [&"plant", &"meat", &"plankton"]
+bite_per_size = 0.6
+hp_mult = 1.2
+dna = 1.5
+biomass_per_size = 14400.0
+biomass_exponent = 1.0
+passive = true
+zones = [&"shoreline"]
+nesting = true
+displays = {
+&"charm": 2.0,
+&"dance": 1.0,
+&"pose": 1.0,
+&"sing": 0.5
+}
+nest_members = Vector2i(3, 6)
+trophy = [{
+"op": 1,
+"stat": &"move_speed",
+"value": 0.08
+}]
+trophy_text = "Skipper's Fins: 8% faster on land."
+body_color = Color(0.45, 0.42, 0.35, 1)
+inner_color = Color(0.82, 0.78, 0.65, 1)
+rim_color = Color(0.6, 0.8, 0.9, 1)
+body_plan = null
+land_body = {
+"body": {
+"blend": 0.25,
+"shapes": [{
+"c": [0.0, 0.0, -0.2],
+"k": 0,
+"m": false,
+"mat": "spots",
+"r": [0.0, 0.0, 0.0],
+"s": [0.45, 0.45, 1.0]
+}, {
+"c": [0.0, 0.08, 0.6],
+"k": 0,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.5, 0.45, 0.48]
+}]
+},
+"legs": [{
+"mirror": true,
+"p": [0.42483568, -0.15, 0.35],
+"part": "lobe_fins"
+}, {
+"mirror": false,
+"p": [0.0, 0.0, -1.2005761],
+"part": "tail"
+}],
+"organs": [],
+"parts": [{
+"mirror": false,
+"n": [0.0, 0.9558489, 0.29385877],
+"p": [0.0, 0.50893354, 0.75],
+"part": "eyes"
+}]
+}
+id = &"mudskipper"
+title = "Mudskipper"
+description = "A fish that skips across the mud on its fins. It eats anything, and bites back."
+icon = null
+sort_order = 2

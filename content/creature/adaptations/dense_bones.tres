@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_ymsb3"]
+script = ExtResource("1")
+stat = &"grow_cost_mult"
+op = 2
+value = 0.97
+
+[sub_resource type="Resource" id="Resource_ea81s"]
+script = ExtResource("2")
+amount = 35.0
+
+[resource]
+script = ExtResource("3")
+base_cost = 15000000.0
+cost_growth = 1.35
+max_level = 10
+effects = [SubResource("Resource_ymsb3")]
+reveal_when = SubResource("Resource_ea81s")
+unlock_when = null
+id = &"dense_bones"
+title = "Dense Bones"
+description = "Stronger bones carry more weight: growing costs less."
+icon = null
+sort_order = 15

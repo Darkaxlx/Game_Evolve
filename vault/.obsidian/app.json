@@ -1,0 +1,9 @@
+{
+  "useMarkdownLinks": false,
+  "attachmentFolderPath": "attachments",
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "autoPairMarkdown": true,
+  "autoPairBrackets": true,
+  "strictLineBreaks": false
+}

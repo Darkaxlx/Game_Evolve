@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://damiymm0dy5ox" path="res://core/defs/conditions/part_placed.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_fb43e"]
+script = ExtResource("1")
+stat = &"offline_cap_hours"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_7v15a"]
+script = ExtResource("2")
+part = &"vacuole"
+
+[resource]
+script = ExtResource("3")
+base_cost = 240000.0
+cost_growth = 1.41
+max_level = 12
+effects = [SubResource("Resource_fb43e")]
+reveal_when = SubResource("Resource_7v15a")
+unlock_when = null
+carry = 2
+id = &"vacuole_capacity"
+title = "Vacuole Capacity"
+description = "Keep earning for an extra hour while away."
+icon = null
+sort_order = 120

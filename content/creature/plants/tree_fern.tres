@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PlantDef" format=3]
+
+[ext_resource type="Resource" path="res://content/creature/foods/fern_frond.tres" id="1"]
+[ext_resource type="Script" uid="uid://b7gq685u6r8bo" path="res://core/defs/plant_def.gd" id="2"]
+[ext_resource type="Resource" path="res://content/creature/foods/fern_spores.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+form = 5
+leaf = ExtResource("1")
+leaves = 7
+regrow_seconds = 30.0
+length_radii = 7.0
+leaf_scale = 0.08
+stalk_color = Color(0.3, 0.55, 0.28, 1)
+seed_pod = ExtResource("3")
+height_m = 4.5
+spacing_m = 9.0
+habitat = [&"fern_thicket"]
+density = 0.55
+browse_worth = 25000000.0
+browse_regrow_seconds = 120.0
+id = &"tree_fern"
+title = "Tree Fern"
+description = "A fern grown into a tree. Its fallen fronds feed the Thicket."
+icon = null
+sort_order = 1

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d3x6xhsoc2q4m" path="res://core/defs/conditions/upgrade_level_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_t6s3o"]
+script = ExtResource("1")
+stat = &"pinocytosis_mult"
+op = 2
+value = 2.0
+
+[sub_resource type="Resource" id="Resource_0b8py"]
+script = ExtResource("2")
+upgrade = &"pinocytosis"
+level = 5
+
+[resource]
+script = ExtResource("3")
+category = &"cell"
+base_cost = 6000.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_t6s3o")]
+reveal_when = SubResource("Resource_0b8py")
+unlock_when = null
+id = &"vesicle_trafficking"
+title = "Vesicle Trafficking"
+description = "Pinocytosis works twice as well."
+icon = null
+sort_order = 15

@@ -1,0 +1,84 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+role = 1
+size = 10000.0
+size_min = 2500.0
+size_max = 35000.0
+min_tier = 3
+speed = 3.4
+sense_radii = 8.0
+flees = false
+diet = [&"meat"]
+hunts = true
+bite_per_size = 0.9
+hp_mult = 1.4
+dna = 5.0
+biomass_per_size = 14400.0
+biomass_exponent = 1.0
+zones = [&"highland_scrub"]
+cold_blooded = true
+body_color = Color(0.55, 0.32, 0.22, 1)
+inner_color = Color(0.85, 0.65, 0.45, 1)
+rim_color = Color(0.95, 0.45, 0.3, 1)
+body_plan = null
+land_body = {
+"body": {
+"blend": 0.25,
+"shapes": [{
+"c": [0.0, 0.0, -0.1],
+"k": 0,
+"m": false,
+"mat": "scales",
+"r": [0.0, 0.0, 0.0],
+"s": [0.42, 0.35, 1.0]
+}, {
+"c": [0.0, 0.05, 1.0],
+"k": 0,
+"m": false,
+"mat": "scales",
+"r": [0.0, 0.0, 0.0],
+"s": [0.28, 0.26, 0.42]
+}, {
+"c": [0.0, 0.55, -0.1],
+"k": 1,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.04, 0.45, 0.6]
+}]
+},
+"legs": [{
+"mirror": true,
+"p": [0.30190873, -0.15, 0.45],
+"part": "sprawling_legs"
+}, {
+"mirror": true,
+"p": [0.33098006, -0.15, -0.55],
+"part": "sprawling_legs"
+}, {
+"mirror": false,
+"p": [0.0, 0.0, -1.1006081],
+"part": "tail"
+}],
+"organs": [],
+"parts": [{
+"mirror": false,
+"n": [0.0, 0.9960415, 0.08888932],
+"p": [0.0, 0.30994534, 1.05],
+"part": "eyes"
+}, {
+"mirror": false,
+"n": [0.0, -0.2996743, 0.9540416],
+"p": [0.0, 0.0, 1.4130557],
+"part": "fanged_jaw"
+}]
+}
+id = &"sailback"
+title = "Sailback"
+description = "A hunter with a tall sail on its back. Sluggish in the cold of dawn; at midday it's fast."
+icon = null
+sort_order = 22

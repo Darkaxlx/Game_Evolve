@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_dw43f"]
+script = ExtResource("1")
+stat = &"turn_rate"
+value = 0.25
+
+[sub_resource type="Resource" id="Resource_teqhn"]
+script = ExtResource("1")
+stat = &"pickup_radius"
+value = 0.15
+
+[sub_resource type="Resource" id="Resource_p8a8a"]
+script = ExtResource("1")
+stat = &"pickup_radius"
+value = 0.05
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"front", &"side"]
+reveal_when = null
+unlock_cost = 30.0
+effects = [SubResource("Resource_dw43f"), SubResource("Resource_teqhn")]
+per_level_effects = [SubResource("Resource_p8a8a")]
+ancestor = &"cilia"
+skills = {
+&"smell": 1
+}
+find_when = null
+visual = 1
+color = Color(0.7, 1, 0.95, 1)
+id = &"whiskers"
+title = "Whiskers"
+description = "Fine hairs that feel the food around you."
+icon = null
+sort_order = 11

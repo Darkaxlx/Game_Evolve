@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_e0"]
+script = ExtResource("1")
+stat = &"gut_echo_share"
+op = 0
+value = 0.05
+
+[sub_resource type="Resource" id="Resource_tier"]
+script = ExtResource("2")
+key = &"tier"
+amount = 5.0
+
+[resource]
+script = ExtResource("3")
+category = &"tissue"
+base_cost = 600000000.0
+cost_growth = 1.4
+max_level = 8
+effects = [SubResource("Resource_e0")]
+reveal_when = SubResource("Resource_tier")
+unlock_when = null
+id = &"through_gut"
+title = "Through-Gut"
+description = "A gut from mouth to tail, so food is digested in order: each meal pays 5% of itself again a few seconds later, per level."
+icon = null
+sort_order = 340

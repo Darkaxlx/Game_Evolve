@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="CreatureTierDef" format=3]
+
+[ext_resource type="Resource" path="res://content/creature/foods/beach_wrack.tres" id="1"]
+[ext_resource type="Script" uid="uid://d1hwrhlj3ky78" path="res://core/defs/spawn_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://content/creature/foods/mushroom.tres" id="3"]
+[ext_resource type="Resource" path="res://content/creature/plants/horsetail.tres" id="4"]
+[ext_resource type="Script" uid="uid://j4qe2w4bf8q" path="res://core/defs/plant_spawn.gd" id="5"]
+[ext_resource type="Resource" path="res://content/creature/plants/tree_fern.tres" id="6"]
+[ext_resource type="Resource" path="res://content/creature/plants/cycad.tres" id="7"]
+[ext_resource type="Script" uid="uid://hp1xjb1vb8up" path="res://core/defs/creature_tier_def.gd" id="8"]
+
+[sub_resource type="Resource" id="Resource_6s76t"]
+script = ExtResource("2")
+food = ExtResource("1")
+density = 0.64
+max_count = 120
+zone = &"shoreline"
+
+[sub_resource type="Resource" id="Resource_uodw7"]
+script = ExtResource("2")
+food = ExtResource("3")
+density = 0.64
+max_count = 120
+
+[sub_resource type="Resource" id="Resource_dqbhb"]
+script = ExtResource("5")
+plant = ExtResource("4")
+count = 8
+
+[sub_resource type="Resource" id="Resource_1eodr"]
+script = ExtResource("5")
+plant = ExtResource("6")
+count = 6
+zone = &"fern_thicket"
+
+[sub_resource type="Resource" id="Resource_kbjlw"]
+script = ExtResource("5")
+plant = ExtResource("7")
+count = 5
+
+[resource]
+script = ExtResource("8")
+complexity = 26
+organ_slots = 5
+hill_height_radii = 1.3
+hill_spacing_radii = 38.0
+undergrowth = {
+&"fern_thicket": {
+"fern": 4.5,
+"grass": 1.0
+},
+&"shoreline": {
+"grass": 0.6
+}
+}
+index = 2
+size_gate = 250.0
+biome_scale = 2400.0
+food_spawns = [SubResource("Resource_6s76t"), SubResource("Resource_uodw7")]
+plant_spawns = [SubResource("Resource_dqbhb"), SubResource("Resource_1eodr"), SubResource("Resource_kbjlw")]
+id = &"t2_amphibian"
+title = "Amphibian"
+description = "Big enough to push into the Fern Thicket, where tree ferns tower over you."
+icon = null
+sort_order = 2

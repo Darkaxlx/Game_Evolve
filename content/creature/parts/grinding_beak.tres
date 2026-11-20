@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_qvxhx"]
+script = ExtResource("1")
+stat = &"plant_mult"
+value = 0.6
+
+[sub_resource type="Resource" id="Resource_wbunp"]
+script = ExtResource("1")
+stat = &"plant_mult"
+value = 0.15
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"front"]
+reveal_when = null
+unlock_cost = 40.0
+effects = [SubResource("Resource_qvxhx")]
+per_level_effects = [SubResource("Resource_wbunp")]
+ancestor = &"filter_mouth"
+skills = {
+&"bite": 1
+}
+find_when = null
+visual = 4
+color = Color(0.75, 1, 0.5, 1)
+diet_tag = &"plant"
+id = &"grinding_beak"
+title = "Grinding Beak"
+description = "A hard beak for leaves and cones. A herbivore's mouth: plants are worth more, but you can't digest meat."
+icon = null
+sort_order = 12

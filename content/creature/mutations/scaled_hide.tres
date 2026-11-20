@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_0gq7p"]
+script = ExtResource("1")
+stat = &"damage_taken_mult"
+op = 2
+value = 0.85
+
+[resource]
+script = ExtResource("2")
+kind = 1
+effects = [SubResource("Resource_0gq7p")]
+offer_when = null
+color = Color(0.7, 0.8, 0.55, 1)
+id = &"scaled_hide"
+title = "Scaled Hide"
+description = "Overlapping scales: 15% less damage taken."
+icon = null
+sort_order = 2

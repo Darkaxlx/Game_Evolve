@@ -1,0 +1,87 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+size = 12.0
+size_min = 4.0
+size_max = 40.0
+speed = 2.2
+sense_radii = 6.0
+diet = [&"plankton", &"meat"]
+dna = 0.8
+biomass_per_size = 14400.0
+biomass_exponent = 1.0
+zones = [&"shoreline"]
+body_color = Color(0.75, 0.35, 0.4, 1)
+inner_color = Color(0.95, 0.65, 0.6, 1)
+rim_color = Color(1, 0.6, 0.5, 1)
+body_plan = null
+land_body = {
+"body": {
+"blend": 0.25,
+"shapes": [{
+"c": [0.0, 0.0, 0.9],
+"k": 0,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.3, 0.26, 0.38]
+}, {
+"c": [0.0, 0.0, 0.45],
+"k": 0,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.32, 0.28, 0.4]
+}, {
+"c": [0.0, 0.0, 0.0],
+"k": 0,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.32, 0.28, 0.4]
+}, {
+"c": [0.0, 0.0, -0.45],
+"k": 0,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.3, 0.26, 0.38]
+}, {
+"c": [0.0, 0.0, -0.88],
+"k": 0,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.24, 0.22, 0.34]
+}]
+},
+"legs": [{
+"mirror": true,
+"p": [0.3233812, -0.05, 0.45],
+"part": "lobe_fins",
+"style": "jointed",
+"thick": [0.5, 0.45, 0.4]
+}, {
+"mirror": true,
+"p": [0.32323313, -0.05, 0.0],
+"part": "lobe_fins",
+"style": "jointed",
+"thick": [0.5, 0.45, 0.4]
+}, {
+"mirror": true,
+"p": [0.30367112, -0.05, -0.45],
+"part": "lobe_fins",
+"style": "jointed",
+"thick": [0.5, 0.45, 0.4]
+}],
+"organs": [],
+"parts": []
+}
+id = &"bristle_worm"
+title = "Bristle Worm"
+description = "A segmented worm that grazes at the tide line, rows of bristly paddles down its sides."
+icon = null
+sort_order = 1

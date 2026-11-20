@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MilestoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://cwg4xbi2eboqy" path="res://core/defs/effects/grant_resource_effect.gd" id="2"]
+[ext_resource type="Script" uid="uid://dpjkyfhghs0ow" path="res://core/defs/milestone_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_j0le2"]
+script = ExtResource("1")
+amount = 500.0
+
+[sub_resource type="Resource" id="Resource_ju8bu"]
+script = ExtResource("2")
+resource = &"dna"
+amount = 50.0
+
+[resource]
+script = ExtResource("3")
+condition = SubResource("Resource_j0le2")
+rewards = [SubResource("Resource_ju8bu")]
+hidden_until = null
+id = &"size_500"
+title = "Many Cells, One Body"
+description = "Reach Size 500: a worm."
+icon = null
+sort_order = 110

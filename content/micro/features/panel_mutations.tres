@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FeatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://bdhsijdd2fd3q" path="res://core/defs/feature_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_4svpu"]
+script = ExtResource("1")
+stat = &"mutation_picks"
+
+[resource]
+script = ExtResource("2")
+reveal_when = SubResource("Resource_4svpu")
+toast = "Mutation! Choose one of three traits to keep for the rest of this stage (press M, or the MUTATE button)."
+id = &"panel_mutations"
+title = "Mutations"
+icon = null

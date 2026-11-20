@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EventDef" format=3]
+
+[ext_resource type="Script" uid="uid://ns755m8p643a" path="res://core/defs/event_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+min_tier = 3
+interval_min = 540.0
+interval_max = 840.0
+duration = 150.0
+value = 40.0
+treasure = null
+toast = "Something huge is coming. An Epic: avoid it, or bring your whole pack."
+id = &"epic"
+title = "Epic"
+description = "A giant of a species you know, five times your Mass, roaming and hungry. Avoid it, or bring your pack."
+icon = null

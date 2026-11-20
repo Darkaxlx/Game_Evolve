@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ZoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://cdu5tyx0xrl77" path="res://core/defs/zone_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+range_max = 0.14
+min_tier = 7
+plant_mult = 3.0
+meat_mult = 1.4
+prey_mult = 1.6
+predator_mult = 0.0
+floor_tint = Color(1.65, 1.5, 1.05, 1)
+id = &"warm_shallows"
+title = "Warm Shallows"
+icon = null
+sort_order = 3

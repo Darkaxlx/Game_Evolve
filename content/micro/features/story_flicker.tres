@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FeatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://bdhsijdd2fd3q" path="res://core/defs/feature_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_when"]
+script = ExtResource("1")
+stat = &"biomass_earned"
+amount = 1700.0
+
+[resource]
+script = ExtResource("2")
+reveal_when = SubResource("Resource_when")
+toast = "The warm side flickers. Something passed between you and it."
+id = &"story_flicker"
+icon = null

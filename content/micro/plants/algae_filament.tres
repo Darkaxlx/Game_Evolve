@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="PlantDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/foods/algae_bead.tres" id="1"]
+[ext_resource type="Script" uid="uid://b7gq685u6r8bo" path="res://core/defs/plant_def.gd" id="2"]
+[ext_resource type="Resource" path="res://content/micro/foods/spore_capsule.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+form = 0
+leaf = ExtResource("1")
+leaves = 7
+regrow_seconds = 20.0
+length_radii = 6.0
+leaf_scale = 0.07
+stalk_color = Color(0.3, 0.6, 0.25, 1)
+seed_pod = ExtResource("3")
+seed_regrow_seconds = 240.0
+id = &"algae_filament"
+title = "Algae Filament"
+description = "A strand of beaded algae. The beads grow back."
+icon = null

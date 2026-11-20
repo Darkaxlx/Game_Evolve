@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://bj2qjtb2ggocb" path="res://core/defs/conditions/flag_set.gd" id="3"]
+[ext_resource type="Script" uid="uid://cb8tp5p7camse" path="res://core/defs/conditions/all_of.gd" id="4"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="5"]
+
+[sub_resource type="Resource" id="Resource_e0"]
+script = ExtResource("1")
+stat = &"pickup_radius"
+value = 0.2
+
+[sub_resource type="Resource" id="Resource_size"]
+script = ExtResource("2")
+amount = 4000.0
+
+[sub_resource type="Resource" id="Resource_diet"]
+script = ExtResource("3")
+flag = &"diet:herbivore"
+
+[sub_resource type="Resource" id="Resource_find"]
+script = ExtResource("4")
+conditions = [SubResource("Resource_size"), SubResource("Resource_diet")]
+
+[sub_resource type="Resource" id="Resource_l0"]
+script = ExtResource("1")
+stat = &"pickup_radius"
+value = 0.05
+
+[sub_resource type="Resource" id="Resource_found"]
+script = ExtResource("3")
+flag = &"found:browsing_tongue"
+
+[resource]
+script = ExtResource("5")
+socket_tags = [&"front"]
+reveal_when = SubResource("Resource_found")
+unlock_cost = 160.0
+effects = [SubResource("Resource_e0")]
+per_level_effects = [SubResource("Resource_l0")]
+find_when = SubResource("Resource_find")
+visual = 12
+color = Color(0.9, 0.45, 0.5, 1)
+id = &"browsing_tongue"
+title = "Browsing Tongue"
+description = "A long grasping tongue: you gather food from further away."
+icon = null
+sort_order = 67

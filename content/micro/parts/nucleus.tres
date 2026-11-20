@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://dgy384axjrp6c" path="res://core/defs/effects/generator_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_e2glo"]
+script = ExtResource("1")
+resource = &"dna"
+base_rate = 0.01
+size_exponent = 0.0
+mult_stat = &"nucleus_mult"
+per_level_bonus = 0.2
+
+[sub_resource type="Resource" id="Resource_sjih3"]
+script = ExtResource("2")
+key = &"tier"
+amount = 3.0
+
+[resource]
+script = ExtResource("3")
+socket_tags = [&"internal"]
+reveal_when = SubResource("Resource_sjih3")
+unlock_cost = 80.0
+effects = [SubResource("Resource_e2glo")]
+visual = 9
+color = Color(0.8, 0.55, 1, 1)
+id = &"nucleus"
+title = "Nucleus"
+description = "A second genome: slowly produces DNA, even while you're away."
+icon = null
+sort_order = 9

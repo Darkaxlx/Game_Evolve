@@ -1,0 +1,66 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_mn24a"]
+script = ExtResource("1")
+stat = &"diffusion_mult"
+op = 2
+value = 1.5
+
+[sub_resource type="Resource" id="Resource_mftej"]
+script = ExtResource("1")
+stat = &"ion_pump_mult"
+op = 2
+value = 1.5
+
+[sub_resource type="Resource" id="Resource_abqk1"]
+script = ExtResource("1")
+stat = &"pinocytosis_mult"
+op = 2
+value = 1.5
+
+[sub_resource type="Resource" id="Resource_bxmgu"]
+script = ExtResource("1")
+stat = &"fermentation_mult"
+op = 2
+value = 1.5
+
+[sub_resource type="Resource" id="Resource_2ltge"]
+script = ExtResource("1")
+stat = &"respiration_mult"
+op = 2
+value = 1.5
+
+[sub_resource type="Resource" id="Resource_k7br5"]
+script = ExtResource("1")
+stat = &"krebs_mult"
+op = 2
+value = 1.5
+
+[sub_resource type="Resource" id="Resource_ro4qu"]
+script = ExtResource("1")
+stat = &"beta_mult"
+op = 2
+value = 1.5
+
+[sub_resource type="Resource" id="Resource_yduvv"]
+script = ExtResource("2")
+amount = 250.0
+
+[resource]
+script = ExtResource("3")
+category = &"cell"
+base_cost = 3000000000.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_mn24a"), SubResource("Resource_mftej"), SubResource("Resource_abqk1"), SubResource("Resource_bxmgu"), SubResource("Resource_2ltge"), SubResource("Resource_k7br5"), SubResource("Resource_ro4qu")]
+reveal_when = SubResource("Resource_yduvv")
+unlock_when = null
+id = &"mitochondrial_fusion"
+title = "Mitochondrial Fusion"
+description = "Every process works 1.5x as well again."
+icon = null
+sort_order = 25

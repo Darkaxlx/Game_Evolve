@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_osv62"]
+script = ExtResource("1")
+stat = &"offline_cap_hours"
+op = 0
+value = 8.0
+
+[sub_resource type="Resource" id="Resource_6my5e"]
+script = ExtResource("1")
+stat = &"auto_offline_eff"
+op = 0
+value = 0.05
+
+[resource]
+script = ExtResource("2")
+kind = 3
+effects = [SubResource("Resource_osv62"), SubResource("Resource_6my5e")]
+offer_when = null
+color = Color(0.6, 1, 0.5, 1)
+id = &"deep_dormancy"
+title = "Deep Dormancy"
+description = "You keep earning 8 hours longer while away, and Instinct earns 5% more of its rate offline."
+icon = null
+sort_order = 16

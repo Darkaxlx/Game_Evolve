@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="LegPartDef" format=3]
+
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://bcb53f4ko06mp" path="res://core/defs/leg_part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_nfgll"]
+script = ExtResource("1")
+amount = 40.0
+
+[resource]
+script = ExtResource("2")
+leg_length = 0.85
+thigh_share = 0.48
+thickness = 0.085
+sprawl = 0.6
+stride = 0.42
+land_speed = 1.35
+socket_tags = [&"side", &"bottom"]
+reveal_when = SubResource("Resource_nfgll")
+unlock_cost = 0.0
+ability = &"land_dash"
+skills = {
+&"dance": 1,
+&"sprint": 1
+}
+find_when = null
+color = Color(0.7, 0.9, 0.8, 1)
+id = &"sprawling_legs"
+title = "Sprawling Legs"
+description = "Jointed legs that hold the body off the ground, splayed out to the sides like a lizard's. Your first real steps."
+icon = null
+sort_order = 1

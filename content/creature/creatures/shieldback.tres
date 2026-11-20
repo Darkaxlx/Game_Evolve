@@ -1,0 +1,88 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+role = 1
+size = 12000.0
+size_min = 3000.0
+size_max = 40000.0
+min_tier = 3
+speed = 2.0
+sense_radii = 6.0
+flees = false
+bite_per_size = 1.0
+bite_cooldown = 1.4
+hp_mult = 3.0
+dna = 5.0
+biomass_per_size = 14400.0
+biomass_exponent = 1.0
+passive = true
+zones = [&"highland_scrub"]
+nesting = true
+displays = {
+&"charm": 1.0,
+&"dance": 0.5,
+&"pose": 2.0,
+&"sing": 1.0
+}
+nest_members = Vector2i(3, 4)
+trophy = [{
+"op": 1,
+"stat": &"max_hp_mult",
+"value": 0.15
+}]
+trophy_text = "Shieldback's Plates: 15% more health."
+body_color = Color(0.5, 0.45, 0.36, 1)
+inner_color = Color(0.78, 0.72, 0.6, 1)
+rim_color = Color(0.9, 0.7, 0.45, 1)
+body_plan = null
+land_body = {
+"body": {
+"blend": 0.25,
+"shapes": [{
+"c": [0.0, 0.1, 0.0],
+"k": 0,
+"m": false,
+"mat": "plates",
+"r": [0.0, 0.0, 0.0],
+"s": [0.85, 0.6, 1.0]
+}, {
+"c": [0.0, 0.05, 0.95],
+"k": 0,
+"m": false,
+"mat": "hide",
+"r": [0.0, 0.0, 0.0],
+"s": [0.38, 0.32, 0.36]
+}]
+},
+"legs": [{
+"mirror": true,
+"p": [0.5470462, -0.25, 0.5],
+"part": "sprawling_legs",
+"thick": [1.4, 1.3, 1.2]
+}, {
+"mirror": true,
+"p": [0.5470462, -0.25, -0.5],
+"part": "sprawling_legs",
+"thick": [1.4, 1.3, 1.2]
+}],
+"organs": [],
+"parts": [{
+"mirror": false,
+"n": [0.0, 0.9981884, 0.060165387],
+"p": [0.0, 0.6977544, 0.1],
+"part": "scutes"
+}, {
+"mirror": false,
+"n": [0.0, 0.9192316, 0.3937171],
+"p": [0.0, 0.400568, 1.0],
+"part": "eyes"
+}]
+}
+id = &"shieldback"
+title = "Shieldback"
+description = "A barrel of a grazer in bony armor. It never starts a fight, and it finishes every one."
+icon = null
+sort_order = 21

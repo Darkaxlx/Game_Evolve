@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/bodies/pikaia.tres" id="1"]
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+size = 1500.0
+size_min = 700.0
+size_max = 6000.0
+min_tier = 6
+spawn_weight = 1.2
+speed = 3.6
+sense_radii = 6.0
+bite_per_size = 0.0
+hp_mult = 0.9
+dna = 3.0
+biomass_per_size = 11.0
+biomass_exponent = 1.4
+body_color = Color(0.32, 0.36, 0.4, 1)
+inner_color = Color(0.85, 0.9, 0.95, 1)
+rim_color = Color(0.75, 0.9, 1, 1)
+body_plan = ExtResource("1")
+body_variation = 0.3
+id = &"pikaia"
+title = "Pikaia"
+description = "A little ribbon of a swimmer with a stiff rod down its back: a chordate, like you. Quick, and good eating."
+icon = null
+sort_order = 18

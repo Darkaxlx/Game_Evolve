@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bj2qjtb2ggocb" path="res://core/defs/conditions/flag_set.gd" id="2"]
+[ext_resource type="Script" uid="uid://cb8tp5p7camse" path="res://core/defs/conditions/all_of.gd" id="3"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="4"]
+
+[sub_resource type="Resource" id="Resource_wg0cap"]
+script = ExtResource("1")
+stat = &"grove_cap_bonus"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_wg0nest"]
+script = ExtResource("2")
+flag = &"creature:nest_found"
+
+[sub_resource type="Resource" id="Resource_wg0diet"]
+script = ExtResource("2")
+flag = &"diet:herbivore"
+
+[sub_resource type="Resource" id="Resource_wg0when"]
+script = ExtResource("3")
+conditions = [SubResource("Resource_wg0nest"), SubResource("Resource_wg0diet")]
+
+[resource]
+script = ExtResource("4")
+category = &"nest"
+base_cost = 60000000.0
+cost_growth = 2.5
+max_level = 3
+effects = [SubResource("Resource_wg0cap")]
+reveal_when = SubResource("Resource_wg0when")
+unlock_when = null
+id = &"wider_grove"
+title = "Wider Grove"
+description = "Room for one more tree in the grove round your nest."
+icon = null

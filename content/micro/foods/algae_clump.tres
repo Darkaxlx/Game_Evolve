@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 6.0
+color = Color(0.85, 1, 0.3, 1)
+shape = 2
+radius = 0.14
+id = &"algae_clump"
+title = "Algae Clump"
+description = "A soft, leafy cluster of algae."
+icon = null
+sort_order = 2

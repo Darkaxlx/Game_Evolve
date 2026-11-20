@@ -1,0 +1,103 @@
+[gd_resource type="Resource" script_class="BodyPlan" format=3]
+
+[ext_resource type="Script" uid="uid://pn5mekd6gwtc" path="res://core/systems/body_decoration.gd" id="1"]
+[ext_resource type="Script" uid="uid://ej751t16h45j" path="res://core/systems/body_plan.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_oifsh"]
+script = ExtResource("1")
+visual = 9
+on_top = true
+size = 1.2
+color = Color(1, 0.95, 0.7, 1)
+
+[sub_resource type="Resource" id="Resource_8hukd"]
+script = ExtResource("1")
+at = Vector2(0, 0.92)
+direction = Vector2(0, 1)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_rexah"]
+script = ExtResource("1")
+at = Vector2(0.46, 0.7967434)
+direction = Vector2(0.5, 0.8660254)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_b4e11"]
+script = ExtResource("1")
+at = Vector2(0.7967434, 0.46)
+direction = Vector2(0.8660254, 0.5)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_ka4w4"]
+script = ExtResource("1")
+at = Vector2(0.92, 5.633376e-17)
+direction = Vector2(1, 6.123234e-17)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_3bgcc"]
+script = ExtResource("1")
+at = Vector2(0.7967434, -0.46)
+direction = Vector2(0.8660254, -0.5)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_uqwg1"]
+script = ExtResource("1")
+at = Vector2(0.46, -0.7967434)
+direction = Vector2(0.5, -0.8660254)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_m1cie"]
+script = ExtResource("1")
+at = Vector2(1.1266752e-16, -0.92)
+direction = Vector2(1.2246469e-16, -1)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_n0o84"]
+script = ExtResource("1")
+at = Vector2(-0.46, -0.7967434)
+direction = Vector2(-0.5, -0.8660254)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_06sn7"]
+script = ExtResource("1")
+at = Vector2(-0.7967434, -0.46)
+direction = Vector2(-0.8660254, -0.5)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_xgari"]
+script = ExtResource("1")
+at = Vector2(-0.92, -1.6900126e-16)
+direction = Vector2(-1, -1.8369701e-16)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_8045x"]
+script = ExtResource("1")
+at = Vector2(-0.7967434, 0.46)
+direction = Vector2(-0.8660254, 0.5)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[sub_resource type="Resource" id="Resource_ylijx"]
+script = ExtResource("1")
+at = Vector2(-0.46, 0.7967434)
+direction = Vector2(-0.5, 0.8660254)
+size = 0.9
+color = Color(1, 0.95, 0.75, 1)
+
+[resource]
+script = ExtResource("2")
+strokes = [PackedVector3Array(0, -0.08, 0.9, 0, 0.08, 0.9)]
+stroke_flags = PackedInt32Array(0)
+clay = PackedFloat32Array()
+height = 0.8
+decorations = [SubResource("Resource_oifsh"), SubResource("Resource_8hukd"), SubResource("Resource_rexah"), SubResource("Resource_b4e11"), SubResource("Resource_ka4w4"), SubResource("Resource_3bgcc"), SubResource("Resource_uqwg1"), SubResource("Resource_m1cie"), SubResource("Resource_n0o84"), SubResource("Resource_06sn7"), SubResource("Resource_xgari"), SubResource("Resource_8045x"), SubResource("Resource_ylijx")]

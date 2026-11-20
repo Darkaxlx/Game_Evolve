@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 6.0
+tags = [&"plankton"]
+color = Color(0.56, 0.47, 0.32, 1)
+shape = 10
+scales_with_player = true
+size_ratio = 0.45
+value_exponent = 1.0
+still = true
+glow = 0.1
+buried = true
+id = &"buried_detritus"
+title = "Buried Detritus"
+description = "A faint mound in the sediment: the rich remains of everything that sank. Only a burrower can sift it, and every diet can."
+icon = null
+sort_order = 26

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BodyPlan" format=3]
+
+[ext_resource type="Script" uid="uid://pn5mekd6gwtc" path="res://core/systems/body_decoration.gd" id="1"]
+[ext_resource type="Script" uid="uid://ej751t16h45j" path="res://core/systems/body_plan.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_851j4"]
+script = ExtResource("1")
+visual = 5
+at = Vector2(0, 0.85)
+on_top = true
+size = 1.1
+color = Color(0.9, 0.15, 0.1, 1)
+
+[sub_resource type="Resource" id="Resource_08n1v"]
+script = ExtResource("1")
+at = Vector2(0.25, -1.2)
+direction = Vector2(0.3, -1)
+mirror = true
+size = 0.6
+
+[resource]
+script = ExtResource("2")
+strokes = [PackedVector3Array(0, 0.55, 0.78, 0, -0.25, 0.7, 0, -0.85, 0.42), PackedVector3Array(0.45, 0.85, 0.16, 1.05, 1.35, 0.11, 1.55, 1.6, 0.07), PackedVector3Array(0.6, 0.3, 0.17, 1.3, 0.35, 0.12, 1.9, 0.1, 0.07), PackedVector3Array(0.55, -0.25, 0.15, 1.15, -0.55, 0.1, 1.55, -0.95, 0.06)]
+stroke_flags = PackedInt32Array(0, 1, 1, 1)
+height = 0.6
+decorations = [SubResource("Resource_851j4"), SubResource("Resource_08n1v")]

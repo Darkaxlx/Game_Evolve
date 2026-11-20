@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="TierDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/foods/speck.tres" id="1"]
+[ext_resource type="Script" uid="uid://d1hwrhlj3ky78" path="res://core/defs/spawn_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://content/micro/foods/detritus.tres" id="3"]
+[ext_resource type="Resource" path="res://content/micro/foods/algae_clump.tres" id="4"]
+[ext_resource type="Resource" path="res://content/micro/foods/diatom.tres" id="5"]
+[ext_resource type="Resource" path="res://content/micro/plants/algae_filament.tres" id="6"]
+[ext_resource type="Script" uid="uid://j4qe2w4bf8q" path="res://core/defs/plant_spawn.gd" id="7"]
+[ext_resource type="Script" uid="uid://bljdr5x53gj2p" path="res://core/defs/tier_def.gd" id="8"]
+
+[sub_resource type="Resource" id="Resource_b8i0n"]
+script = ExtResource("2")
+food = ExtResource("1")
+density = 22.0
+max_count = 400
+
+[sub_resource type="Resource" id="Resource_8waj3"]
+script = ExtResource("2")
+food = ExtResource("3")
+density = 2.0
+max_count = 40
+
+[sub_resource type="Resource" id="Resource_r4vvx"]
+script = ExtResource("2")
+food = ExtResource("4")
+density = 4.0
+max_count = 70
+
+[sub_resource type="Resource" id="Resource_6ff1l"]
+script = ExtResource("2")
+food = ExtResource("5")
+density = 2.5
+max_count = 80
+
+[sub_resource type="Resource" id="Resource_sassr"]
+script = ExtResource("7")
+plant = ExtResource("6")
+
+[resource]
+script = ExtResource("8")
+index = 2
+size_gate = 5.0
+biome_scale = 900.0
+food_spawns = [SubResource("Resource_b8i0n"), SubResource("Resource_8waj3"), SubResource("Resource_r4vvx"), SubResource("Resource_6ff1l")]
+plant_spawns = [SubResource("Resource_sassr")]
+external_sockets = 3
+water_color = Color(0.012, 0.04, 0.075, 1)
+id = &"t2_prokaryote"
+title = "Prokaryote"
+description = "Bigger prey and real predators share these waters. Anything under 80% of your Size can't hurt you, and unless you eat only plants, you can engulf it."
+icon = null
+sort_order = 2

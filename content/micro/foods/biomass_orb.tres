@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 0.0
+tags = [&"special"]
+color = Color(0.5, 1, 0.85, 1)
+radius = 0.22
+apply_multipliers = false
+lifetime = 20.0
+id = &"biomass_orb"
+title = "Biomass Orb"
+description = "Biomass lost in a Rupture. Collect it before it dissolves."
+icon = null
+sort_order = 21

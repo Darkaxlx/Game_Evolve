@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_r1xf3"]
+script = ExtResource("1")
+stat = &"dna_gain_mult"
+value = 0.25
+
+[sub_resource type="Resource" id="Resource_x8v4v"]
+script = ExtResource("1")
+stat = &"dna_gain_mult"
+value = 0.05
+
+[sub_resource type="Resource" id="Resource_4d7i8"]
+script = ExtResource("2")
+key = &"tier"
+amount = 4.0
+
+[resource]
+script = ExtResource("3")
+socket_tags = [&"internal"]
+reveal_when = SubResource("Resource_4d7i8")
+unlock_cost = 120.0
+effects = [SubResource("Resource_r1xf3")]
+per_level_effects = [SubResource("Resource_x8v4v")]
+visual = 18
+color = Color(1, 0.8, 0.45, 1)
+id = &"golgi_body"
+title = "Golgi Body"
+description = "Packs and ships genetic material: more DNA from every source."
+icon = null
+sort_order = 18

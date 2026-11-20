@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://d3x6xhsoc2q4m" path="res://core/defs/conditions/upgrade_level_at_least.gd" id="3"]
+[ext_resource type="Script" uid="uid://cb8tp5p7camse" path="res://core/defs/conditions/all_of.gd" id="4"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="5"]
+
+[sub_resource type="Resource" id="Resource_daia1"]
+script = ExtResource("1")
+stat = &"cell_metabolism_mult"
+op = 2
+value = 3.0
+
+[sub_resource type="Resource" id="Resource_lrt6d"]
+script = ExtResource("2")
+amount = 60.0
+
+[sub_resource type="Resource" id="Resource_tqio7"]
+script = ExtResource("3")
+upgrade = &"gulping_air"
+
+[sub_resource type="Resource" id="Resource_j73fi"]
+script = ExtResource("4")
+conditions = [SubResource("Resource_lrt6d"), SubResource("Resource_tqio7")]
+
+[resource]
+script = ExtResource("5")
+category = &"physiology"
+base_cost = 150000000.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_daia1")]
+reveal_when = SubResource("Resource_j73fi")
+unlock_when = null
+id = &"lungs"
+title = "Lungs"
+description = "A sac of air inside you, always full. Cellular Metabolism ×3."
+icon = null
+sort_order = 101

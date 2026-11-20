@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_83guf"]
+script = ExtResource("1")
+stat = &"vision"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_sl2wd"]
+script = ExtResource("2")
+stat = &"biomass_earned"
+amount = 40.0
+
+[resource]
+script = ExtResource("3")
+category = &"sense"
+base_cost = 2000.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_83guf")]
+reveal_when = SubResource("Resource_sl2wd")
+unlock_when = null
+id = &"photoreceptors"
+title = "Photoreceptor Proteins"
+description = "Proteins that change shape in light. You'll tell light from dark, and nothing more."
+icon = null
+sort_order = 20

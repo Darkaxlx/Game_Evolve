@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_gp8kr"]
+script = ExtResource("1")
+stat = &"prey_biomass_mult"
+value = 0.3
+
+[sub_resource type="Resource" id="Resource_0bbds"]
+script = ExtResource("1")
+stat = &"kill_heal"
+op = 0
+value = 0.04
+
+[sub_resource type="Resource" id="Resource_ksx55"]
+script = ExtResource("1")
+stat = &"prey_biomass_mult"
+value = 0.06
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"internal"]
+reveal_when = null
+unlock_cost = 100.0
+effects = [SubResource("Resource_gp8kr"), SubResource("Resource_0bbds")]
+per_level_effects = [SubResource("Resource_ksx55")]
+ancestor = &"lysosome"
+find_when = null
+visual = 16
+color = Color(1, 0.45, 0.55, 1)
+id = &"acid_stomach"
+title = "Acid Stomach"
+description = "Strong acid: more from prey and carrion, and a little healing with each kill."
+icon = null
+sort_order = 26

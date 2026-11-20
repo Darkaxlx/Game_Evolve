@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_e0"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.03
+
+[sub_resource type="Resource" id="Resource_e1"]
+script = ExtResource("1")
+stat = &"biomass_gain_mult"
+value = 0.04
+
+[sub_resource type="Resource" id="Resource_tier"]
+script = ExtResource("2")
+key = &"tier"
+amount = 6.0
+
+[resource]
+script = ExtResource("3")
+category = &"tissue"
+base_cost = 2000000000.0
+cost_growth = 1.3
+max_level = 12
+effects = [SubResource("Resource_e0"), SubResource("Resource_e1")]
+reveal_when = SubResource("Resource_tier")
+unlock_when = null
+id = &"gills"
+title = "Gills"
+description = "Feathery gills draw more from the water: swim 3% faster and get 4% more Biomass from food per level."
+icon = null
+sort_order = 350

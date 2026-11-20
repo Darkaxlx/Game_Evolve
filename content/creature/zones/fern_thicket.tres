@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ZoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://cdu5tyx0xrl77" path="res://core/defs/zone_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+range_min = 0.35
+range_max = 0.7
+plant_mult = 1.6
+meat_mult = 0.8
+floor_tint = Color(0.36, 0.42, 0.24, 1)
+id = &"fern_thicket"
+title = "Fern Thicket"
+description = "Ferns and horsetails: plant-rich, and full of hiding places."
+icon = null
+sort_order = 1

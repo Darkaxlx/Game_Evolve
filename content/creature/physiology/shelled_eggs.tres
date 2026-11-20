@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_nh88h"]
+script = ExtResource("1")
+stat = &"brood_cap_bonus"
+op = 0
+value = 2.0
+
+[sub_resource type="Resource" id="Resource_1qo7h"]
+script = ExtResource("2")
+key = &"tier"
+amount = 3.0
+
+[resource]
+script = ExtResource("3")
+category = &"physiology"
+base_cost = 800000000000.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_nh88h")]
+reveal_when = SubResource("Resource_1qo7h")
+unlock_when = null
+id = &"shelled_eggs"
+title = "Shelled Eggs"
+description = "Eggs with a shell and their own pond inside (the amnion): they no longer need the water. Your kin can move inland, and the nest holds two more young."
+icon = null
+sort_order = 105

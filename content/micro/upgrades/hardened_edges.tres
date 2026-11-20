@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://damiymm0dy5ox" path="res://core/defs/conditions/part_placed.gd" id="3"]
+[ext_resource type="Script" uid="uid://cb8tp5p7camse" path="res://core/defs/conditions/all_of.gd" id="4"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="5"]
+
+[sub_resource type="Resource" id="Resource_a60ng"]
+script = ExtResource("1")
+stat = &"weapon_damage_mult"
+value = 0.05
+
+[sub_resource type="Resource" id="Resource_0svqt"]
+script = ExtResource("2")
+key = &"tier"
+amount = 3.0
+
+[sub_resource type="Resource" id="Resource_vryrj"]
+script = ExtResource("3")
+any_of = [&"jaw", &"spike", &"proboscis", &"electric_organ"]
+
+[sub_resource type="Resource" id="Resource_mys6u"]
+script = ExtResource("4")
+conditions = [SubResource("Resource_0svqt"), SubResource("Resource_vryrj")]
+
+[resource]
+script = ExtResource("5")
+base_cost = 130000.0
+cost_growth = 1.22
+max_level = 20
+effects = [SubResource("Resource_a60ng")]
+reveal_when = SubResource("Resource_mys6u")
+unlock_when = null
+id = &"hardened_edges"
+title = "Hardened Edges"
+description = "Your weapons hit 5% harder per level."
+icon = null
+sort_order = 75

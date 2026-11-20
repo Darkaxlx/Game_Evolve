@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_e0"]
+script = ExtResource("1")
+stat = &"turn_rate"
+value = 0.2
+
+[sub_resource type="Resource" id="Resource_e1"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.04
+
+[sub_resource type="Resource" id="Resource_l0"]
+script = ExtResource("1")
+stat = &"turn_rate"
+value = 0.06
+
+[sub_resource type="Resource" id="Resource_l1"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.02
+
+[sub_resource type="Resource" id="Resource_tier"]
+script = ExtResource("2")
+key = &"tier"
+amount = 6.0
+
+[resource]
+script = ExtResource("3")
+reveal_when = SubResource("Resource_tier")
+unlock_cost = 250.0
+level_cost_base = 70.0
+effects = [SubResource("Resource_e0"), SubResource("Resource_e1")]
+per_level_effects = [SubResource("Resource_l0"), SubResource("Resource_l1")]
+find_when = null
+visual = 26
+color = Color(0.6, 0.85, 1, 1)
+id = &"pectoral_fin"
+title = "Pectoral Fin"
+description = "A fin on a stiff base, out to one side. Turn sharper and hold your line at speed. Best placed in pairs."
+icon = null
+sort_order = 20

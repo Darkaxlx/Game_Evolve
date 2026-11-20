@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_8o3qd"]
+script = ExtResource("1")
+stat = &"night_sight"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_ieh7w"]
+script = ExtResource("2")
+key = &"tier"
+amount = 2.0
+
+[resource]
+script = ExtResource("3")
+category = &"physiology"
+base_cost = 3000000000.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_8o3qd")]
+reveal_when = SubResource("Resource_ieh7w")
+unlock_when = null
+id = &"tapetum_lucidum"
+title = "Tapetum Lucidum"
+description = "A mirror behind the eye: you see a level better at night, and your eyes shine in the dark."
+icon = null
+sort_order = 103

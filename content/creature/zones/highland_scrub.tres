@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ZoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://cdu5tyx0xrl77" path="res://core/defs/zone_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+range_min = 0.7
+range_max = 0.93
+min_tier = 3
+plant_mult = 0.7
+meat_mult = 1.2
+floor_tint = Color(0.7, 0.58, 0.4, 1)
+id = &"highland_scrub"
+title = "Highland Scrub"
+description = "Open ground, warm rocks and herds."
+icon = null
+sort_order = 2

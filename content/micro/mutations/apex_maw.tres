@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_um86o"]
+script = ExtResource("1")
+stat = &"engulf_ratio"
+op = 0
+
+[resource]
+script = ExtResource("2")
+kind = 0
+effects = [SubResource("Resource_um86o")]
+offer_when = null
+color = Color(1, 0.5, 0.45, 1)
+id = &"apex_maw"
+title = "Apex Maw"
+description = "Your membrane stretches around bigger meals: swallow cells up to 90% of your Size (not 80%)."
+icon = null
+sort_order = 2
+stage_descriptions = {
+&"creature": "Your gullet stretches around bigger meals: you swallow prey whole up to 12% bigger than before."
+}

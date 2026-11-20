@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_a0c38"]
+script = ExtResource("1")
+stat = &"shock_damage"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_u2yj2"]
+script = ExtResource("1")
+stat = &"shock_damage"
+op = 0
+value = 0.25
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"front", &"side", &"top"]
+reveal_when = null
+unlock_cost = 240.0
+effects = [SubResource("Resource_a0c38")]
+per_level_effects = [SubResource("Resource_u2yj2")]
+ancestor = &"electric_organ"
+skills = {
+&"pose": 2
+}
+find_when = null
+visual = 24
+color = Color(0.5, 0.9, 1, 1)
+weapon = 4
+strike_cooldown = 1.5
+knockback = 3.0
+id = &"frill"
+title = "Frill"
+description = "A fan of skin that snaps open: it startles whatever bites near it."
+icon = null
+sort_order = 19

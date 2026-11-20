@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EventDef" format=3]
+
+[ext_resource type="Script" uid="uid://ns755m8p643a" path="res://core/defs/event_def.gd" id="1"]
+[ext_resource type="Resource" path="res://content/micro/foods/sun_algae.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+min_tier = 3
+duration = 40.0
+radius_radii = 7.0
+count = 0
+value = 4.0
+treasure = ExtResource("2")
+treasure_count = 30
+toast = "A Sunbeam breaks through! Sunlit algae gather in it, everything you eat there is worth double, and Chloroplasts make ×4. If you photosynthesize, basking in it pays up to twice what eating does."
+id = &"sunbeam"
+title = "Sunbeam"
+description = "A shaft of light breaks through the water and drifts slowly."
+icon = null

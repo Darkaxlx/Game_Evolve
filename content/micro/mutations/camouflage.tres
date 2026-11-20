@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_2dkw1"]
+script = ExtResource("1")
+stat = &"predator_sense_mult"
+op = 2
+value = 0.5
+
+[resource]
+script = ExtResource("2")
+kind = 1
+effects = [SubResource("Resource_2dkw1")]
+offer_when = null
+color = Color(0.5, 0.8, 1, 1)
+id = &"camouflage"
+title = "Chemical Camouflage"
+description = "You smell like the water: creatures notice you from half as far, so predators find you late and prey flee late."
+icon = null
+sort_order = 9
+stage_descriptions = {
+&"creature": "Your smell blends into the ground: creatures notice you from half as far, so predators find you late and prey flee late."
+}

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bj2qjtb2ggocb" path="res://core/defs/conditions/flag_set.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_gmclk"]
+script = ExtResource("1")
+stat = &"brood_cap_bonus"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_fc3o6"]
+script = ExtResource("2")
+flag = &"creature:nest_found"
+
+[resource]
+script = ExtResource("3")
+category = &"nest"
+base_cost = 40000000.0
+cost_growth = 2.2
+max_level = 6
+effects = [SubResource("Resource_gmclk")]
+reveal_when = SubResource("Resource_fc3o6")
+unlock_when = null
+id = &"bigger_nest"
+title = "Bigger Nest"
+description = "Room for one more young."
+icon = null

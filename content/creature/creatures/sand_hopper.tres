@@ -1,0 +1,66 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+size = 4.0
+size_min = 1.0
+size_max = 12.0
+spawn_weight = 1.6
+speed = 5.0
+sense_radii = 6.0
+diet = [&"plant", &"plankton"]
+hp_mult = 0.6
+dna = 0.5
+biomass_per_size = 14400.0
+biomass_exponent = 1.0
+zones = [&"shoreline"]
+body_color = Color(0.85, 0.78, 0.6, 1)
+inner_color = Color(0.95, 0.9, 0.78, 1)
+rim_color = Color(1, 0.95, 0.8, 1)
+body_plan = null
+land_body = {
+"body": {
+"blend": 0.25,
+"shapes": [{
+"c": [0.0, 0.0, -0.1],
+"k": 0,
+"m": false,
+"mat": "shell",
+"r": [0.0, 0.0, 0.0],
+"s": [0.42, 0.4, 0.85]
+}, {
+"c": [0.0, 0.05, 0.62],
+"k": 0,
+"m": false,
+"mat": "shell",
+"r": [0.0, 0.0, 0.0],
+"s": [0.32, 0.3, 0.32]
+}]
+},
+"legs": [{
+"mirror": true,
+"p": [0.33454442, -0.15, 0.35],
+"part": "sprawling_legs"
+}, {
+"mirror": true,
+"p": [0.39068604, -0.15, -0.05],
+"part": "sprawling_legs"
+}, {
+"mirror": true,
+"p": [0.34983087, -0.15, -0.45],
+"part": "sprawling_legs"
+}],
+"organs": [],
+"parts": [{
+"mirror": false,
+"n": [0.0, 0.3411592, 0.9400055],
+"p": [0.0, 0.15, 0.9268074],
+"part": "eyes"
+}]
+}
+id = &"sand_hopper"
+title = "Sand Hopper"
+description = "Tiny beach scavengers that spring away in bursts."
+icon = null

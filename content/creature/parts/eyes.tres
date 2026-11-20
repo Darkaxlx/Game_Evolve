@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_b8fux"]
+script = ExtResource("1")
+stat = &"sense_radius"
+value = 0.35
+
+[sub_resource type="Resource" id="Resource_w1qli"]
+script = ExtResource("1")
+stat = &"sense_radius"
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"front", &"side", &"top"]
+reveal_when = null
+unlock_cost = 30.0
+effects = [SubResource("Resource_b8fux")]
+per_level_effects = [SubResource("Resource_w1qli")]
+ancestor = &"eyespot"
+skills = {
+&"sight": 2
+}
+find_when = null
+visual = 5
+color = Color(1, 0.3, 0.3, 1)
+id = &"eyes"
+title = "Eyes"
+description = "Camera eyes, grown from the eyespot: you see further."
+icon = null
+sort_order = 16

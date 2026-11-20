@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="FeatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://bdhsijdd2fd3q" path="res://core/defs/feature_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_pepal"]
+script = ExtResource("1")
+key = &"tier"
+amount = 4.0
+
+[resource]
+script = ExtResource("2")
+reveal_when = SubResource("Resource_pepal")
+toast = "Colony unlocked! Bud daughter cells in the Colony tab: each earns Biomass every second, even while you're away."
+id = &"panel_colony"
+title = "Colony"
+icon = null

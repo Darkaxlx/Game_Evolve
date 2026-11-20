@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 500.0
+color = Color(0.62, 0.45, 0.25, 1)
+shape = 2
+radius = 0.4
+value_exponent = 1.0
+dna = 0.24
+still = true
+glow = 0.15
+id = &"fern_spores"
+title = "Fern Spores"
+description = "A cluster of spore cases from under a frond."
+icon = null
+sort_order = 13

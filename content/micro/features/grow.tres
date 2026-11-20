@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FeatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://d3x6xhsoc2q4m" path="res://core/defs/conditions/upgrade_level_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://bdhsijdd2fd3q" path="res://core/defs/feature_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_d5fku"]
+script = ExtResource("1")
+upgrade = &"photoreceptors"
+
+[resource]
+script = ExtResource("2")
+reveal_when = SubResource("Resource_d5fku")
+toast = "You can Grow! A bigger cell reaches more food."
+id = &"grow"
+title = "Grow"
+icon = null

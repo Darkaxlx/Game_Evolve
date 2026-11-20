@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StatDef" format=3]
+
+[ext_resource type="Script" uid="uid://ba7ie6nvwwqve" path="res://core/defs/stat_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"part_level_bonus"
+title = "Extra part levels"
+icon = null
+sort_order = 78

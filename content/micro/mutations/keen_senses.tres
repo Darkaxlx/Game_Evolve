@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_kt24d"]
+script = ExtResource("1")
+stat = &"sense_radius"
+value = 0.5
+
+[sub_resource type="Resource" id="Resource_wti7v"]
+script = ExtResource("1")
+stat = &"pickup_radius"
+value = 0.15
+
+[resource]
+script = ExtResource("2")
+kind = 5
+effects = [SubResource("Resource_kt24d"), SubResource("Resource_wti7v")]
+offer_when = null
+color = Color(0.5, 1, 0.9, 1)
+id = &"keen_senses"
+title = "Keen Senses"
+description = "+50% sense range and +15% pickup reach."
+icon = null
+sort_order = 21
+stage_descriptions = {
+&"creature": "+50% sense range for Instinct and +15% reach: food further from your body is picked up."
+}

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MilestoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://cwg4xbi2eboqy" path="res://core/defs/effects/grant_resource_effect.gd" id="2"]
+[ext_resource type="Script" uid="uid://dpjkyfhghs0ow" path="res://core/defs/milestone_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_owbkn"]
+script = ExtResource("1")
+stat = &"grows"
+
+[sub_resource type="Resource" id="Resource_gpk65"]
+script = ExtResource("2")
+amount = 20.0
+
+[resource]
+script = ExtResource("3")
+condition = SubResource("Resource_owbkn")
+rewards = [SubResource("Resource_gpk65")]
+hidden_until = null
+id = &"first_growth"
+title = "Growing Up"
+description = "Grow once."
+icon = null
+sort_order = 10

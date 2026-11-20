@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 3500.0
+color = Color(1, 0.62, 0.3, 1)
+scales_with_player = true
+size_ratio = 0.24
+value_exponent = 1.0
+still = true
+glow = 0.5
+id = &"fallen_fruit"
+title = "Fallen Fruit"
+description = "Ripe fruit, fresh off the branch."
+icon = null
+sort_order = 11

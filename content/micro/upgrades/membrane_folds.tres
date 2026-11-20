@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_gyb1y"]
+script = ExtResource("1")
+stat = &"click_power"
+op = 2
+value = 2.0
+
+[sub_resource type="Resource" id="Resource_a6jbh"]
+script = ExtResource("2")
+stat = &"biomass_earned"
+amount = 300.0
+
+[resource]
+script = ExtResource("3")
+category = &"cell"
+base_cost = 500.0
+cost_growth = 1.0
+max_level = 1
+effects = [SubResource("Resource_gyb1y")]
+reveal_when = SubResource("Resource_a6jbh")
+unlock_when = null
+carry = 2
+id = &"membrane_folds"
+title = "Membrane Folds"
+description = "A wrinkled membrane: Absorb draws in twice as much."
+icon = null
+sort_order = 12

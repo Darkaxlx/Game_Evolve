@@ -1,0 +1,1196 @@
+{
+	"diets": {
+		"carnivore": [
+			{
+				"biomass_per_s": {
+					"cells": 29489.4413886473,
+					"forage_auto": 264083.919547864
+				},
+				"damage_fraction_per_s": 0.00061394027001318,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"hunt": 0.0380155533953635
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.024996528259965,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carcass": 0.749895847798951,
+					"grubs": 0.0333287043466201,
+					"mushroom": 0.01666435217331
+				},
+				"kills_per_s": 0.0208304402166375,
+				"mass": 25.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 2.2,
+					"move_speed": 4.28611626298591,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 1.0,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 1.0
+			},
+			{
+				"biomass_per_s": {
+					"cells": 152771.758544406,
+					"forage_auto": 2226439.90716801
+				},
+				"damage_fraction_per_s": 0.00346499465420995,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"hunt": 0.177239893830438
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0333287043466201,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carcass": 1.48312734342459,
+					"grubs": 0.0458269684766026,
+					"mushroom": 0.0833217608665501
+				},
+				"kills_per_s": 0.0666574086932401,
+				"mass": 120.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 2.2,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 1.0,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 1.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 47290.3913382075,
+					"cells": 372205.479298903,
+					"forage_auto": 7171287.36122236
+				},
+				"damage_fraction_per_s": 0.00551083974611587,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"event:rogue": 0.0833217608665501,
+					"hunt": 0.167164282738516
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0333287043466201,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carcass": 2.08721010970708,
+					"grubs": 0.01666435217331,
+					"mushroom": 0.145813081516463
+				},
+				"kills_per_s": 0.0499930565199301,
+				"mass": 300.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 2.2,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 1.0,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 2.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 317049.925251332,
+					"cells": 1420671.04355642,
+					"forage_auto": 19052303.0281666
+				},
+				"damage_fraction_per_s": 0.00639884540107405,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"event:rogue": 0.0833217608665501,
+					"hunt": 0.135085404804894
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.00416608804332751,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carcass": 1.33731426190813,
+					"grubs": 0.024996528259965,
+					"mushroom": 0.0416608804332751
+				},
+				"kills_per_s": 0.0416608804332751,
+				"mass": 1500.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 2.2,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 1.0,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 2.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 1095792.64777021,
+					"cells": 3483393.09504133,
+					"forage_auto": 87951943.0050681
+				},
+				"damage_fraction_per_s": 0.00504566225107076,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"event:rogue": 0.124982641299825,
+					"hunt": 0.148937647548958
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.01666435217331,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carcass": 1.85390917928074,
+					"grubs": 0.0291626163032926,
+					"mushroom": 0.0791556728232226
+				},
+				"kills_per_s": 0.0499930565199301,
+				"mass": 4000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 2.2,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 1.0,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 3.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 3896120.19547261,
+					"cells": 7798313.32173082,
+					"forage_auto": 151756413.293667
+				},
+				"damage_fraction_per_s": 0.00421824575773418,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"hunt": 0.132794056381064
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carcass": 1.02069157061524,
+					"grubs": 0.00416608804332751,
+					"mushroom": 0.00833217608665501
+				},
+				"kills_per_s": 0.0291626163032926,
+				"mass": 15000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 2.2,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 1.0,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 3.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 13287288.5574848,
+					"cells": 20400413.1703295,
+					"forage_auto": 204976230.72453
+				},
+				"damage_fraction_per_s": 0.0105667738956393,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"event:rogue": 0.173309262602424,
+					"hunt": 0.344535481183185
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0124982641299825,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carcass": 0.504096653242628,
+					"grubs": 0.0208304402166375,
+					"mushroom": 0.0458269684766026
+				},
+				"kills_per_s": 0.0291626163032926,
+				"mass": 32000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 2.2,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 1.0,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 4.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 24408249.3178997,
+					"cells": 32516560.8980813,
+					"forage_auto": 588664053.929266
+				},
+				"damage_fraction_per_s": 0.00642000358552425,
+				"diet": "carnivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"hunt": 0.379947229551469
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0208304402166375,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"carcass": 1.19566726843499,
+					"grubs": 0.00833217608665501,
+					"mushroom": 0.0583252326065851
+				},
+				"kills_per_s": 0.0333287043466201,
+				"mass": 48000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 2.2,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 1.0,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 4.0
+			}
+		],
+		"herbivore": [
+			{
+				"biomass_per_s": {
+					"cells": 38685.1284291832,
+					"forage_auto": 329651.356207019
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.520761005415938,
+					"fallen_fruit": 0.19997222607972,
+					"mushroom": 0.104152201083188
+				},
+				"kills_per_s": 0.0124982641299825,
+				"mass": 25.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.0,
+					"move_speed": 4.28611626298591,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 1
+			},
+			{
+				"biomass_per_s": {
+					"cells": 155178.058516611,
+					"forage_auto": 2211281.46485053
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.912373281488724,
+					"fallen_fruit": 0.0499930565199301,
+					"horsetail_shoot": 0.0583252326065851,
+					"mushroom": 0.204138314123048,
+					"plant": 0.024996528259965
+				},
+				"kills_per_s": 0.0291626163032926,
+				"mass": 120.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.0,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 1
+			},
+			{
+				"biomass_per_s": {
+					"brood": 46957.3604132906,
+					"cells": 369582.521554602,
+					"forage_auto": 3235397.10171597
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"seed": 0.00124982641299825
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.374947923899476,
+					"fallen_fruit": 0.145813081516463,
+					"horsetail_shoot": 0.0333287043466201,
+					"mushroom": 0.174975697819755,
+					"plant": 0.00833217608665501,
+					"spore_cone": 0.00416608804332751
+				},
+				"kills_per_s": 0.00416608804332751,
+				"mass": 300.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.0,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 2
+			},
+			{
+				"biomass_per_s": {
+					"brood": 346916.947195298,
+					"cells": 1554512.40938669,
+					"forage_auto": 10505095.2208497
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"seed": 0.00124982641299825
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.229134842383013,
+					"fallen_fruit": 0.104152201083188,
+					"horsetail_shoot": 0.01666435217331,
+					"mushroom": 0.124982641299825,
+					"plant": 0.00833217608665501,
+					"spore_cone": 0.00416608804332751
+				},
+				"kills_per_s": 0.0,
+				"mass": 1500.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.0,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 2
+			},
+			{
+				"biomass_per_s": {
+					"brood": 1185245.10881267,
+					"cells": 3767762.47876541,
+					"forage_auto": 47201292.3449163
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"seed": 0.0328079433412041
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.0833217608665501,
+					"cycad_cone": 0.0124982641299825,
+					"cycad_leaf": 0.0749895847798951,
+					"fallen_fruit": 0.0999861130398602,
+					"fern_frond": 0.13331481738648,
+					"fern_spores": 0.00833217608665501,
+					"horsetail_shoot": 0.154145257603118,
+					"mushroom": 0.416608804332751,
+					"plant": 0.0541591445632576,
+					"spore_cone": 0.0291626163032926
+				},
+				"kills_per_s": 0.0124982641299825,
+				"mass": 4000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.0,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 3
+			},
+			{
+				"biomass_per_s": {
+					"brood": 6226509.84510108,
+					"cells": 12462653.1687585,
+					"forage_auto": 287303541.565046
+				},
+				"damage_fraction_per_s": 0.0,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"seed": 0.0581169282044187
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.170809609776428,
+					"cycad_cone": 0.0124982641299825,
+					"cycad_leaf": 0.11665046521317,
+					"fallen_fruit": 0.145813081516463,
+					"fern_frond": 0.262463546729633,
+					"fern_spores": 0.0124982641299825,
+					"horsetail_shoot": 0.445771420636043,
+					"mushroom": 0.391612276072786,
+					"plant": 0.241633106512995,
+					"spore_cone": 0.0791556728232226
+				},
+				"kills_per_s": 0.00416608804332751,
+				"mass": 15000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.0,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 3
+			},
+			{
+				"biomass_per_s": {
+					"brood": 14281575.4563442,
+					"cells": 21926523.6970847,
+					"forage_auto": 572241497.915172
+				},
+				"damage_fraction_per_s": 0.000954323748459114,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"seed": 0.10748507151785
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.1666435217331,
+					"cycad_cone": 0.01666435217331,
+					"cycad_leaf": 0.0833217608665501,
+					"fallen_fruit": 0.13331481738648,
+					"fern_frond": 0.170809609776428,
+					"fern_spores": 0.01666435217331,
+					"horsetail_shoot": 0.687404527149039,
+					"mushroom": 0.23330093042634,
+					"plant": 0.304124427162908,
+					"spore_cone": 0.112484377169843
+				},
+				"kills_per_s": 0.024996528259965,
+				"mass": 32000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.0,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 4
+			},
+			{
+				"biomass_per_s": {
+					"brood": 26025663.4293268,
+					"cells": 34671592.9045827,
+					"forage_auto": 993632028.396295
+				},
+				"damage_fraction_per_s": 0.000471732112404828,
+				"diet": "herbivore",
+				"diet_mult": 1.0,
+				"dna_per_s": {
+					"seed": 0.141230384668803
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.0791556728232226,
+					"cycad_cone": 0.0333287043466201,
+					"cycad_leaf": 0.19997222607972,
+					"fallen_fruit": 0.174975697819755,
+					"fern_frond": 0.208304402166375,
+					"fern_spores": 0.0208304402166375,
+					"horsetail_shoot": 0.737397583668969,
+					"mushroom": 0.270795722816288,
+					"plant": 0.399944452159441,
+					"spore_cone": 0.120816553256498
+				},
+				"kills_per_s": 0.01666435217331,
+				"mass": 48000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.0,
+					"move_speed": 9.3524806293562,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 2.40416305603426
+				},
+				"tier": 4
+			}
+		],
+		"omnivore": [
+			{
+				"biomass_per_s": {
+					"cells": 42490.4869940442,
+					"forage_auto": 392736.572625224
+				},
+				"damage_fraction_per_s": 0.00171920213374325,
+				"diet": "omnivore",
+				"diet_mult": 0.8,
+				"dna_per_s": {
+					"hunt": 0.0720733231495659
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.00416608804332751,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.13331481738648,
+					"carcass": 1.85390917928074,
+					"fallen_fruit": 0.0416608804332751,
+					"grubs": 0.0124982641299825,
+					"mushroom": 0.0416608804332751
+				},
+				"kills_per_s": 0.0416608804332751,
+				"mass": 25.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.9,
+					"move_speed": 4.28611626298591,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 1.0
+			},
+			{
+				"biomass_per_s": {
+					"cells": 156383.557903757,
+					"forage_auto": 1143659.56169278
+				},
+				"damage_fraction_per_s": 0.00148988507767482,
+				"diet": "omnivore",
+				"diet_mult": 0.8,
+				"dna_per_s": {
+					"hunt": 0.0708234967365676
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.0374947923899476,
+					"carcass": 0.854048048882139,
+					"fallen_fruit": 0.141646993473135,
+					"grubs": 0.0458269684766026,
+					"mushroom": 0.0333287043466201
+				},
+				"kills_per_s": 0.0374947923899476,
+				"mass": 120.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.25,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.9,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 1.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 53951.0098365467,
+					"cells": 424625.379122365,
+					"forage_auto": 4583104.72827585
+				},
+				"damage_fraction_per_s": 0.00223429346604526,
+				"diet": "omnivore",
+				"diet_mult": 0.8,
+				"dna_per_s": {
+					"event:rogue": 0.0833217608665501,
+					"hunt": 0.196472712123325
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.137480905429808,
+					"carcass": 1.60394389668109,
+					"fallen_fruit": 0.0874878489098777,
+					"grubs": 0.0208304402166375,
+					"mushroom": 0.104152201083188
+				},
+				"kills_per_s": 0.0666574086932401,
+				"mass": 300.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.9,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 2.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 379081.432365723,
+					"cells": 1698653.71827216,
+					"forage_auto": 13293054.0941265
+				},
+				"damage_fraction_per_s": 0.00378167206049178,
+				"diet": "omnivore",
+				"diet_mult": 0.8,
+				"dna_per_s": {
+					"event:glow_beetle": 0.0624913206499126,
+					"event:rogue": 0.0833217608665501,
+					"hunt": 0.0995695042355274,
+					"seed": 0.0006665740869324
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.0124982641299825,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.104152201083188,
+					"carcass": 0.737397583668969,
+					"cycad_leaf": 0.024996528259965,
+					"fallen_fruit": 0.0666574086932401,
+					"grubs": 0.01666435217331,
+					"horsetail_shoot": 0.0291626163032926,
+					"mushroom": 0.0583252326065851,
+					"plant": 0.0374947923899476,
+					"spore_cone": 0.00416608804332751
+				},
+				"kills_per_s": 0.0458269684766026,
+				"mass": 1500.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.9,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 2.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 1036157.67374189,
+					"cells": 3293899.40064131,
+					"forage_auto": 30318151.5199629
+				},
+				"damage_fraction_per_s": 0.00313204871765132,
+				"diet": "omnivore",
+				"diet_mult": 0.8,
+				"dna_per_s": {
+					"event:rogue": 0.124982641299825,
+					"hunt": 0.104318844604921,
+					"seed": 0.00103985557561455
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.00416608804332751,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.0541591445632576,
+					"carcass": 0.679072351062384,
+					"fallen_fruit": 0.0708234967365676,
+					"fern_frond": 0.01666435217331,
+					"grubs": 0.0124982641299825,
+					"horsetail_shoot": 0.024996528259965,
+					"mushroom": 0.0499930565199301,
+					"plant": 0.00416608804332751,
+					"spore_cone": 0.00416608804332751
+				},
+				"kills_per_s": 0.0416608804332751,
+				"mass": 4000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.9,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 3.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 5898798.80062208,
+					"cells": 11806748.9004256,
+					"forage_auto": 212429516.17597
+				},
+				"damage_fraction_per_s": 0.00694279193939524,
+				"diet": "omnivore",
+				"diet_mult": 0.8,
+				"dna_per_s": {
+					"event:glow_beetle": 0.0937369809748689,
+					"hunt": 0.163977225385371,
+					"seed": 0.0024996528259965
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.00833217608665501,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.0333287043466201,
+					"carcass": 1.64143868907104,
+					"fallen_fruit": 0.0708234967365676,
+					"fern_frond": 0.0124982641299825,
+					"fern_spores": 0.00416608804332751,
+					"grubs": 0.0333287043466201,
+					"horsetail_shoot": 0.024996528259965,
+					"mushroom": 0.0416608804332751,
+					"plant": 0.00833217608665501,
+					"spore_cone": 0.00416608804332751
+				},
+				"kills_per_s": 0.0416608804332751,
+				"mass": 15000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.9,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 3.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 11660273.6320784,
+					"cells": 17902071.1872756,
+					"forage_auto": 111462335.823617
+				},
+				"damage_fraction_per_s": 0.0129477996577868,
+				"diet": "omnivore",
+				"diet_mult": 0.8,
+				"dna_per_s": {
+					"event:rogue": 0.1666435217331,
+					"hunt": 0.0458269684766026
+				},
+				"downs_per_hour": 29.9958339119581,
+				"engulfs_per_s": 0.0,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.0374947923899476,
+					"carcass": 0.208304402166375,
+					"fallen_fruit": 0.0499930565199301,
+					"grubs": 0.00833217608665501,
+					"mushroom": 0.024996528259965,
+					"scraps": 0.0208304402166375
+				},
+				"kills_per_s": 0.0124982641299825,
+				"mass": 32000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.9,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 4.0
+			},
+			{
+				"biomass_per_s": {
+					"brood": 23673061.0854328,
+					"cells": 31536719.8690771,
+					"forage_auto": 505562639.663423
+				},
+				"damage_fraction_per_s": 0.00776178443031398,
+				"diet": "omnivore",
+				"diet_mult": 0.8,
+				"dna_per_s": {
+					"event:glow_beetle": 0.124982641299825,
+					"hunt": 0.227968337730881,
+					"seed": 0.0145046521316491
+				},
+				"downs_per_hour": 0.0,
+				"engulfs_per_s": 0.00833217608665501,
+				"instinct_share": 1.0,
+				"items_per_s": {
+					"beach_wrack": 0.0208304402166375,
+					"carcass": 0.912373281488724,
+					"cycad_cone": 0.00416608804332751,
+					"cycad_leaf": 0.0124982641299825,
+					"fallen_fruit": 0.0999861130398602,
+					"fern_frond": 0.129148729343153,
+					"fern_spores": 0.00833217608665501,
+					"grubs": 0.0291626163032926,
+					"horsetail_shoot": 0.129148729343153,
+					"mushroom": 0.024996528259965,
+					"plant": 0.0541591445632576,
+					"spore_cone": 0.0208304402166375
+				},
+				"kills_per_s": 0.0208304402166375,
+				"mass": 48000.0,
+				"sim_seconds": 240.033333333322,
+				"stats": {
+					"biomass_gain_mult": 2.34520787991171,
+					"dna_gain_mult": 1.3,
+					"food_spawn_rate": 1.73205080756888,
+					"max_hp_mult": 1.58113883008419,
+					"meat_mult": 1.9,
+					"move_speed": 7.35195001345113,
+					"pickup_radius": 2.24499443206436,
+					"plant_mult": 2.2,
+					"weapon_damage_mult": 1.83847763108502
+				},
+				"tier": 4.0
+			}
+		]
+	},
+	"generated_at": "2026-11-04T14:39:46",
+	"seconds": 240.0,
+	"start": {
+		"biomass": 1000499767.78613,
+		"cell_rate_offline": 310606.659297661,
+		"cell_rate_online": 637263.748355441,
+		"daylight_avg": 0.733333333333333,
+		"dna": 4596.0,
+		"figures": {
+			"colony": 90320.3193903167,
+			"colony_size": 13,
+			"process_offline_eff": 0.4,
+			"processes": 529679.680609683,
+			"size": 539.0
+		},
+		"generators": {},
+		"kin": 6,
+		"mass0": 20.5070370447524,
+		"reserve_bonus": 0.0448350759500542,
+		"stats": {
+			"auto_offline_eff": {
+				"flat": 0.25,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 0.25
+			},
+			"biomass_gain_mult": {
+				"flat": 1.0,
+				"mult": 2.34520787991171,
+				"pct": 0.0,
+				"scale": 2.34520787991171,
+				"value": 2.34520787991171
+			},
+			"brood_cap_bonus": {
+				"flat": 0.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 0.0
+			},
+			"brood_rate_mult": {
+				"flat": 1.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 1.0
+			},
+			"cell_metabolism_mult": {
+				"flat": 1.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 1.0
+			},
+			"click_power": {
+				"flat": 2.0,
+				"mult": 6.0,
+				"pct": 0.0,
+				"scale": 6.0,
+				"value": 12.0
+			},
+			"click_share": {
+				"flat": 0.2,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 0.2
+			},
+			"dna_gain_mult": {
+				"flat": 1.0,
+				"mult": 1.0,
+				"pct": 0.25,
+				"scale": 1.25,
+				"value": 1.25
+			},
+			"food_spawn_rate": {
+				"flat": 1.0,
+				"mult": 1.73205080756888,
+				"pct": 0.0,
+				"scale": 1.73205080756888,
+				"value": 1.73205080756888
+			},
+			"grow_cost_mult": {
+				"flat": 1.0,
+				"mult": 0.587085853950041,
+				"pct": 0.0,
+				"scale": 0.587085853950041,
+				"value": 0.587085853950041
+			},
+			"hatch_time_mult": {
+				"flat": 1.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 1.0
+			},
+			"helper_cap": {
+				"flat": 13.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 13.0
+			},
+			"hp_regen_pct": {
+				"flat": 0.04,
+				"mult": 1.5,
+				"pct": 0.0,
+				"scale": 1.5,
+				"value": 0.06
+			},
+			"instinct_habits": {
+				"flat": 0.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 0.0
+			},
+			"max_hp_mult": {
+				"flat": 1.0,
+				"mult": 1.58113883008419,
+				"pct": 0.0,
+				"scale": 1.58113883008419,
+				"value": 1.58113883008419
+			},
+			"meat_mult": {
+				"flat": 1.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 1.0
+			},
+			"move_speed": {
+				"flat": 4.0,
+				"mult": 0.728931337242502,
+				"pct": 0.47,
+				"scale": 1.07152906574648,
+				"value": 4.28611626298591
+			},
+			"night_sight": {
+				"flat": 0.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 0.0
+			},
+			"night_slowdown": {
+				"flat": 0.15,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 0.15
+			},
+			"offline_cap_hours": {
+				"flat": 6.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 6.0
+			},
+			"pickup_radius": {
+				"flat": 1.2,
+				"mult": 1.87082869338697,
+				"pct": 0.0,
+				"scale": 1.87082869338697,
+				"value": 2.24499443206436
+			},
+			"plant_mult": {
+				"flat": 1.0,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 1.0
+			},
+			"symbiosis_share": {
+				"flat": 0.5,
+				"mult": 1.0,
+				"pct": 0.0,
+				"scale": 1.0,
+				"value": 0.5
+			},
+			"weapon_damage_mult": {
+				"flat": 1.0,
+				"mult": 1.41421356237309,
+				"pct": 0.3,
+				"scale": 1.83847763108502,
+				"value": 1.83847763108502
+			}
+		},
+		"upgrades": {
+			"atp_synthase": 1,
+			"budding": 10,
+			"cell_wall": 15,
+			"chemoreception": 10,
+			"chemotaxis": 20,
+			"color_opsins": 1,
+			"contractile_pulse": 1,
+			"coordination": 10,
+			"cristae": 1,
+			"crystalline_lens": 1,
+			"cytoplasm_flow": 20,
+			"diffusion": 30,
+			"digestive_enzymes": 20,
+			"dormancy": 10,
+			"endurance": 10,
+			"fermentation": 10,
+			"frenzy_glands": 5,
+			"gene_expression": 15,
+			"glycogen_stores": 1,
+			"growth_hormone": 15,
+			"hardened_edges": 20,
+			"instinct_core": 1,
+			"instinct_fear": 3,
+			"instinct_hunger": 3,
+			"instinct_priority": 3,
+			"instinct_reflex": 2,
+			"instinct_rhythm": 2,
+			"instinct_scavenger": 1,
+			"instinct_sense": 5,
+			"ion_pump": 16,
+			"krebs_cycle": 1,
+			"lactate_shuttle": 1,
+			"leaky_channels": 1,
+			"light_spot": 1,
+			"membrane_folds": 1,
+			"membrane_repair": 10,
+			"membrane_thickness": 25,
+			"metabolic_network": 1,
+			"metabolism": 30,
+			"microvilli": 1,
+			"permeability": 25,
+			"photoreceptors": 1,
+			"photosynthetic_eff": 20,
+			"pigment_cup": 1,
+			"pinocytosis": 20,
+			"porous_membrane": 1,
+			"pulse_synchrony": 1,
+			"respiration": 12,
+			"rhythmic_pulse": 1,
+			"spindle_fibers": 10,
+			"symbiosis": 5,
+			"vesicle_trafficking": 1
+		}
+	}
+}

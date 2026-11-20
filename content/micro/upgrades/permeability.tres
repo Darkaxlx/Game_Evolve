@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_jcydk"]
+script = ExtResource("1")
+stat = &"pickup_radius"
+
+[sub_resource type="Resource" id="Resource_60q6h"]
+script = ExtResource("2")
+stat = &"biomass_earned"
+amount = 10.0
+
+[resource]
+script = ExtResource("3")
+base_cost = 45.0
+cost_growth = 1.29
+max_level = 25
+effects = [SubResource("Resource_jcydk")]
+reveal_when = SubResource("Resource_60q6h")
+unlock_when = null
+id = &"permeability"
+title = "Permeability"
+description = "A leakier membrane absorbs food from farther away."
+icon = null
+sort_order = 20

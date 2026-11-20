@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cn0dr8m4cl0op" path="res://phases/creature/creature_phase.gd" id="1"]
+
+[node name="CreaturePhase" type="Node3D" unique_id=123721669]
+script = ExtResource("1")

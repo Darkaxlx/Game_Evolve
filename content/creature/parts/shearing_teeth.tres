@@ -1,0 +1,71 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://bj2qjtb2ggocb" path="res://core/defs/conditions/flag_set.gd" id="3"]
+[ext_resource type="Script" uid="uid://cb8tp5p7camse" path="res://core/defs/conditions/all_of.gd" id="4"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="5"]
+
+[sub_resource type="Resource" id="Resource_e0"]
+script = ExtResource("1")
+stat = &"meat_mult"
+value = 0.5
+
+[sub_resource type="Resource" id="Resource_e1"]
+script = ExtResource("1")
+stat = &"bite_damage"
+op = 0
+value = 2.4
+
+[sub_resource type="Resource" id="Resource_e2"]
+script = ExtResource("1")
+stat = &"bite_size_mult"
+value = 0.25
+
+[sub_resource type="Resource" id="Resource_size"]
+script = ExtResource("2")
+amount = 300.0
+
+[sub_resource type="Resource" id="Resource_diet"]
+script = ExtResource("3")
+flag = &"diet:carnivore"
+
+[sub_resource type="Resource" id="Resource_find"]
+script = ExtResource("4")
+conditions = [SubResource("Resource_size"), SubResource("Resource_diet")]
+
+[sub_resource type="Resource" id="Resource_l0"]
+script = ExtResource("1")
+stat = &"meat_mult"
+value = 0.12
+
+[sub_resource type="Resource" id="Resource_l1"]
+script = ExtResource("1")
+stat = &"bite_damage"
+op = 0
+value = 0.5
+
+[sub_resource type="Resource" id="Resource_found"]
+script = ExtResource("3")
+flag = &"found:shearing_teeth"
+
+[resource]
+script = ExtResource("5")
+socket_tags = [&"front"]
+reveal_when = SubResource("Resource_found")
+unlock_cost = 120.0
+effects = [SubResource("Resource_e0"), SubResource("Resource_e1"), SubResource("Resource_e2")]
+per_level_effects = [SubResource("Resource_l0"), SubResource("Resource_l1")]
+skills = {
+&"bite": 3
+}
+find_when = SubResource("Resource_find")
+visual = 3
+color = Color(1, 0.85, 0.8, 1)
+diet_tag = &"meat"
+weapon = 1
+id = &"shearing_teeth"
+title = "Shearing Teeth"
+description = "Blade-edged teeth that slice meat away: each bite of a carcass takes more."
+icon = null
+sort_order = 64

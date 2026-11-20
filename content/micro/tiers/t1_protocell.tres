@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="TierDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/foods/speck.tres" id="1"]
+[ext_resource type="Script" uid="uid://d1hwrhlj3ky78" path="res://core/defs/spawn_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://content/micro/foods/detritus.tres" id="3"]
+[ext_resource type="Resource" path="res://content/micro/foods/algae_clump.tres" id="4"]
+[ext_resource type="Script" uid="uid://bljdr5x53gj2p" path="res://core/defs/tier_def.gd" id="5"]
+
+[sub_resource type="Resource" id="Resource_wabql"]
+script = ExtResource("2")
+food = ExtResource("1")
+density = 30.0
+max_count = 450
+
+[sub_resource type="Resource" id="Resource_hmgaa"]
+script = ExtResource("2")
+food = ExtResource("3")
+density = 2.0
+max_count = 40
+
+[sub_resource type="Resource" id="Resource_mdm65"]
+script = ExtResource("2")
+food = ExtResource("4")
+density = 3.0
+max_count = 60
+
+[resource]
+script = ExtResource("5")
+food_spawns = [SubResource("Resource_wabql"), SubResource("Resource_hmgaa"), SubResource("Resource_mdm65")]
+id = &"t1_protocell"
+title = "Protocell"
+description = "A speck of life in a vast tide pool."
+icon = null
+sort_order = 1

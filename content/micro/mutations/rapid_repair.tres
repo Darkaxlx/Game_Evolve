@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_4dlyg"]
+script = ExtResource("1")
+stat = &"regen_delay"
+op = 0
+value = -4.0
+
+[sub_resource type="Resource" id="Resource_a2tap"]
+script = ExtResource("1")
+stat = &"hp_regen_pct"
+value = 1.0
+
+[resource]
+script = ExtResource("2")
+kind = 1
+effects = [SubResource("Resource_4dlyg"), SubResource("Resource_a2tap")]
+offer_when = null
+color = Color(0.5, 0.8, 1, 1)
+id = &"rapid_repair"
+title = "Rapid Repair"
+description = "Your membrane starts mending 1 second after a hit (not 5), twice as fast."
+icon = null
+sort_order = 7
+stage_descriptions = {
+&"creature": "Your wounds start mending 1 second after a hit (not 5), twice as fast."
+}

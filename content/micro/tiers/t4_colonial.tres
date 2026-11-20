@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="TierDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/foods/speck.tres" id="1"]
+[ext_resource type="Script" uid="uid://d1hwrhlj3ky78" path="res://core/defs/spawn_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://content/micro/foods/kelp_spore.tres" id="3"]
+[ext_resource type="Resource" path="res://content/micro/foods/krill_egg.tres" id="4"]
+[ext_resource type="Resource" path="res://content/micro/foods/vent_bloom.tres" id="5"]
+[ext_resource type="Resource" path="res://content/micro/plants/kelp_frond.tres" id="6"]
+[ext_resource type="Script" uid="uid://j4qe2w4bf8q" path="res://core/defs/plant_spawn.gd" id="7"]
+[ext_resource type="Resource" path="res://content/micro/plants/sea_lettuce.tres" id="8"]
+[ext_resource type="Resource" path="res://content/micro/plants/sulfur_tuft.tres" id="9"]
+[ext_resource type="Script" uid="uid://bljdr5x53gj2p" path="res://core/defs/tier_def.gd" id="10"]
+
+[sub_resource type="Resource" id="Resource_4fy7k"]
+script = ExtResource("2")
+food = ExtResource("1")
+density = 20.0
+
+[sub_resource type="Resource" id="Resource_75va6"]
+script = ExtResource("2")
+food = ExtResource("3")
+density = 1.0
+max_count = 110
+
+[sub_resource type="Resource" id="Resource_n7hfe"]
+script = ExtResource("2")
+food = ExtResource("4")
+density = 0.6
+max_count = 70
+
+[sub_resource type="Resource" id="Resource_0vmuy"]
+script = ExtResource("2")
+food = ExtResource("5")
+density = 0.6
+max_count = 45
+zone = &"thermal_vents"
+
+[sub_resource type="Resource" id="Resource_vbio6"]
+script = ExtResource("7")
+plant = ExtResource("6")
+
+[sub_resource type="Resource" id="Resource_xgjvp"]
+script = ExtResource("7")
+plant = ExtResource("8")
+count = 3
+
+[sub_resource type="Resource" id="Resource_smfdi"]
+script = ExtResource("7")
+plant = ExtResource("9")
+zone = &"thermal_vents"
+
+[resource]
+script = ExtResource("10")
+index = 4
+size_gate = 100.0
+biome_scale = 4000.0
+food_spawns = [SubResource("Resource_4fy7k"), SubResource("Resource_75va6"), SubResource("Resource_n7hfe"), SubResource("Resource_0vmuy")]
+plant_spawns = [SubResource("Resource_vbio6"), SubResource("Resource_xgjvp"), SubResource("Resource_smfdi")]
+external_sockets = 8
+internal_slots = 4
+water_color = Color(0.03, 0.04, 0.062, 1)
+predator_bite_mult = 2.5
+predator_hp_mult = 1.5
+id = &"t4_colonial"
+title = "Colonial"
+description = "Big enough to bud daughter cells. The Thermal Vents glow with rich food, and something guards them."
+icon = null
+sort_order = 4

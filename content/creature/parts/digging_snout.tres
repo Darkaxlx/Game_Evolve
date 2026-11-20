@@ -1,0 +1,59 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://bj2qjtb2ggocb" path="res://core/defs/conditions/flag_set.gd" id="3"]
+[ext_resource type="Script" uid="uid://cb8tp5p7camse" path="res://core/defs/conditions/all_of.gd" id="4"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="5"]
+
+[sub_resource type="Resource" id="Resource_e0"]
+script = ExtResource("1")
+stat = &"pierce_damage"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_e1"]
+script = ExtResource("1")
+stat = &"dig_yield"
+value = 0.3
+
+[sub_resource type="Resource" id="Resource_size"]
+script = ExtResource("2")
+amount = 300.0
+
+[sub_resource type="Resource" id="Resource_diet"]
+script = ExtResource("3")
+flag = &"diet:omnivore"
+
+[sub_resource type="Resource" id="Resource_find"]
+script = ExtResource("4")
+conditions = [SubResource("Resource_size"), SubResource("Resource_diet")]
+
+[sub_resource type="Resource" id="Resource_l0"]
+script = ExtResource("1")
+stat = &"dig_yield"
+
+[sub_resource type="Resource" id="Resource_found"]
+script = ExtResource("3")
+flag = &"found:digging_snout"
+
+[resource]
+script = ExtResource("5")
+socket_tags = [&"front"]
+reveal_when = SubResource("Resource_found")
+unlock_cost = 120.0
+effects = [SubResource("Resource_e0"), SubResource("Resource_e1")]
+per_level_effects = [SubResource("Resource_l0")]
+skills = {
+&"smell": 1
+}
+find_when = SubResource("Resource_find")
+visual = 21
+color = Color(0.75, 0.55, 0.45, 1)
+diet_tag = &"any"
+weapon = 3
+id = &"digging_snout"
+title = "Digging Snout"
+description = "A spade of a snout that roots for anything: grubs, tubers, buried meals."
+icon = null
+sort_order = 68

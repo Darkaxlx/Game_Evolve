@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_8kjs1"]
+script = ExtResource("1")
+stat = &"dna_earned"
+amount = 40.0
+
+[resource]
+script = ExtResource("2")
+category = &"instinct"
+cost_resource = &"dna"
+base_cost = 30.0
+cost_growth = 1.0
+max_level = 1
+reveal_when = SubResource("Resource_8kjs1")
+unlock_when = null
+id = &"instinct_core"
+title = "Instinct"
+description = "Your cell feeds itself while you're idle (after 5 s, or press T for Auto). It also learns how much it earns, and keeps earning some of that while you're away."
+icon = null
+stage_descriptions = {
+&"creature": "Your body feeds itself while you're idle (after 5 s, or press T for Auto). It also learns how much it earns, and keeps earning some of that while you're away."
+}

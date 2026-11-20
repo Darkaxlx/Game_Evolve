@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EventDef" format=3]
+
+[ext_resource type="Script" uid="uid://ns755m8p643a" path="res://core/defs/event_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+min_tier = 3
+interval_min = 150.0
+interval_max = 260.0
+duration = 60.0
+radius_radii = 3.5
+treasure = null
+toast = "A Warm Rock nearby: bask on it to heal and soak up the sun."
+id = &"warm_rock"
+title = "Warm Rock"
+description = "A sunlit rock holding the day's heat: Algae Skin ×4, healing ×3, and cold blood runs fast there."
+icon = null

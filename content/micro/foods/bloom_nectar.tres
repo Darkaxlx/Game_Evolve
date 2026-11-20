@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 10.0
+tags = [&"plankton"]
+color = Color(1, 0.45, 0.85, 1)
+shape = 5
+radius = 0.2
+scales_with_player = true
+size_ratio = 0.22
+value_exponent = 1.0
+glow = 1.5
+id = &"bloom_nectar"
+title = "Bloom Nectar"
+description = "Sweet, glowing nectar a Nutrient Bloom leaves behind."
+icon = null
+sort_order = 23

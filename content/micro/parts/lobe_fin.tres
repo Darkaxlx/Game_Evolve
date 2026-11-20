@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_e0"]
+script = ExtResource("1")
+stat = &"turn_rate"
+value = 0.15
+
+[sub_resource type="Resource" id="Resource_e1"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.03
+
+[sub_resource type="Resource" id="Resource_e2"]
+script = ExtResource("1")
+stat = &"shore_push"
+op = 0
+value = 0.35
+
+[sub_resource type="Resource" id="Resource_l0"]
+script = ExtResource("1")
+stat = &"turn_rate"
+value = 0.04
+
+[sub_resource type="Resource" id="Resource_l1"]
+script = ExtResource("1")
+stat = &"shore_push"
+op = 0
+
+[sub_resource type="Resource" id="Resource_tier"]
+script = ExtResource("2")
+key = &"tier"
+amount = 7.0
+
+[resource]
+script = ExtResource("3")
+reveal_when = SubResource("Resource_tier")
+unlock_cost = 250.0
+level_cost_base = 40.0
+max_level = 6
+effects = [SubResource("Resource_e0"), SubResource("Resource_e1"), SubResource("Resource_e2")]
+per_level_effects = [SubResource("Resource_l0"), SubResource("Resource_l1")]
+find_when = null
+visual = 30
+color = Color(0.6, 0.85, 0.8, 1)
+id = &"lobe_fin"
+title = "Lobe Fins"
+description = "Fleshy fins with bones inside. In open water they steer like pectoral fins; in the Warm Shallows they push you along the bottom, faster. The legs you'll walk ashore on. Best placed in pairs."
+icon = null
+sort_order = 24

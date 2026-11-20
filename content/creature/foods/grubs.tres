@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 3500.0
+tags = [&"meat"]
+color = Color(0.95, 0.88, 0.7, 1)
+shape = 7
+scales_with_player = true
+size_ratio = 0.2
+value_exponent = 1.0
+still = true
+glow = 0.3
+id = &"grubs"
+title = "Grubs"
+description = "Fat larvae that came down with the fruit. Meat."
+icon = null
+sort_order = 12

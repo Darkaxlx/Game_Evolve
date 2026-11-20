@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StatDef" format=3]
+
+[ext_resource type="Script" uid="uid://ba7ie6nvwwqve" path="res://core/defs/stat_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+base_value = 1.0
+display = 2
+id = &"toxin_cooldown_mult"
+title = "Toxin Cloud cooldown"
+icon = null
+sort_order = 36
+stage_titles = {
+&"creature": "Musk Cloud cooldown"
+}

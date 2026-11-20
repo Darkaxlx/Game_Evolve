@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_w0efa"]
+script = ExtResource("1")
+stat = &"hp_regen_pct"
+op = 0
+value = 0.005
+
+[sub_resource type="Resource" id="Resource_xa71e"]
+script = ExtResource("2")
+key = &"tier"
+amount = 2.0
+
+[resource]
+script = ExtResource("3")
+base_cost = 2100.0
+cost_growth = 1.46
+max_level = 10
+effects = [SubResource("Resource_w0efa")]
+reveal_when = SubResource("Resource_xa71e")
+unlock_when = null
+id = &"membrane_repair"
+title = "Membrane Repair"
+description = "Your membrane mends faster: +0.5% of max HP per second."
+icon = null
+sort_order = 65

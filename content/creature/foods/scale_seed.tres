@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 900.0
+color = Color(0.75, 0.62, 0.3, 1)
+shape = 9
+radius = 0.4
+value_exponent = 1.0
+dna = 0.48
+still = true
+glow = 0.3
+id = &"scale_seed"
+title = "Scale Tree Seed"
+description = "A big seed shaken down from a Scale Tree's crown."
+icon = null
+sort_order = 17

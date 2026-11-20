@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkinMaterialDef" format=3]
+
+[ext_resource type="Script" uid="uid://cq1dx3c4njob0" path="res://core/defs/skin_material_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+slot = 5
+pattern = 5
+tint = Color(1, 0.95, 0.85, 1)
+pattern_scale = 3.0
+pattern_strength = 0.8
+roughness = 0.22
+specular = 0.7
+swatch = Color(0.75, 0.65, 0.5, 1)
+id = &"shell"
+title = "Shell"
+description = "A hard, glossy shell in growth bands."
+icon = null
+sort_order = 5

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AbilityDef" format=3]
+
+[ext_resource type="Script" uid="uid://drm0lp0o7kdq7" path="res://phases/micro/abilities/jet_ability.gd" id="1"]
+[ext_resource type="Script" uid="uid://du0pbd43rl4a5" path="res://core/defs/ability_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+input_action = &"ability_3"
+key_hint = "E"
+cooldown = 9.0
+cooldown_stats = [&"ability_cooldown_mult", &"jet_cooldown_mult"]
+behavior = ExtResource("1")
+color = Color(0.55, 0.85, 1, 1)
+id = &"jet"
+title = "Jet"
+description = "A long burst of thrust you can steer; its wash shoves creatures behind you."
+icon = null
+sort_order = 2

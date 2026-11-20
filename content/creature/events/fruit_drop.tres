@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EventDef" format=3]
+
+[ext_resource type="Script" uid="uid://ns755m8p643a" path="res://core/defs/event_def.gd" id="1"]
+[ext_resource type="Resource" path="res://content/creature/foods/grubs.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+min_tier = 1
+interval_min = 80.0
+interval_max = 150.0
+duration = 45.0
+radius_radii = 3.0
+count = 12
+treasure = ExtResource("2")
+treasure_count = 4
+toast = "Fruit is falling nearby!"
+id = &"fruit_drop"
+title = "Fruit Drop"
+description = "A tree drops a burst of fruit, and the grubs that were in it."
+icon = null

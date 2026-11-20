@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://bj2qjtb2ggocb" path="res://core/defs/conditions/flag_set.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_426wu"]
+script = ExtResource("1")
+stat = &"hatch_time_mult"
+op = 2
+value = 0.85
+
+[sub_resource type="Resource" id="Resource_fc3o6"]
+script = ExtResource("2")
+flag = &"creature:nest_found"
+
+[resource]
+script = ExtResource("3")
+category = &"nest"
+base_cost = 20000000.0
+cost_growth = 1.8
+max_level = 6
+effects = [SubResource("Resource_426wu")]
+reveal_when = SubResource("Resource_fc3o6")
+unlock_when = null
+id = &"warm_nest"
+title = "Warm Nest"
+description = "Sun-warmed sand: eggs hatch faster."
+icon = null
+sort_order = 1

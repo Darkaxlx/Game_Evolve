@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/bodies/eurypterus.tres" id="1"]
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+role = 1
+size = 4000.0
+size_min = 1800.0
+size_max = 16000.0
+min_tier = 6
+spawn_weight = 0.7
+sense_radii = 10.0
+flees = false
+diet = [&"meat"]
+hunts = true
+chase_duration = 6.0
+hp_mult = 1.8
+dna = 6.0
+biomass_per_size = 7.0
+biomass_exponent = 1.4
+body_color = Color(0.3, 0.12, 0.1, 1)
+inner_color = Color(0.95, 0.55, 0.4, 1)
+rim_color = Color(1, 0.55, 0.35, 1)
+body_plan = ExtResource("1")
+id = &"eurypterus"
+title = "Eurypterus"
+description = "A sea scorpion: paddles for swimming, claws for grabbing, a spike for a tail. It hunts the open water."
+icon = null
+sort_order = 22

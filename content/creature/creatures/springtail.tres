@@ -1,0 +1,73 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+size = 3.0
+size_min = 0.5
+size_max = 15.0
+spawn_weight = 1.6
+speed = 5.5
+sense_radii = 6.0
+diet = [&"plankton", &"plant"]
+hp_mult = 0.5
+dna = 0.4
+biomass_per_size = 14400.0
+biomass_exponent = 1.0
+zones = [&"fern_thicket"]
+body_color = Color(0.5, 0.48, 0.62, 1)
+inner_color = Color(0.78, 0.76, 0.88, 1)
+rim_color = Color(0.8, 0.85, 1, 1)
+body_plan = null
+land_body = {
+"body": {
+"blend": 0.25,
+"shapes": [{
+"c": [0.0, 0.0, -0.1],
+"k": 0,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.36, 0.36, 0.72]
+}, {
+"c": [0.0, 0.02, 0.55],
+"k": 0,
+"m": false,
+"mat": "skin",
+"r": [0.0, 0.0, 0.0],
+"s": [0.3, 0.28, 0.3]
+}]
+},
+"legs": [{
+"mirror": true,
+"p": [0.29262948, -0.15, 0.25],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.5, 0.45, 0.4]
+}, {
+"mirror": true,
+"p": [0.32765055, -0.15, -0.1],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.5, 0.45, 0.4]
+}, {
+"mirror": true,
+"p": [0.29204822, -0.15, -0.4],
+"part": "sprawling_legs",
+"style": "jointed",
+"thick": [0.5, 0.45, 0.4]
+}],
+"organs": [],
+"parts": [{
+"mirror": false,
+"n": [0.0, 0.47324523, 0.8809308],
+"p": [0.0, 0.15, 0.8177836],
+"part": "eyes"
+}]
+}
+id = &"springtail"
+title = "Springtail"
+description = "Tiny six-legged leaf-litter hoppers that scatter in a cloud."
+icon = null
+sort_order = 5

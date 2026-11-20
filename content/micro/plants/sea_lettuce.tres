@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="PlantDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/foods/lettuce_leaf.tres" id="1"]
+[ext_resource type="Script" uid="uid://b7gq685u6r8bo" path="res://core/defs/plant_def.gd" id="2"]
+[ext_resource type="Resource" path="res://content/micro/foods/lettuce_seed.tres" id="3"]
+
+[resource]
+script = ExtResource("2")
+form = 2
+leaf = ExtResource("1")
+leaves = 6
+regrow_seconds = 30.0
+length_radii = 7.0
+leaf_scale = 0.2
+stalk_color = Color(0.3, 0.6, 0.35, 1)
+seed_pod = ExtResource("3")
+seed_regrow_seconds = 240.0
+id = &"sea_lettuce"
+title = "Sea Lettuce"
+description = "Broad leaves fanning from a holdfast, with spores at its heart."
+icon = null
+sort_order = 2

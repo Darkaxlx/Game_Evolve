@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/bodies/bothriolepis.tres" id="1"]
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+size = 9000.0
+size_min = 4000.0
+size_max = 36000.0
+min_tier = 7
+speed = 1.4
+sense_radii = 6.0
+flees = false
+bite_per_size = 0.0
+hp_mult = 3.0
+dna = 6.0
+biomass_per_size = 12.0
+biomass_exponent = 1.4
+body_color = Color(0.3, 0.27, 0.2, 1)
+inner_color = Color(0.85, 0.8, 0.6, 1)
+rim_color = Color(0.9, 0.85, 0.6, 1)
+body_plan = ExtResource("1")
+id = &"bothriolepis"
+title = "Bothriolepis"
+description = "A placoderm in a box of bone, with jointed arms for fins. It grazes the bottom and trusts its armor."
+icon = null
+sort_order = 24

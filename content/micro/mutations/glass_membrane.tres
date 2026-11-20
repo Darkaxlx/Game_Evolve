@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="MutationDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://3bkuy52sqnre" path="res://core/defs/mutation_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_en4xw"]
+script = ExtResource("1")
+stat = &"move_speed"
+value = 0.3
+
+[sub_resource type="Resource" id="Resource_68s6m"]
+script = ExtResource("1")
+stat = &"turn_rate"
+value = 0.25
+
+[sub_resource type="Resource" id="Resource_ac5fo"]
+script = ExtResource("1")
+stat = &"damage_taken_mult"
+op = 2
+value = 1.2
+
+[resource]
+script = ExtResource("2")
+kind = 1
+effects = [SubResource("Resource_en4xw"), SubResource("Resource_68s6m"), SubResource("Resource_ac5fo")]
+offer_when = null
+excludes = [&"thick_hide"]
+color = Color(0.5, 0.8, 1, 1)
+id = &"glass_membrane"
+title = "Glass Membrane"
+description = "A thin, slick membrane: +30% swim speed and +25% turning, but take 20% more damage."
+icon = null
+sort_order = 6
+stage_descriptions = {
+&"creature": "Thin, slick skin: +30% speed and +25% turning, but take 20% more damage."
+}

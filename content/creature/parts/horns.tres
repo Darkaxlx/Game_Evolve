@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_13iru"]
+script = ExtResource("1")
+stat = &"contact_damage"
+op = 0
+value = 1.5
+
+[sub_resource type="Resource" id="Resource_m7p4w"]
+script = ExtResource("1")
+stat = &"contact_damage"
+op = 0
+value = 0.375
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"front", &"side", &"rear", &"top"]
+reveal_when = null
+unlock_cost = 50.0
+effects = [SubResource("Resource_13iru")]
+per_level_effects = [SubResource("Resource_m7p4w")]
+ancestor = &"spike"
+skills = {
+&"charge": 2,
+&"pose": 1
+}
+find_when = null
+color = Color(0.95, 0.95, 0.8, 1)
+weapon = 2
+strike_cooldown = 0.7
+knockback = 8.0
+id = &"horns"
+title = "Horns"
+description = "Hard points for charging, and for showing off."
+icon = null
+sort_order = 15

@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_cwaxp"]
+script = ExtResource("1")
+stat = &"offline_cap_hours"
+op = 0
+value = 4.0
+
+[sub_resource type="Resource" id="Resource_1lm3o"]
+script = ExtResource("1")
+stat = &"auto_offline_eff"
+op = 0
+value = 0.02
+
+[sub_resource type="Resource" id="Resource_rk30n"]
+script = ExtResource("1")
+stat = &"offline_cap_hours"
+op = 0
+value = 1.0
+
+[sub_resource type="Resource" id="Resource_sjih3"]
+script = ExtResource("2")
+key = &"tier"
+amount = 3.0
+
+[resource]
+script = ExtResource("3")
+socket_tags = [&"internal"]
+reveal_when = SubResource("Resource_sjih3")
+unlock_cost = 40.0
+effects = [SubResource("Resource_cwaxp"), SubResource("Resource_1lm3o")]
+per_level_effects = [SubResource("Resource_rk30n")]
+visual = 10
+color = Color(0.6, 0.85, 1, 1)
+id = &"vacuole"
+title = "Vacuole"
+description = "Storage bubble: you keep earning longer while away, and Instinct earns more offline."
+icon = null
+sort_order = 10

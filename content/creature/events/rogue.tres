@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EventDef" format=3]
+
+[ext_resource type="Script" uid="uid://ns755m8p643a" path="res://core/defs/event_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+interval_min = 220.0
+interval_max = 380.0
+duration = 120.0
+value = 8.0
+treasure = null
+toast = "A Rogue is hunting you! Gold-rimmed, tough, and worth DNA."
+id = &"rogue"
+title = "Rogue"
+description = "A gold-rimmed predator about your size, tough and out for you. Worth DNA."
+icon = null

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+tags = [&"plankton"]
+color = Color(0.62, 1, 0.42, 1)
+radius = 0.07
+scales_with_player = true
+size_ratio = 0.1
+value_exponent = 1.0
+id = &"speck"
+title = "Nutrient Speck"
+description = "Drifting plankton: tiny but everywhere, at any size, and every diet can eat it."
+icon = null

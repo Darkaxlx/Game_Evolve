@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://dgy384axjrp6c" path="res://core/defs/effects/generator_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_j88k6"]
+script = ExtResource("1")
+base_rate = 4.0
+size_exponent = 0.0
+mult_stat = &"pinocytosis_mult"
+per_level_bonus = 0.0
+
+[sub_resource type="Resource" id="Resource_ltqwa"]
+script = ExtResource("2")
+stat = &"biomass_earned"
+amount = 500.0
+
+[resource]
+script = ExtResource("3")
+category = &"process"
+base_cost = 700.0
+effects = [SubResource("Resource_j88k6")]
+reveal_when = SubResource("Resource_ltqwa")
+unlock_when = null
+offline_eff_stat = &"process_offline_eff"
+id = &"pinocytosis"
+title = "Pinocytosis"
+description = "Your membrane folds inward and drinks the water around you."
+icon = null
+sort_order = 2

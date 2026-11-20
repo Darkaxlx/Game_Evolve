@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="CreatureTierDef" format=3]
+
+[ext_resource type="Resource" path="res://content/creature/foods/beach_wrack.tres" id="1"]
+[ext_resource type="Script" uid="uid://d1hwrhlj3ky78" path="res://core/defs/spawn_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://content/creature/foods/mushroom.tres" id="3"]
+[ext_resource type="Resource" path="res://content/creature/plants/horsetail.tres" id="4"]
+[ext_resource type="Script" uid="uid://j4qe2w4bf8q" path="res://core/defs/plant_spawn.gd" id="5"]
+[ext_resource type="Script" uid="uid://hp1xjb1vb8up" path="res://core/defs/creature_tier_def.gd" id="6"]
+
+[sub_resource type="Resource" id="Resource_q8pcf"]
+script = ExtResource("2")
+food = ExtResource("1")
+density = 0.96
+max_count = 160
+zone = &"shoreline"
+
+[sub_resource type="Resource" id="Resource_klnuj"]
+script = ExtResource("2")
+food = ExtResource("3")
+density = 0.56
+max_count = 104
+
+[sub_resource type="Resource" id="Resource_yjfou"]
+script = ExtResource("5")
+plant = ExtResource("4")
+count = 10
+
+[resource]
+script = ExtResource("6")
+hill_height_radii = 1.0
+hill_spacing_radii = 34.0
+undergrowth = {
+&"fern_thicket": {
+"fern": 2.0,
+"grass": 1.0
+},
+&"shoreline": {
+"grass": 0.5
+}
+}
+size_gate = 20.0
+biome_scale = 1000.0
+food_spawns = [SubResource("Resource_q8pcf"), SubResource("Resource_klnuj")]
+plant_spawns = [SubResource("Resource_yjfou")]
+id = &"t1_tetrapod"
+title = "Tetrapod"
+description = "Four limbs on land: the beach, the first ferns, and your first nights."
+icon = null
+sort_order = 1

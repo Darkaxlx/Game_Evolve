@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MilestoneDef" format=3]
+
+[ext_resource type="Script" uid="uid://dklfoeax5fmdc" path="res://core/defs/conditions/lifetime_stat_at_least.gd" id="1"]
+[ext_resource type="Script" uid="uid://cwg4xbi2eboqy" path="res://core/defs/effects/grant_resource_effect.gd" id="2"]
+[ext_resource type="Script" uid="uid://dpjkyfhghs0ow" path="res://core/defs/milestone_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_uufmo"]
+script = ExtResource("1")
+stat = &"best_frenzy"
+amount = 2.0
+
+[sub_resource type="Resource" id="Resource_qli04"]
+script = ExtResource("2")
+resource = &"dna"
+amount = 5.0
+
+[resource]
+script = ExtResource("3")
+condition = SubResource("Resource_uufmo")
+rewards = [SubResource("Resource_qli04")]
+hidden_until = null
+id = &"frenzy_2"
+title = "Feeding Frenzy"
+description = "Reach a ×2 Frenzy."
+icon = null
+sort_order = 35

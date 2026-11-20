@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="CreatureDef" format=3]
+
+[ext_resource type="Resource" path="res://content/micro/bodies/tardigrade.tres" id="1"]
+[ext_resource type="Script" uid="uid://yjc6gixm87go" path="res://core/defs/creature_def.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+role = 1
+size = 220.0
+size_min = 120.0
+size_max = 450.0
+min_tier = 4
+spawn_weight = 0.9
+speed = 1.3
+flees = false
+chase_duration = 6.0
+rest_duration = 2.0
+bite_per_size = 1.0
+knockback = 9.0
+hp_mult = 3.2
+dna = 2.5
+biomass_per_size = 7.0
+biomass_exponent = 1.4
+passive = true
+body_color = Color(0.4, 0.3, 0.2, 1)
+inner_color = Color(1, 0.85, 0.65, 1)
+rim_color = Color(0.95, 0.8, 0.6, 1)
+body_plan = ExtResource("1")
+body_variation = 0.2
+id = &"tardigrade"
+title = "Water Bear"
+description = "A plump, armored grazer on eight stubby legs. It minds its own business until something bites it."
+icon = null
+sort_order = 14

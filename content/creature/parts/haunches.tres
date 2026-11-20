@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="PartDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://d0wf4bvse7dcs" path="res://core/defs/part_def.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_crhag"]
+script = ExtResource("1")
+stat = &"thrust"
+value = 0.15
+
+[sub_resource type="Resource" id="Resource_40hhr"]
+script = ExtResource("1")
+stat = &"jet_cooldown_mult"
+op = 2
+value = 0.92
+
+[resource]
+script = ExtResource("2")
+socket_tags = [&"rear"]
+reveal_when = null
+unlock_cost = 90.0
+effects = [SubResource("Resource_crhag")]
+per_level_effects = [SubResource("Resource_40hhr")]
+ability = &"pounce"
+ancestor = &"jet"
+skills = {
+&"jump": 2
+}
+find_when = null
+visual = 13
+color = Color(0.55, 0.85, 1, 1)
+id = &"haunches"
+title = "Haunches"
+description = "Powerful muscle at the back for leaping."
+icon = null
+sort_order = 21

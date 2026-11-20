@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="FoodDef" format=3]
+
+[ext_resource type="Script" uid="uid://baiwuidovuqe4" path="res://core/defs/food_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+value = 5000.0
+color = Color(1, 0.62, 0.22, 1)
+shape = 5
+radius = 1.25
+id = &"vent_bloom"
+title = "Vent Bloom"
+description = "Microbes that feast on the vents' heat, glowing like embers."
+icon = null
+sort_order = 6

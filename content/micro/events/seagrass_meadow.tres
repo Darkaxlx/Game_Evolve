@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EventDef" format=3]
+
+[ext_resource type="Script" uid="uid://ns755m8p643a" path="res://core/defs/event_def.gd" id="1"]
+[ext_resource type="Resource" path="res://content/micro/foods/seagrass.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+min_tier = 7
+interval_min = 120.0
+interval_max = 200.0
+duration = 120.0
+radius_radii = 7.0
+count = 7
+value = 45.0
+treasure = ExtResource("2")
+toast = "A seagrass meadow sways in the Warm Shallows! Settle on a patch and graze it all down. Mind your Breath."
+id = &"seagrass_meadow"
+title = "Seagrass Meadow"
+description = "A meadow of seagrass in the warm shallows: a feast for grazers, if you can stay long enough."
+icon = null

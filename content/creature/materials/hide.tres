@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkinMaterialDef" format=3]
+
+[ext_resource type="Script" uid="uid://cq1dx3c4njob0" path="res://core/defs/skin_material_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+slot = 4
+pattern = 4
+tint = Color(0.85, 0.8, 0.75, 1)
+pattern_scale = 4.0
+pattern_strength = 0.8
+roughness = 0.85
+specular = 0.15
+swatch = Color(0.5, 0.42, 0.38, 1)
+id = &"hide"
+title = "Hide"
+description = "Thick, wrinkled leather."
+icon = null
+sort_order = 4

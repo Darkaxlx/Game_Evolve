@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="UpgradeDef" format=3]
+
+[ext_resource type="Script" uid="uid://cmoiyhblyrb7i" path="res://core/defs/effects/stat_modifier_effect.gd" id="1"]
+[ext_resource type="Script" uid="uid://pidm1l4sbxv0" path="res://core/defs/conditions/phase_value_at_least.gd" id="2"]
+[ext_resource type="Script" uid="uid://c5rq12bophiaq" path="res://core/defs/upgrade_def.gd" id="3"]
+
+[sub_resource type="Resource" id="Resource_elsnr"]
+script = ExtResource("1")
+stat = &"max_hp_mult"
+
+[sub_resource type="Resource" id="Resource_epfa1"]
+script = ExtResource("2")
+amount = 30.0
+
+[resource]
+script = ExtResource("3")
+base_cost = 3000000.0
+cost_growth = 1.26
+max_level = 15
+effects = [SubResource("Resource_elsnr")]
+reveal_when = SubResource("Resource_epfa1")
+unlock_when = null
+id = &"tough_hide"
+title = "Tough Hide"
+description = "Thicker skin: more health."
+icon = null
+sort_order = 14

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="BodyPlan" format=3]
+
+[ext_resource type="Script" uid="uid://pn5mekd6gwtc" path="res://core/systems/body_decoration.gd" id="1"]
+[ext_resource type="Script" uid="uid://ej751t16h45j" path="res://core/systems/body_plan.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_1vka5"]
+script = ExtResource("1")
+visual = 0
+at = Vector2(0.2, -1.3)
+direction = Vector2(0.25, -1)
+mirror = true
+size = 0.6
+
+[resource]
+script = ExtResource("2")
+strokes = [PackedVector3Array(0, -0.85, 0.52, 0, 0.85, 0.52)]
+stroke_flags = PackedInt32Array(0)
+height = 0.8
+decorations = [SubResource("Resource_1vka5")]
